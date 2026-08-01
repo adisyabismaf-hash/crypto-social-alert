@@ -1,0 +1,9 @@
+# No external dependencies needed!
+# This bot uses only Python standard library:
+# - urllib (HTTP requests)
+# - json (parsing)
+# - logging (output)
+# - os (env vars)
+#
+# This is intentional: fewer dependencies = fewer things that can break.
+# For a non-coder, zero pip installs means zero install errors.
