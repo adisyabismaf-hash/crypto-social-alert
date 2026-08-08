@@ -135,6 +135,38 @@ def matches_crypto(text: str) -> bool:
     return any(kw in text_lower for kw in CRYPTO_KEYWORDS)
 
 
+def translate_to_id(text: str) -> str:
+    """
+    Translate English text to Indonesian using MyMemory API.
+    FREE: No API key. 5000 chars/day anonymous, 50000 with email.
+    """
+    if not text or len(text.strip()) < 3:
+        return text
+    try:
+        encoded = quote(text[:500])  # Max 500 chars per request
+        url = f"https://api.mymemory.translated.net/get?q={encoded}&langpair=en|id"
+        data = http_get(url, timeout=10)
+        if data and "responseData" in data:
+            translated = data["responseData"].get("translatedText", "")
+            # MyMemory returns uppercase warning when limit hit
+            if translated and "MYMEMORY WARNING" not in translated:
+                return translated
+    except Exception as e:
+        log.warning(f"Translation failed: {e}")
+    return text  # Return original if translation fails
+
+
+def translate_batch(items: list[dict], field: str = "title") -> list[dict]:
+    """Translate a specific field in a list of dicts."""
+    for item in items:
+        original = item.get(field, "")
+        if original:
+            translated = translate_to_id(original)
+            item["title_id"] = translated
+            item["title_en"] = original
+    return items
+
+
 # ---------------------------------------------------------------------------
 # SOURCE 1: RSS FEEDS (FREE — NO API KEY — PALING RELIABLE)
 # ---------------------------------------------------------------------------
@@ -402,7 +434,10 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
         m1.append("<i>CoinDesk • CoinTelegraph • Decrypt</i>")
         m1.append("")
         for i, a in enumerate(rss_news[:10], 1):
-            m1.append(f"{i}. <b>{a['title'][:120]}</b>")
+            title_id = a.get("title_id", a["title"])[:120]
+            title_en = a.get("title_en", a["title"])[:120]
+            m1.append(f"{i}. <b>{title_id}</b>")
+            m1.append(f"   🇬🇧 <i>{title_en}</i>")
             m1.append(f"   📰 {a['source']}")
             if a.get("url"):
                 m1.append(f"   🔗 {a['url']}")
@@ -423,7 +458,10 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
         m2.append("")
         for i, p in enumerate(cp_posts[:8], 1):
             coins_str = f" | 🪙 {p['coins']}" if p.get("coins") else ""
-            m2.append(f"{i}. {p['sentiment']} <b>{p['title'][:120]}</b>")
+            title_id = p.get("title_id", p["title"])[:120]
+            title_en = p.get("title_en", p["title"])[:120]
+            m2.append(f"{i}. {p['sentiment']} <b>{title_id}</b>")
+            m2.append(f"   🇬🇧 <i>{title_en}</i>")
             m2.append(f"   🗳 {p['votes']} votes{coins_str}")
             if p.get("url"):
                 m2.append(f"   🔗 {p['url']}")
@@ -492,6 +530,12 @@ def main():
 
     total = len(rss_news) + len(cp_posts) + len(coins) + len(x_posts)
     log.info(f"📊 Total: {total} items")
+
+    # ── Translate titles to Indonesian ──
+    log.info("🌐 Translating to Bahasa Indonesia...")
+    rss_news = translate_batch(rss_news[:10])  # Translate top 10 news
+    cp_posts = translate_batch(cp_posts[:8])    # Translate top 8 social
+    log.info("✅ Translation done")
 
     # ── Format & send ──
     messages = format_messages(rss_news, cp_posts, coins, categories, x_posts)
