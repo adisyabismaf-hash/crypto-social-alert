@@ -1,14 +1,14 @@
 """
-Crypto Social Alert Bot v3
+Crypto Social Alert Bot v4
 ===========================
-Monitor trending crypto content from social media AND breaking news.
-Send alerts to Telegram when viral posts/news are found.
+Monitor trending crypto from social media + breaking news.
+Features: Virality Score 1-10, Indonesian translation, multi-source.
 
 Data Sources (all FREE):
-  1. RSS Feeds (free, NO key) — CoinDesk, CoinTelegraph, Decrypt (PALING RELIABLE)
-  2. CryptoPanic API (free, needs key) — trending crypto dari social media
-  3. CoinGecko Demo API (free, needs key) — trending coins
-  4. X/Twitter API (OPTIONAL, pay-per-use) — direct viral tweet search
+  1. RSS Feeds (NO key) — CoinDesk, CoinTelegraph, Decrypt
+  2. CryptoPanic (free key) — trending from Twitter, Reddit
+  3. CoinGecko (free key) — trending coins
+  4. X/Twitter (OPTIONAL, paid) — viral tweets
 
 Schedule: Daily at 08:00 WIB via GitHub Actions
 """
@@ -36,24 +36,13 @@ X_BEARER_TOKEN = os.environ.get("X_BEARER_TOKEN", "")
 
 MIN_VOTES_CRYPTOPANIC = 3
 MIN_RETWEETS_X = 500
-NEWS_MAX_AGE_HOURS = 24  # Hanya ambil berita 24 jam terakhir
+NEWS_MAX_AGE_HOURS = 24
 
-# RSS Feeds — sumber berita crypto paling reliable, gratis, tanpa API key
 RSS_FEEDS = {
     "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
     "CoinTelegraph": "https://cointelegraph.com/rss",
     "Decrypt": "https://decrypt.co/feed",
 }
-
-# Keyword filter — hanya ambil berita yang mengandung kata-kata ini
-CRYPTO_KEYWORDS = [
-    "bitcoin", "btc", "ethereum", "eth", "crypto", "blockchain",
-    "defi", "nft", "altcoin", "solana", "sol", "xrp", "cardano",
-    "hack", "exploit", "wallet", "exchange", "sec", "etf",
-    "binance", "coinbase", "ledger", "coldcard", "memecoin",
-    "stablecoin", "usdt", "usdc", "regulation", "whale",
-    "bull", "bear", "pump", "dump", "airdrop", "token",
-]
 
 WIB = timezone(timedelta(hours=7))
 
@@ -66,13 +55,154 @@ log = logging.getLogger("crypto-alert")
 
 
 # ---------------------------------------------------------------------------
+# VIRALITY SCORING — keyword impact tiers
+# ---------------------------------------------------------------------------
+
+# Kata-kata yang menunjukkan berita HIGH IMPACT (score +4)
+HIGH_IMPACT = [
+    "hack", "hacked", "exploit", "stolen", "drain", "breach", "attack",
+    "crash", "plunge", "collapse", "ban", "arrest", "fraud", "scam",
+    "billion", "SEC sues", "indictment", "shutdown", "bankrupt",
+    "record high", "all-time high", "ATH", "surge",
+]
+
+# Kata-kata MEDIUM IMPACT (score +2)
+MED_IMPACT = [
+    "ETF", "regulation", "approve", "reject", "launch", "partnership",
+    "million", "whale", "dump", "pump", "lawsuit", "investigation",
+    "upgrade", "fork", "halving", "airdrop", "listing",
+    "stablecoin", "CBDC", "crackdown",
+]
+
+# Kata-kata LOW IMPACT (score +1)
+LOW_IMPACT = [
+    "bitcoin", "ethereum", "solana", "cardano", "ripple", "XRP",
+    "altcoin", "memecoin", "defi", "nft", "token", "blockchain",
+    "exchange", "wallet", "mining", "staking",
+]
+
+
+def score_bar(score: int) -> str:
+    """Convert score 1-10 to visual bar emoji."""
+    if score >= 9:
+        return "🔴🔴🔴"  # EXTREME
+    elif score >= 7:
+        return "🟠🟠"     # HIGH
+    elif score >= 5:
+        return "🟡"        # MEDIUM
+    else:
+        return "🟢"        # LOW
+
+
+def calc_virality_score_rss(article: dict, all_articles: list) -> int:
+    """
+    Calculate virality score 1-10 for RSS news article.
+    Since RSS doesn't have view counts, we use:
+    - Keyword impact analysis (what's in the title)
+    - Multi-source coverage (same story in multiple outlets)
+    - Source authority weight
+    """
+    title = article.get("title", "").lower()
+    desc = article.get("description", "").lower()
+    full = f"{title} {desc}"
+    score = 2  # Base score
+
+    # 1. Keyword impact
+    for kw in HIGH_IMPACT:
+        if kw.lower() in full:
+            score += 4
+            break  # Only count highest tier once
+
+    for kw in MED_IMPACT:
+        if kw.lower() in full:
+            score += 2
+            break
+
+    # 2. Multi-source coverage (same topic in multiple feeds)
+    title_words = set(title.split()[:6])  # First 6 words
+    coverage_count = 0
+    for other in all_articles:
+        if other is article:
+            continue
+        other_words = set(other.get("title", "").lower().split()[:6])
+        overlap = len(title_words & other_words)
+        if overlap >= 3:  # 3+ shared words = same topic
+            coverage_count += 1
+
+    if coverage_count >= 2:
+        score += 3  # Covered by 3+ sources = very viral
+    elif coverage_count == 1:
+        score += 1  # Covered by 2 sources
+
+    # 3. Numbers in title suggest data/facts = more impactful
+    if any(c.isdigit() for c in title):
+        score += 1
+
+    return min(max(score, 1), 10)  # Clamp 1-10
+
+
+def calc_virality_score_cp(post: dict) -> int:
+    """Calculate virality score for CryptoPanic post based on votes."""
+    votes = post.get("votes", 0)
+    title = post.get("title", "").lower()
+
+    # Map votes to base score
+    if votes >= 50:
+        score = 9
+    elif votes >= 30:
+        score = 7
+    elif votes >= 15:
+        score = 6
+    elif votes >= 8:
+        score = 5
+    elif votes >= 5:
+        score = 4
+    else:
+        score = 3
+
+    # Boost for high-impact keywords
+    for kw in HIGH_IMPACT:
+        if kw.lower() in title:
+            score += 1
+            break
+
+    return min(max(score, 1), 10)
+
+
+def calc_virality_score_tweet(tweet: dict) -> int:
+    """Calculate virality score for tweet based on engagement."""
+    rt = tweet.get("retweets", 0)
+    likes = tweet.get("likes", 0)
+    impr = tweet.get("impressions", 0)
+
+    # Primary: retweets (strongest signal of virality)
+    if rt >= 10000:
+        score = 10
+    elif rt >= 5000:
+        score = 9
+    elif rt >= 2000:
+        score = 8
+    elif rt >= 1000:
+        score = 7
+    elif rt >= 500:
+        score = 6
+    else:
+        score = 5
+
+    # Bonus: high like-to-RT ratio means resonance
+    if rt > 0 and likes / rt > 5:
+        score += 1
+
+    return min(max(score, 1), 10)
+
+
+# ---------------------------------------------------------------------------
 # HELPERS
 # ---------------------------------------------------------------------------
 
 def http_get_raw(url: str, headers: dict | None = None, timeout: int = 30) -> bytes | None:
-    """HTTP GET that returns raw bytes."""
     req = Request(url)
-    req.add_header("User-Agent", "CryptoAlertBot/3.0")
+    req.add_header("User-Agent", "CryptoAlertBot/4.0")
     if headers:
         for k, v in headers.items():
             req.add_header(k, v)
@@ -85,23 +215,21 @@ def http_get_raw(url: str, headers: dict | None = None, timeout: int = 30) -> by
 
 
 def http_get(url: str, headers: dict | None = None, timeout: int = 30) -> dict | list | None:
-    """HTTP GET that returns parsed JSON."""
     raw = http_get_raw(url, headers, timeout)
     if raw is None:
         return None
     try:
         return json.loads(raw.decode("utf-8"))
     except Exception as e:
-        log.error(f"JSON parse failed for {url}: {e}")
+        log.error(f"JSON parse failed: {e}")
         return None
 
 
 def http_post(url: str, payload: dict, headers: dict | None = None, timeout: int = 30) -> dict | None:
-    """HTTP POST with JSON body."""
     data = json.dumps(payload).encode("utf-8")
     req = Request(url, data=data, method="POST")
     req.add_header("Content-Type", "application/json")
-    req.add_header("User-Agent", "CryptoAlertBot/3.0")
+    req.add_header("User-Agent", "CryptoAlertBot/4.0")
     if headers:
         for k, v in headers.items():
             req.add_header(k, v)
@@ -110,126 +238,88 @@ def http_post(url: str, payload: dict, headers: dict | None = None, timeout: int
             return json.loads(resp.read().decode("utf-8"))
     except HTTPError as e:
         body = e.read().decode("utf-8", errors="replace")
-        log.error(f"HTTP {e.code} for POST {url}: {body[:300]}")
+        log.error(f"HTTP {e.code}: {body[:300]}")
         return None
     except Exception as e:
-        log.error(f"POST failed for {url}: {e}")
+        log.error(f"POST failed: {e}")
         return None
 
 
 def is_recent(date_str: str, max_hours: int = 24) -> bool:
-    """Check if a date string (RFC 2822 format) is within max_hours."""
     try:
         dt = parsedate_to_datetime(date_str)
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
-        age = datetime.now(timezone.utc) - dt
-        return age.total_seconds() < (max_hours * 3600)
+        return (datetime.now(timezone.utc) - dt).total_seconds() < (max_hours * 3600)
     except Exception:
-        return True  # If we can't parse, include it anyway
-
-
-def matches_crypto(text: str) -> bool:
-    """Check if text contains crypto-related keywords."""
-    text_lower = text.lower()
-    return any(kw in text_lower for kw in CRYPTO_KEYWORDS)
+        return True
 
 
 def translate_to_id(text: str) -> str:
-    """
-    Translate English text to Indonesian using MyMemory API.
-    FREE: No API key. 5000 chars/day anonymous, 50000 with email.
-    """
+    """Translate EN→ID via MyMemory API (free, no key)."""
     if not text or len(text.strip()) < 3:
         return text
     try:
-        encoded = quote(text[:500])  # Max 500 chars per request
+        encoded = quote(text[:500])
         url = f"https://api.mymemory.translated.net/get?q={encoded}&langpair=en|id"
         data = http_get(url, timeout=10)
         if data and "responseData" in data:
             translated = data["responseData"].get("translatedText", "")
-            # MyMemory returns uppercase warning when limit hit
             if translated and "MYMEMORY WARNING" not in translated:
                 return translated
     except Exception as e:
         log.warning(f"Translation failed: {e}")
-    return text  # Return original if translation fails
+    return text
 
 
-def translate_batch(items: list[dict], field: str = "title") -> list[dict]:
-    """Translate a specific field in a list of dicts."""
+def translate_batch(items: list[dict]) -> list[dict]:
+    """Translate title field for a list of items."""
     for item in items:
-        original = item.get(field, "")
+        original = item.get("title", "")
         if original:
-            translated = translate_to_id(original)
-            item["title_id"] = translated
+            item["title_id"] = translate_to_id(original)
             item["title_en"] = original
     return items
 
 
 # ---------------------------------------------------------------------------
-# SOURCE 1: RSS FEEDS (FREE — NO API KEY — PALING RELIABLE)
+# SOURCE 1: RSS FEEDS
 # ---------------------------------------------------------------------------
 
 def fetch_rss_news() -> list[dict]:
-    """
-    Fetch latest crypto news from major RSS feeds.
-    FREE: No API key. No rate limit. No sign up.
-    Sources: CoinDesk, CoinTelegraph, Decrypt.
-
-    Ini sumber PALING RELIABLE karena:
-    - RSS standar terbuka, nggak bisa di-block
-    - Update setiap kali ada artikel baru
-    - Semua situs berita crypto besar punya RSS
-    """
+    """Fetch latest crypto news from CoinDesk, CoinTelegraph, Decrypt."""
     results = []
-
     for source_name, feed_url in RSS_FEEDS.items():
-        log.info(f"  📰 Fetching RSS: {source_name}...")
+        log.info(f"  📰 {source_name}...")
         raw = http_get_raw(feed_url)
         if raw is None:
-            log.warning(f"  ⚠️  {source_name} RSS: no response")
+            log.warning(f"  ⚠️  {source_name}: no response")
             continue
-
         try:
             root = ET.fromstring(raw)
         except ET.ParseError as e:
-            log.warning(f"  ⚠️  {source_name} RSS parse error: {e}")
+            log.warning(f"  ⚠️  {source_name} parse error: {e}")
             continue
 
-        # RSS 2.0 format: <rss><channel><item>...</item></channel></rss>
         items = root.findall(".//item")
         count = 0
-
         for item in items:
             title = item.findtext("title", "").strip()
             link = item.findtext("link", "").strip()
             pub_date = item.findtext("pubDate", "").strip()
-            description = item.findtext("description", "").strip()
-
+            desc = item.findtext("description", "").strip()
             if not title:
                 continue
-
-            # Filter: only recent articles (24h)
             if pub_date and not is_recent(pub_date, NEWS_MAX_AGE_HOURS):
                 continue
-
-            # All articles from these feeds are crypto-related,
-            # but we still filter for extra relevance
-            full_text = f"{title} {description}"
-
             results.append({
-                "title": title,
-                "url": link,
-                "source": source_name,
-                "published": pub_date,
-                "description": description[:200] if description else "",
+                "title": title, "url": link, "source": source_name,
+                "published": pub_date, "description": desc[:200] if desc else "",
             })
             count += 1
+        log.info(f"  ✅ {source_name}: {count} articles")
 
-        log.info(f"  ✅ {source_name}: {count} articles (last {NEWS_MAX_AGE_HOURS}h)")
-
-    # Deduplicate by title similarity
+    # Deduplicate
     seen = set()
     unique = []
     for r in results:
@@ -238,19 +328,20 @@ def fetch_rss_news() -> list[dict]:
             seen.add(key)
             unique.append(r)
 
-    # Sort by recency (newest first)
-    unique.sort(key=lambda x: x.get("published", ""), reverse=True)
+    # Score virality AFTER collecting all (so cross-source detection works)
+    for article in unique:
+        article["score"] = calc_virality_score_rss(article, unique)
 
-    log.info(f"✅ RSS Total: {len(unique)} unique articles")
-    return unique[:20]
+    unique.sort(key=lambda x: x["score"], reverse=True)
+    log.info(f"✅ RSS Total: {len(unique)} articles")
+    return unique[:15]
 
 
 # ---------------------------------------------------------------------------
-# SOURCE 2: CryptoPanic (FREE — trending social media)
+# SOURCE 2: CryptoPanic
 # ---------------------------------------------------------------------------
 
 def fetch_cryptopanic_trending() -> list[dict]:
-    """Fetch trending crypto from CryptoPanic (social media aggregator)."""
     if not CRYPTOPANIC_API_KEY:
         log.warning("⚠️  CRYPTOPANIC_API_KEY not set — skipping")
         return []
@@ -265,10 +356,9 @@ def fetch_cryptopanic_trending() -> list[dict]:
         data = http_get(url)
         if not data or "results" not in data:
             continue
-
         for post in data["results"]:
             votes = post.get("votes", {})
-            total_votes = sum([
+            total = sum([
                 votes.get("positive", 0), votes.get("negative", 0),
                 votes.get("important", 0), votes.get("liked", 0),
                 votes.get("lol", 0), votes.get("toxic", 0),
@@ -277,38 +367,33 @@ def fetch_cryptopanic_trending() -> list[dict]:
             pos = votes.get("positive", 0)
             neg = votes.get("negative", 0)
             sentiment = "🟢" if pos > neg else ("🔴" if neg > pos else "⚪")
-
             source_info = post.get("source", {})
-            source_name = source_info.get("title", "?") if isinstance(source_info, dict) else str(source_info)
+            src = source_info.get("title", "?") if isinstance(source_info, dict) else str(source_info)
             currencies = post.get("currencies", [])
             coins = ", ".join([c.get("code", "?") for c in currencies]) if currencies else ""
 
-            results.append({
-                "title": post.get("title", ""),
-                "url": post.get("url", ""),
-                "source": source_name,
-                "votes": total_votes,
-                "sentiment": sentiment,
-                "coins": coins,
-            })
+            entry = {
+                "title": post.get("title", ""), "url": post.get("url", ""),
+                "source": src, "votes": total, "sentiment": sentiment, "coins": coins,
+            }
+            entry["score"] = calc_virality_score_cp(entry)
+            results.append(entry)
 
     filtered = [r for r in results if r["votes"] >= MIN_VOTES_CRYPTOPANIC]
-    filtered.sort(key=lambda x: x["votes"], reverse=True)
-    log.info(f"✅ CryptoPanic: {len(filtered)} trending (≥{MIN_VOTES_CRYPTOPANIC} votes)")
+    filtered.sort(key=lambda x: x["score"], reverse=True)
+    log.info(f"✅ CryptoPanic: {len(filtered)} trending")
     return filtered[:10]
 
 
 # ---------------------------------------------------------------------------
-# SOURCE 3: CoinGecko Trending (FREE — trending coins)
+# SOURCE 3: CoinGecko Trending
 # ---------------------------------------------------------------------------
 
 def fetch_trending_coins() -> tuple[list, list]:
-    """Fetch trending coins from CoinGecko."""
     url = "https://api.coingecko.com/api/v3/search/trending"
     headers = {"accept": "application/json"}
     if COINGECKO_API_KEY:
         headers["x-cg-demo-api-key"] = COINGECKO_API_KEY
-
     data = http_get(url, headers=headers)
     if not data or "coins" not in data:
         log.warning("CoinGecko: no data")
@@ -316,71 +401,61 @@ def fetch_trending_coins() -> tuple[list, list]:
 
     coins = []
     for item in data.get("coins", []):
-        coin = item.get("item", {})
+        c = item.get("item", {})
         coins.append({
-            "name": coin.get("name", "?"),
-            "symbol": coin.get("symbol", "?"),
-            "rank": coin.get("market_cap_rank", "?"),
-            "score": coin.get("score", 0),
+            "name": c.get("name", "?"), "symbol": c.get("symbol", "?"),
+            "rank": c.get("market_cap_rank", "?"), "score": c.get("score", 0),
         })
-
     categories = []
     for cat in data.get("categories", []):
-        change = cat.get("data", {}).get("market_cap_change_percentage_24h", {}).get("usd", 0)
-        categories.append({
-            "name": cat.get("name", "?"),
-            "change": change,
-        })
+        ch = cat.get("data", {}).get("market_cap_change_percentage_24h", {}).get("usd", 0)
+        categories.append({"name": cat.get("name", "?"), "change": ch})
 
     log.info(f"✅ CoinGecko: {len(coins)} coins, {len(categories)} categories")
     return coins, categories
 
 
 # ---------------------------------------------------------------------------
-# SOURCE 4: X/Twitter (OPTIONAL — pay-per-use)
+# SOURCE 4: X/Twitter (OPTIONAL)
 # ---------------------------------------------------------------------------
 
 def fetch_x_viral_crypto() -> list[dict]:
-    """Search X for viral crypto tweets. OPTIONAL: ~$0.005/read."""
     if not X_BEARER_TOKEN:
-        log.info("ℹ️  X_BEARER_TOKEN not set — skipping (opsional)")
+        log.info("ℹ️  X_BEARER_TOKEN not set — skipping")
         return []
 
-    query = "(crypto OR bitcoin OR ethereum OR BTC OR ETH OR altcoin OR memecoin) -is:retweet lang:en"
+    query = "(crypto OR bitcoin OR ethereum OR BTC OR ETH) -is:retweet lang:en"
     params = urlencode({
         "query": query, "max_results": 50, "sort_order": "relevancy",
         "tweet.fields": "public_metrics,created_at,author_id",
-        "expansions": "author_id", "user.fields": "username,name",
+        "expansions": "author_id", "user.fields": "username",
     })
-    url = f"https://api.x.com/2/tweets/search/recent?{params}"
-    data = http_get(url, headers={"Authorization": f"Bearer {X_BEARER_TOKEN}"})
-
+    data = http_get(
+        f"https://api.x.com/2/tweets/search/recent?{params}",
+        headers={"Authorization": f"Bearer {X_BEARER_TOKEN}"},
+    )
     if not data or "data" not in data:
         log.warning("X/Twitter: no data")
         return []
 
-    authors = {}
-    for user in data.get("includes", {}).get("users", []):
-        authors[user["id"]] = user.get("username", "?")
-
+    authors = {u["id"]: u.get("username", "?") for u in data.get("includes", {}).get("users", [])}
     results = []
-    for tweet in data["data"]:
-        m = tweet.get("public_metrics", {})
+    for tw in data["data"]:
+        m = tw.get("public_metrics", {})
         rt = m.get("retweet_count", 0)
         if rt < MIN_RETWEETS_X:
             continue
-        aid = tweet.get("author_id", "")
-        uname = authors.get(aid, "?")
-        results.append({
-            "title": tweet.get("text", "")[:200],
-            "url": f"https://x.com/{uname}/status/{tweet.get('id','')}",
-            "source": f"@{uname}",
-            "retweets": rt,
-            "likes": m.get("like_count", 0),
+        uname = authors.get(tw.get("author_id", ""), "?")
+        entry = {
+            "title": tw.get("text", "")[:200], "source": f"@{uname}",
+            "url": f"https://x.com/{uname}/status/{tw.get('id','')}",
+            "retweets": rt, "likes": m.get("like_count", 0),
             "impressions": m.get("impression_count", 0),
-        })
+        }
+        entry["score"] = calc_virality_score_tweet(entry)
+        results.append(entry)
 
-    results.sort(key=lambda x: x["retweets"], reverse=True)
+    results.sort(key=lambda x: x["score"], reverse=True)
     log.info(f"✅ X/Twitter: {len(results)} viral tweets")
     return results[:10]
 
@@ -390,15 +465,14 @@ def fetch_x_viral_crypto() -> list[dict]:
 # ---------------------------------------------------------------------------
 
 def send_telegram(text: str) -> bool:
-    """Send message via Telegram Bot API."""
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
         log.error("❌ Telegram credentials missing!")
         return False
-    url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-    result = http_post(url, {
-        "chat_id": TELEGRAM_CHAT_ID, "text": text,
-        "parse_mode": "HTML", "disable_web_page_preview": True,
-    })
+    result = http_post(
+        f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage",
+        {"chat_id": TELEGRAM_CHAT_ID, "text": text,
+         "parse_mode": "HTML", "disable_web_page_preview": True},
+    )
     return bool(result and result.get("ok"))
 
 
@@ -407,11 +481,10 @@ def send_telegram(text: str) -> bool:
 # ---------------------------------------------------------------------------
 
 def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]:
-    """Format all data into Telegram messages (split if >4000 chars)."""
     now = datetime.now(WIB).strftime("%d %b %Y, %H:%M WIB")
     messages = []
 
-    # ── MSG 1: Breaking News (RSS) + Trending Coins ──
+    # ── MSG 1: News + Coins ──
     m1 = [f"🚨 <b>CRYPTO DAILY BRIEFING</b>", f"📅 {now}", ""]
 
     if coins:
@@ -434,9 +507,11 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
         m1.append("<i>CoinDesk • CoinTelegraph • Decrypt</i>")
         m1.append("")
         for i, a in enumerate(rss_news[:10], 1):
+            sc = a.get("score", 0)
+            bar = score_bar(sc)
             title_id = a.get("title_id", a["title"])[:120]
             title_en = a.get("title_en", a["title"])[:120]
-            m1.append(f"{i}. <b>{title_id}</b>")
+            m1.append(f"{i}. {bar} [{sc}/10] <b>{title_id}</b>")
             m1.append(f"   🇬🇧 <i>{title_en}</i>")
             m1.append(f"   📰 {a['source']}")
             if a.get("url"):
@@ -449,7 +524,7 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
     if len(msg1.strip()) > 50:
         messages.append(msg1)
 
-    # ── MSG 2: Social Trending + Twitter ──
+    # ── MSG 2: Social + Twitter ──
     m2 = []
 
     if cp_posts:
@@ -457,10 +532,12 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
         m2.append("<i>Trending di Twitter, Reddit via CryptoPanic</i>")
         m2.append("")
         for i, p in enumerate(cp_posts[:8], 1):
+            sc = p.get("score", 0)
+            bar = score_bar(sc)
             coins_str = f" | 🪙 {p['coins']}" if p.get("coins") else ""
             title_id = p.get("title_id", p["title"])[:120]
             title_en = p.get("title_en", p["title"])[:120]
-            m2.append(f"{i}. {p['sentiment']} <b>{title_id}</b>")
+            m2.append(f"{i}. {bar} [{sc}/10] {p['sentiment']} <b>{title_id}</b>")
             m2.append(f"   🇬🇧 <i>{title_en}</i>")
             m2.append(f"   🗳 {p['votes']} votes{coins_str}")
             if p.get("url"):
@@ -471,7 +548,9 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
         m2.append("━━━ <b>🐦 VIRAL TWEETS</b> ━━━")
         m2.append("")
         for i, t in enumerate(x_posts[:5], 1):
-            m2.append(f"{i}. <b>{t['source']}</b>")
+            sc = t.get("score", 0)
+            bar = score_bar(sc)
+            m2.append(f"{i}. {bar} [{sc}/10] <b>{t['source']}</b>")
             m2.append(f"   {t['title'][:150]}")
             m2.append(f"   🔄 {t['retweets']:,} RTs | ❤️ {t['likes']:,}")
             if t.get("url"):
@@ -482,8 +561,14 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
         m2.append("😴 Tidak ada konten viral di social media hari ini.")
         m2.append("")
 
-    m2.append("━━━━━━━━━━━━━━━━━━━━━")
-    m2.append("🤖 <i>Crypto Alert Bot v3</i>")
+    # Score Legend
+    m2.append("━━━ <b>📊 SCORE GUIDE</b> ━━━")
+    m2.append("🔴🔴🔴 9-10 = EXTREME — harus baca!")
+    m2.append("🟠🟠 7-8 = HIGH — berita penting")
+    m2.append("🟡 5-6 = MEDIUM — worth knowing")
+    m2.append("🟢 1-4 = LOW — info biasa")
+    m2.append("")
+    m2.append("🤖 <i>Crypto Alert Bot v4</i>")
     m2.append("⚙️ <i>Otomatis setiap 08:00 WIB</i>")
 
     msg2 = "\n".join(m2)
@@ -495,9 +580,8 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
     if not messages:
         messages.append(
             f"🚨 <b>CRYPTO DAILY BRIEFING</b>\n📅 {now}\n\n"
-            f"😴 Tidak ada data hari ini.\n\n🤖 <i>Bot v3</i>"
+            f"😴 Tidak ada data hari ini.\n\n🤖 <i>Bot v4</i>"
         )
-
     return messages
 
 
@@ -507,15 +591,14 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
 
 def main():
     log.info("=" * 50)
-    log.info("🚀 Crypto Alert Bot v3 — Starting")
+    log.info("🚀 Crypto Alert Bot v4 — Starting")
     log.info("=" * 50)
 
     if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
         log.error("❌ TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID required!")
         sys.exit(1)
 
-    # ── Fetch all sources ──
-    log.info("📡 [1/4] RSS Feeds (CoinDesk, CoinTelegraph, Decrypt)...")
+    log.info("📡 [1/4] RSS Feeds...")
     rss_news = fetch_rss_news()
 
     log.info("📡 [2/4] CryptoPanic...")
@@ -531,13 +614,11 @@ def main():
     total = len(rss_news) + len(cp_posts) + len(coins) + len(x_posts)
     log.info(f"📊 Total: {total} items")
 
-    # ── Translate titles to Indonesian ──
     log.info("🌐 Translating to Bahasa Indonesia...")
-    rss_news = translate_batch(rss_news[:10])  # Translate top 10 news
-    cp_posts = translate_batch(cp_posts[:8])    # Translate top 8 social
+    rss_news = translate_batch(rss_news[:10])
+    cp_posts = translate_batch(cp_posts[:8])
     log.info("✅ Translation done")
 
-    # ── Format & send ──
     messages = format_messages(rss_news, cp_posts, coins, categories, x_posts)
 
     all_ok = True
@@ -551,7 +632,6 @@ def main():
         log.info("✅ All messages sent!")
     else:
         sys.exit(1)
-
     log.info("🏁 Done!")
 
 
