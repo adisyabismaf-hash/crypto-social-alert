@@ -5,6 +5,10 @@ on:
     - cron: '0 1 * * *'
   workflow_dispatch:
 
+# Boleh nulis ke repo: latest.json (daftar berita bernomor buat Caesar) di-commit tiap run
+permissions:
+  contents: write
+
 jobs:
   run-alert:
     runs-on: ubuntu-latest
@@ -27,3 +31,10 @@ jobs:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: python main.py
+
+      - name: Save latest.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f latest.json
+          git diff --cached --quiet || (git commit -m "alert $(date -u +%F)" && git push)

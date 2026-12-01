@@ -1,6 +1,6 @@
 """
-Crypto Social Alert Bot v4
-===========================
+Crypto Social Alert Bot v4 (bot Telegram "Andre")
+=================================================
 Monitor trending crypto from social media + breaking news.
 Features: Virality Score 1-10, Indonesian translation, multi-source.
 
@@ -14,7 +14,9 @@ Schedule: Daily at 08:00 WIB via GitHub Actions
 """
 
 import os
+import re
 import sys
+import html
 import json
 import logging
 import xml.etree.ElementTree as ET
@@ -94,6 +96,19 @@ def score_bar(score: int) -> str:
         return "🟢"        # LOW
 
 
+_STOP = set("the a an of to in for on and with is are as at by from its it this that be will new after "
+             "over into says say how why what more than about now just has have can could would not but".split())
+
+
+def _has_kw(text: str, kw: str) -> bool:
+    """Keyword cocok sebagai kata utuh ("ath" nggak lagi cocok ke "death", "ban" nggak cocok ke "bank")."""
+    return re.search(r"(?<![a-z0-9])" + re.escape(kw.lower()) + r"(?![a-z0-9])", text) is not None
+
+
+def _topic_words(title: str) -> set:
+    return {w for w in re.findall(r"[a-z0-9$]+", title.lower()) if len(w) > 2 and w not in _STOP}
+
+
 def calc_virality_score_rss(article: dict, all_articles: list) -> int:
     """
     Calculate virality score 1-10 for RSS news article.
@@ -109,24 +124,23 @@ def calc_virality_score_rss(article: dict, all_articles: list) -> int:
 
     # 1. Keyword impact
     for kw in HIGH_IMPACT:
-        if kw.lower() in full:
+        if _has_kw(full, kw):
             score += 4
             break  # Only count highest tier once
 
     for kw in MED_IMPACT:
-        if kw.lower() in full:
+        if _has_kw(full, kw):
             score += 2
             break
 
     # 2. Multi-source coverage (same topic in multiple feeds)
-    title_words = set(title.split()[:6])  # First 6 words
+    title_words = _topic_words(title)
     coverage_count = 0
     for other in all_articles:
-        if other is article:
+        if other is article or other.get("source") == article.get("source"):
             continue
-        other_words = set(other.get("title", "").lower().split()[:6])
-        overlap = len(title_words & other_words)
-        if overlap >= 3:  # 3+ shared words = same topic
+        overlap = len(title_words & _topic_words(other.get("title", "")))
+        if overlap >= 3:  # 3+ kata penting sama, dari media lain = topik sama
             coverage_count += 1
 
     if coverage_count >= 2:
@@ -162,7 +176,7 @@ def calc_virality_score_cp(post: dict) -> int:
 
     # Boost for high-impact keywords
     for kw in HIGH_IMPACT:
-        if kw.lower() in title:
+        if _has_kw(title, kw):
             score += 1
             break
 
@@ -480,121 +494,155 @@ def send_telegram(text: str) -> bool:
 # FORMATTER
 # ---------------------------------------------------------------------------
 
+def esc(text) -> str:
+    return html.escape(str(text or ""), quote=False)
+
+
+def split_message(lines: list, limit: int = 4000) -> list:
+    """Pecah jadi beberapa pesan per blok (dipisah baris kosong), supaya tag HTML nggak kepotong."""
+    blocks, cur = [], []
+    for ln in lines:
+        if ln == "":
+            if cur:
+                blocks.append("\n".join(cur))
+                cur = []
+        else:
+            cur.append(ln)
+    if cur:
+        blocks.append("\n".join(cur))
+    msgs, m = [], ""
+    for b in blocks:
+        add = b if not m else m + "\n\n" + b
+        if len(add) > limit and m:
+            msgs.append(m)
+            m = b
+        else:
+            m = add
+    if m.strip():
+        msgs.append(m)
+    return msgs
+
+
 def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]:
+    """Nomor berita global pakai huruf C (C1, C2, ...) supaya beda dari nomor Tony (AI).
+    Nomor ini dipakai bot komando Caesar: "ambil C3"."""
     now = datetime.now(WIB).strftime("%d %b %Y, %H:%M WIB")
-    messages = []
+    n = 0
+    all_items = list(rss_news[:10]) + list(cp_posts[:8]) + list(x_posts[:5])
+    red = sum(1 for x in all_items if x.get("score", 0) >= 9)
 
     # ── MSG 1: News + Coins ──
-    m1 = [f"🚨 <b>CRYPTO DAILY BRIEFING</b>", f"📅 {now}", ""]
+    m1 = ["🚨 <b>CRYPTO DAILY BRIEFING</b>", f"📅 {now}", f"🔴 Harus baca hari ini: <b>{red}</b>", ""]
 
     if coins:
         m1.append("━━━ <b>📈 TRENDING COINS</b> ━━━")
         for i, c in enumerate(coins[:7], 1):
-            rank = f" #{c['rank']}" if c['rank'] != '?' else ""
-            m1.append(f"  {i}. <b>{c['name']}</b> ({c['symbol']}){rank}")
+            rank = f" #{c['rank']}" if c['rank'] not in ('?', None) else ""
+            m1.append(f"  {i}. <b>{esc(c['name'])}</b> ({esc(c['symbol'])}){rank}")
         m1.append("")
 
     if categories:
         m1.append("📂 <b>Trending Categories:</b>")
         for cat in categories[:5]:
-            ch = cat.get("change", 0)
+            ch = cat.get("change") or 0
             arrow = "🟢" if ch > 0 else ("🔴" if ch < 0 else "⚪")
-            m1.append(f"  {arrow} {cat['name']} ({ch:+.1f}%)")
+            m1.append(f"  {arrow} {esc(cat['name'])} ({ch:+.1f}%)")
         m1.append("")
 
     if rss_news:
         m1.append("━━━ <b>📰 BREAKING NEWS (24h)</b> ━━━")
         m1.append("<i>CoinDesk • CoinTelegraph • Decrypt</i>")
         m1.append("")
-        for i, a in enumerate(rss_news[:10], 1):
+        for a in rss_news[:10]:
+            n += 1
+            a["no"] = f"C{n}"
             sc = a.get("score", 0)
-            bar = score_bar(sc)
-            title_id = a.get("title_id", a["title"])[:120]
-            title_en = a.get("title_en", a["title"])[:120]
-            m1.append(f"{i}. {bar} [{sc}/10] <b>{title_id}</b>")
-            m1.append(f"   🇬🇧 <i>{title_en}</i>")
-            m1.append(f"   📰 {a['source']}")
+            m1.append(f"C{n}. {score_bar(sc)} [{sc}/10] <b>{esc(a.get('title_id', a['title'])[:120])}</b>")
+            m1.append(f"   🇬🇧 <i>{esc(a.get('title_en', a['title'])[:120])}</i>")
+            m1.append(f"   📰 {esc(a['source'])}")
             if a.get("url"):
-                m1.append(f"   🔗 {a['url']}")
+                m1.append(f"   🔗 {esc(a['url'])}")
             m1.append("")
-
-    msg1 = "\n".join(m1)
-    if len(msg1) > 4000:
-        msg1 = msg1[:3950] + "\n\n<i>... (truncated)</i>"
-    if len(msg1.strip()) > 50:
-        messages.append(msg1)
 
     # ── MSG 2: Social + Twitter ──
     m2 = []
-
     if cp_posts:
         m2.append("━━━ <b>🔥 VIRAL SOCIAL MEDIA</b> ━━━")
         m2.append("<i>Trending di Twitter, Reddit via CryptoPanic</i>")
         m2.append("")
-        for i, p in enumerate(cp_posts[:8], 1):
+        for p in cp_posts[:8]:
+            n += 1
+            p["no"] = f"C{n}"
             sc = p.get("score", 0)
-            bar = score_bar(sc)
-            coins_str = f" | 🪙 {p['coins']}" if p.get("coins") else ""
-            title_id = p.get("title_id", p["title"])[:120]
-            title_en = p.get("title_en", p["title"])[:120]
-            m2.append(f"{i}. {bar} [{sc}/10] {p['sentiment']} <b>{title_id}</b>")
-            m2.append(f"   🇬🇧 <i>{title_en}</i>")
+            coins_str = f" | 🪙 {esc(p['coins'])}" if p.get("coins") else ""
+            m2.append(f"C{n}. {score_bar(sc)} [{sc}/10] {p['sentiment']} <b>{esc(p.get('title_id', p['title'])[:120])}</b>")
+            m2.append(f"   🇬🇧 <i>{esc(p.get('title_en', p['title'])[:120])}</i>")
             m2.append(f"   🗳 {p['votes']} votes{coins_str}")
             if p.get("url"):
-                m2.append(f"   🔗 {p['url']}")
+                m2.append(f"   🔗 {esc(p['url'])}")
             m2.append("")
 
     if x_posts:
         m2.append("━━━ <b>🐦 VIRAL TWEETS</b> ━━━")
         m2.append("")
-        for i, t in enumerate(x_posts[:5], 1):
+        for t in x_posts[:5]:
+            n += 1
+            t["no"] = f"C{n}"
             sc = t.get("score", 0)
-            bar = score_bar(sc)
-            m2.append(f"{i}. {bar} [{sc}/10] <b>{t['source']}</b>")
-            m2.append(f"   {t['title'][:150]}")
+            m2.append(f"C{n}. {score_bar(sc)} [{sc}/10] <b>{esc(t['source'])}</b>")
+            m2.append(f"   {esc(t['title'][:150])}")
             m2.append(f"   🔄 {t['retweets']:,} RTs | ❤️ {t['likes']:,}")
             if t.get("url"):
-                m2.append(f"   🔗 {t['url']}")
+                m2.append(f"   🔗 {esc(t['url'])}")
             m2.append("")
 
     if not cp_posts and not x_posts:
         m2.append("😴 Tidak ada konten viral di social media hari ini.")
         m2.append("")
 
-    # Score Legend
-    m2.append("━━━ <b>📊 SCORE GUIDE</b> ━━━")
-    m2.append("🔴🔴🔴 9-10 = EXTREME — harus baca!")
-    m2.append("🟠🟠 7-8 = HIGH — berita penting")
-    m2.append("🟡 5-6 = MEDIUM — worth knowing")
-    m2.append("🟢 1-4 = LOW — info biasa")
+    m2.append("━━━ <b>📊 SCORE GUIDE</b> ━━━\n"
+              "🔴🔴🔴 9-10 = EXTREME — harus baca!\n"
+              "🟠🟠 7-8 = HIGH — berita penting\n"
+              "🟡 5-6 = MEDIUM — worth knowing\n"
+              "🟢 1-4 = LOW — info biasa")
     m2.append("")
-    m2.append("🤖 <i>Crypto Alert Bot v4</i>")
-    m2.append("⚙️ <i>Otomatis setiap 08:00 WIB</i>")
+    m2.append("🤖 <i>Crypto Alert Bot v4</i> · ⚙️ <i>Otomatis setiap 08:00 WIB</i>\n"
+              "💬 <i>Ambil berita: ketik ambil C3 di grup (Caesar)</i>")
 
-    msg2 = "\n".join(m2)
-    if len(msg2) > 4000:
-        msg2 = msg2[:3950] + "\n\n<i>... (truncated)</i>"
-    if len(msg2.strip()) > 50:
-        messages.append(msg2)
-
+    messages = split_message(m1) + split_message(m2)
     if not messages:
-        messages.append(
-            f"🚨 <b>CRYPTO DAILY BRIEFING</b>\n📅 {now}\n\n"
-            f"😴 Tidak ada data hari ini.\n\n🤖 <i>Bot v4</i>"
-        )
+        messages.append(f"🚨 <b>CRYPTO DAILY BRIEFING</b>\n📅 {now}\n\n😴 Tidak ada data hari ini.")
     return messages
+
+
+def write_latest(rss_news, cp_posts, x_posts, coins, path="latest.json"):
+    """Simpan daftar berita bernomor (C1, C2, ...) buat bot komando Caesar."""
+    items = []
+    for it in list(rss_news) + list(cp_posts) + list(x_posts):
+        if not it.get("no"):
+            continue
+        title_en = it.get("title_en") or it.get("title")
+        d = {"no": it["no"], "score": it.get("score"), "title": title_en,
+             "title_id": it.get("title_id") if it.get("title_id") != title_en else None,
+             "url": it.get("url"), "source": it.get("source"),
+             "votes": it.get("votes"), "coins": it.get("coins"), "retweets": it.get("retweets")}
+        items.append({k: v for k, v in d.items() if v not in (None, "")})
+    data = {"bot": "Andre", "track": "crypto", "sent": datetime.now(WIB).strftime("%Y-%m-%d %H:%M WIB"),
+            "trending_coins": [f"{c['name']} ({c['symbol']})" for c in coins[:7]], "items": items}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
 
 
 # ---------------------------------------------------------------------------
 # MAIN
 # ---------------------------------------------------------------------------
 
-def main():
+def main(dry_run: bool = False):
     log.info("=" * 50)
     log.info("🚀 Crypto Alert Bot v4 — Starting")
     log.info("=" * 50)
 
-    if not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID:
+    if not dry_run and (not TELEGRAM_BOT_TOKEN or not TELEGRAM_CHAT_ID):
         log.error("❌ TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID required!")
         sys.exit(1)
 
@@ -620,6 +668,13 @@ def main():
     log.info("✅ Translation done")
 
     messages = format_messages(rss_news, cp_posts, coins, categories, x_posts)
+    write_latest(rss_news, cp_posts, x_posts, coins)
+
+    if dry_run:
+        sys.stdout.reconfigure(encoding="utf-8")
+        for i, m in enumerate(messages, 1):
+            print(f"\n===== PESAN {i}/{len(messages)} ({len(m)} karakter) =====\n{m}")
+        return
 
     all_ok = True
     for i, msg in enumerate(messages, 1):
@@ -636,4 +691,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    # python main.py --dry-run  -> ambil berita, tampilkan di layar, tidak kirim ke Telegram
+    main(dry_run="--dry-run" in sys.argv or os.environ.get("DRY_RUN") == "1")
