@@ -6,7 +6,7 @@ Features: Virality Score 1-10, Indonesian translation, multi-source.
 
 Data Sources (all FREE):
   1. RSS Feeds (NO key) — CoinDesk, CoinTelegraph, Decrypt
-  2. CryptoPanic (free key) — trending from Twitter, Reddit
+  2. (CryptoPanic dihapus Des 2026: API-nya udah nggak gratis)
   3. CoinGecko (free key) — trending coins
   4. X/Twitter (OPTIONAL, paid) — viral tweets
 
@@ -32,11 +32,9 @@ from email.utils import parsedate_to_datetime
 
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
-CRYPTOPANIC_API_KEY = os.environ.get("CRYPTOPANIC_API_KEY", "")
 COINGECKO_API_KEY = os.environ.get("COINGECKO_API_KEY", "")
 X_BEARER_TOKEN = os.environ.get("X_BEARER_TOKEN", "")
 
-MIN_VOTES_CRYPTOPANIC = 3
 MIN_RETWEETS_X = 500
 NEWS_MAX_AGE_HOURS = 24
 
@@ -153,34 +151,6 @@ def calc_virality_score_rss(article: dict, all_articles: list) -> int:
         score += 1
 
     return min(max(score, 1), 10)  # Clamp 1-10
-
-
-def calc_virality_score_cp(post: dict) -> int:
-    """Calculate virality score for CryptoPanic post based on votes."""
-    votes = post.get("votes", 0)
-    title = post.get("title", "").lower()
-
-    # Map votes to base score
-    if votes >= 50:
-        score = 9
-    elif votes >= 30:
-        score = 7
-    elif votes >= 15:
-        score = 6
-    elif votes >= 8:
-        score = 5
-    elif votes >= 5:
-        score = 4
-    else:
-        score = 3
-
-    # Boost for high-impact keywords
-    for kw in HIGH_IMPACT:
-        if _has_kw(title, kw):
-            score += 1
-            break
-
-    return min(max(score, 1), 10)
 
 
 def calc_virality_score_tweet(tweet: dict) -> int:
@@ -349,54 +319,6 @@ def fetch_rss_news() -> list[dict]:
     unique.sort(key=lambda x: x["score"], reverse=True)
     log.info(f"✅ RSS Total: {len(unique)} articles")
     return unique[:15]
-
-
-# ---------------------------------------------------------------------------
-# SOURCE 2: CryptoPanic
-# ---------------------------------------------------------------------------
-
-def fetch_cryptopanic_trending() -> list[dict]:
-    if not CRYPTOPANIC_API_KEY:
-        log.warning("⚠️  CRYPTOPANIC_API_KEY not set — skipping")
-        return []
-
-    results = []
-    for kind in ["news", "media"]:
-        url = (
-            f"https://cryptopanic.com/api/free/v1/posts/"
-            f"?auth_token={CRYPTOPANIC_API_KEY}"
-            f"&filter=hot&kind={kind}&public=true"
-        )
-        data = http_get(url)
-        if not data or "results" not in data:
-            continue
-        for post in data["results"]:
-            votes = post.get("votes", {})
-            total = sum([
-                votes.get("positive", 0), votes.get("negative", 0),
-                votes.get("important", 0), votes.get("liked", 0),
-                votes.get("lol", 0), votes.get("toxic", 0),
-                votes.get("saved", 0),
-            ])
-            pos = votes.get("positive", 0)
-            neg = votes.get("negative", 0)
-            sentiment = "🟢" if pos > neg else ("🔴" if neg > pos else "⚪")
-            source_info = post.get("source", {})
-            src = source_info.get("title", "?") if isinstance(source_info, dict) else str(source_info)
-            currencies = post.get("currencies", [])
-            coins = ", ".join([c.get("code", "?") for c in currencies]) if currencies else ""
-
-            entry = {
-                "title": post.get("title", ""), "url": post.get("url", ""),
-                "source": src, "votes": total, "sentiment": sentiment, "coins": coins,
-            }
-            entry["score"] = calc_virality_score_cp(entry)
-            results.append(entry)
-
-    filtered = [r for r in results if r["votes"] >= MIN_VOTES_CRYPTOPANIC]
-    filtered.sort(key=lambda x: x["score"], reverse=True)
-    log.info(f"✅ CryptoPanic: {len(filtered)} trending")
-    return filtered[:10]
 
 
 # ---------------------------------------------------------------------------
@@ -596,9 +518,6 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
                 m2.append(f"   🔗 {esc(t['url'])}")
             m2.append("")
 
-    if not cp_posts and not x_posts:
-        m2.append("😴 Tidak ada konten viral di social media hari ini.")
-        m2.append("")
 
     m2.append("━━━ <b>📊 SCORE GUIDE</b> ━━━\n"
               "🔴🔴🔴 9-10 = EXTREME — harus baca!\n"
@@ -646,17 +565,18 @@ def main(dry_run: bool = False):
         log.error("❌ TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID required!")
         sys.exit(1)
 
-    log.info("📡 [1/4] RSS Feeds...")
+    log.info("📡 [1/3] RSS Feeds...")
     rss_news = fetch_rss_news()
 
-    log.info("📡 [2/4] CryptoPanic...")
-    cp_posts = fetch_cryptopanic_trending()
+    # CryptoPanic dihapus (API berbayar sejak 2026). Bagian "viral social" di format_messages
+    # dibiarkan, jadi sumber social lain bisa dipasang lagi lewat cp_posts.
+    cp_posts = []
 
-    log.info("📡 [3/4] CoinGecko Trending...")
+    log.info("📡 [2/3] CoinGecko Trending...")
     result = fetch_trending_coins()
     coins, categories = result if isinstance(result, tuple) else ([], [])
 
-    log.info("📡 [4/4] X/Twitter...")
+    log.info("📡 [3/3] X/Twitter...")
     x_posts = fetch_x_viral_crypto()
 
     total = len(rss_news) + len(cp_posts) + len(coins) + len(x_posts)
