@@ -1,7 +1,7 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-02 01:29 WIB",
+ "sent": "2026-12-02 01:36 WIB",
  "trending_coins": [
   "AsenseAI (ASENSE)",
   "Official Trump (TRUMP)",
@@ -24,7 +24,7 @@
    "no": "C2",
    "score": 8,
    "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-   "title_id": "Bitcoin melonjak ke $61.000 setelah mengalami bulan terburuk sejak 2022; arus keluar ETF terjadi selama sembilan hari berturut-turut",
+   "title_id": "Bitcoin melonjak ke $61.000 setelah bulan terburuk sejak 2022; arus keluar ETF terjadi selama sembilan hari berturut-turut",
    "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
    "source": "CoinDesk"
   },
@@ -48,7 +48,7 @@
    "no": "C5",
    "score": 7,
    "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-   "title_id": "Peretasan bank Prancis senilai $133 juta menjadi perampokan terkait kripto terbesar di bulan November: PeckShield",
+   "title_id": "Peretasan bank Prancis senilai $133 juta menjadi pencurian terkait kripto terbesar di bulan November: PeckShield",
    "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
