@@ -2,7 +2,7 @@ name: Crypto Social Alert
 
 on:
   schedule:
-    - cron: '0 1 * * *'
+    - cron: '17 0 * * *'   # 00:17 UTC = 07:17 WIB (hindari menit :00 yang paling rame di GitHub)
   workflow_dispatch:
 
 # Boleh nulis ke repo: latest.json (daftar berita bernomor buat Caesar) di-commit tiap run
