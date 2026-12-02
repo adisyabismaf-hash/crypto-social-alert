@@ -5,7 +5,7 @@ Monitor trending crypto from social media + breaking news.
 Features: Virality Score 1-10, Indonesian translation, multi-source.
 
 Data Sources (all FREE):
-  1. RSS Feeds (NO key) — CoinDesk, CoinTelegraph, Decrypt
+  1. RSS Feeds (NO key) — CoinDesk, CoinTelegraph, Decrypt, The Block, Bitcoin Magazine
   2. (CryptoPanic dihapus Des 2026: API-nya udah nggak gratis)
   3. CoinGecko (free key) — trending coins
   4. X/Twitter (OPTIONAL, paid) — viral tweets
@@ -42,6 +42,8 @@ RSS_FEEDS = {
     "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
     "CoinTelegraph": "https://cointelegraph.com/rss",
     "Decrypt": "https://decrypt.co/feed",
+    "The Block": "https://www.theblock.co/rss.xml",
+    "Bitcoin Magazine": "https://bitcoinmagazine.com/feed",
 }
 
 WIB = timezone(timedelta(hours=7))
@@ -271,7 +273,7 @@ def translate_batch(items: list[dict]) -> list[dict]:
 # ---------------------------------------------------------------------------
 
 def fetch_rss_news() -> list[dict]:
-    """Fetch latest crypto news from CoinDesk, CoinTelegraph, Decrypt."""
+    """Fetch latest crypto news from all RSS_FEEDS."""
     results = []
     for source_name, feed_url in RSS_FEEDS.items():
         log.info(f"  📰 {source_name}...")
@@ -317,6 +319,19 @@ def fetch_rss_news() -> list[dict]:
         article["score"] = calc_virality_score_rss(article, unique)
 
     unique.sort(key=lambda x: x["score"], reverse=True)
+
+    # Gabung cerita yang sama dari beberapa media jadi satu baris (simpan yang skornya paling tinggi)
+    merged = []
+    for art in unique:
+        words = _topic_words(art["title"])
+        twin = next((m for m in merged if len(words & _topic_words(m["title"])) >= 3), None)
+        if twin:
+            if art["source"] not in twin["outlets"]:
+                twin["outlets"].append(art["source"])
+            continue
+        art["outlets"] = [art["source"]]
+        merged.append(art)
+    unique = merged
     log.info(f"✅ RSS Total: {len(unique)} articles")
     return unique[:15]
 
@@ -473,7 +488,7 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
 
     if rss_news:
         m1.append("━━━ <b>📰 BREAKING NEWS (24h)</b> ━━━")
-        m1.append("<i>CoinDesk • CoinTelegraph • Decrypt</i>")
+        m1.append(f"<i>{esc(' • '.join(RSS_FEEDS))}</i>")
         m1.append("")
         for a in rss_news[:10]:
             n += 1
@@ -481,7 +496,7 @@ def format_messages(rss_news, cp_posts, coins, categories, x_posts) -> list[str]
             sc = a.get("score", 0)
             m1.append(f"C{n}. {score_bar(sc)} [{sc}/10] <b>{esc(a.get('title_id', a['title'])[:120])}</b>")
             m1.append(f"   🇬🇧 <i>{esc(a.get('title_en', a['title'])[:120])}</i>")
-            m1.append(f"   📰 {esc(a['source'])}")
+            m1.append(f"   📰 {esc(', '.join(a.get('outlets') or [a['source']]))}")
             if a.get("url"):
                 m1.append(f"   🔗 {esc(a['url'])}")
             m1.append("")
@@ -543,7 +558,7 @@ def write_latest(rss_news, cp_posts, x_posts, coins, path="latest.json"):
         title_en = it.get("title_en") or it.get("title")
         d = {"no": it["no"], "score": it.get("score"), "title": title_en,
              "title_id": it.get("title_id") if it.get("title_id") != title_en else None,
-             "url": it.get("url"), "source": it.get("source"),
+             "url": it.get("url"), "source": ", ".join(it.get("outlets") or [it.get("source") or ""]),
              "votes": it.get("votes"), "coins": it.get("coins"), "retweets": it.get("retweets")}
         items.append({k: v for k, v in d.items() if v not in (None, "")})
     data = {"bot": "Andre", "track": "crypto", "sent": datetime.now(WIB).strftime("%Y-%m-%d %H:%M WIB"),
