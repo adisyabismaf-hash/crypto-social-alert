@@ -1,96 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-02 01:36 WIB",
+ "sent": "2026-12-03 20:41 WIB",
  "trending_coins": [
-  "AsenseAI (ASENSE)",
-  "Official Trump (TRUMP)",
-  "World Liberty Financial (WLFI)",
   "Bitcoin (BTC)",
-  "EVAA Protocol (EVAA)",
-  "Pudgy Penguins (PENGU)",
-  "Extended (XTEN)"
+  "Quantus (QTC)",
+  "Algorand (ALGO)",
+  "Quantum Resistant Ledger (QRL)",
+  "Starknet (STRK)",
+  "Hyperliquid (HYPE)",
+  "Solana (SOL)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 9,
-   "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
-   "title_id": "Cosmos Hub berencana memulai ulang setelah pemadaman darurat selama 12 jam",
-   "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 10,
+   "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+   "title_id": "Bitcoin anjlok 15% di tengah peringatan kriptografi yang kembali muncul saat likuidasi mencapai lebih dari $2 miliar",
+   "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+   "source": "The Block, CoinDesk, Decrypt"
   },
   {
    "no": "C2",
-   "score": 8,
-   "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
-   "title_id": "Bitcoin melonjak ke $61.000 setelah bulan terburuk sejak 2022; arus keluar ETF terjadi selama sembilan hari berturut-turut",
-   "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+   "score": 9,
+   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+   "title_id": "Crypto Long & Short: Pasokan stablecoin stagnan, tetapi pembayaran naik 45%",
+   "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
    "source": "CoinDesk"
   },
   {
    "no": "C3",
-   "score": 7,
-   "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-   "title_id": "Eksekutif Binance menangani dana yang terkait dengan pengedar narkoba setelah penyelesaian senilai $4,3 miliar AS: Laporan",
-   "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-   "source": "CoinDesk"
+   "score": 8,
+   "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+   "title_id": "Berita terkini: Bitcoin anjlok di bawah $53.000 saat AS mengeluarkan peringatan terkait komputasi kuantum",
+   "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+   "source": "CoinDesk, CoinTelegraph"
   },
   {
    "no": "C4",
-   "score": 7,
-   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-   "title_id": "OpenAI berupaya keras untuk menutup putaran pendanaan senilai $20 miliar setelah menurunkan valuasi",
-   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-   "source": "CoinDesk"
+   "score": 8,
+   "title": "Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
+   "title_id": "Saham Strategy (MSTR) Anjlok 18% ke Level Terendah Sejak Awal 2024 seiring dengan Anjloknya Bitcoin",
+   "url": "https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash",
+   "source": "Bitcoin Magazine"
   },
   {
    "no": "C5",
    "score": 7,
-   "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-   "title_id": "Peretasan bank Prancis senilai $133 juta menjadi pencurian terkait kripto terbesar di bulan November: PeckShield",
-   "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+   "title_id": "CEO Binance Teng meminta maaf atas peretasan senilai $6,3 miliar di Korea Utara, tidak menyebutkan batas waktu dana keamanan",
+   "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+   "source": "CoinDesk"
   },
   {
    "no": "C6",
    "score": 7,
-   "title": "Mercado Bitcoin restores more trading services after $49M hack",
-   "title_id": "Mercado Bitcoin memulihkan lebih banyak layanan perdagangan setelah peretasan senilai $49 juta",
-   "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+   "title_id": "Persetujuan FINRA untuk Alpaca dapat membawa saham berwujud token ke ratusan broker dan perusahaan fintech",
+   "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+   "source": "CoinDesk, The Block"
   },
   {
    "no": "C7",
    "score": 7,
-   "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-   "title_id": "Merger SpaceX-Tesla Semakin Dekat—Dan Bersamanya, Tumpukan Bitcoin senilai $1,8 Miliar",
-   "url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
-   "source": "Decrypt"
+   "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+   "title_id": "ApeCoin turun 18% setelah pelaku eksploitasi mengubah 1 APE menjadi $9,9 juta",
+   "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C8",
-   "score": 6,
-   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-   "title_id": "Penipu di Las Vegas divonis 12 tahun penjara atas skema penambangan kripto AI palsu senilai $24 juta",
-   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-   "source": "CoinDesk"
+   "score": 7,
+   "title": "Frozen USD1 from Binance hack returned to exchange",
+   "title_id": "USD1 yang dibekukan dari peretasan Binance dikembalikan ke bursa",
+   "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C9",
-   "score": 6,
-   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-   "title_id": "Trump Media meminjam $450 juta dengan jaminan Bitcoin-nya untuk melunasi utang yang digunakan untuk membeli BTC",
-   "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-   "source": "CoinDesk"
+   "score": 7,
+   "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+   "title_id": "EKSKLUSIF: Bagaimana THORChain membuka kembali perdagangan Ether setelah peretasan Bybit senilai $1,5 Miliar",
+   "url": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C10",
-   "score": 6,
-   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-   "title_id": "AI Anthropic menemukan cara baru untuk menyerang enkripsi, tetapi tidak menimbulkan konsekuensi 'dunia nyata'",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-   "source": "CoinDesk"
+   "score": 7,
+   "title": "StoneX raises Hut 8 price target to $183 on $7.2 billion AI data center lease",
+   "title_id": "StoneX menaikkan target harga Hut 8 menjadi $183 berdasarkan nilai sewa pusat data AI sebesar $7,2 miliar",
+   "url": "https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025",
+   "source": "The Block"
   }
  ]
 }
