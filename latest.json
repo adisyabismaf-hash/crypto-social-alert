@@ -1,67 +1,51 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-04 17:43 WIB",
+ "sent": "2026-12-04 20:28 WIB",
  "trending_coins": [
   "Bitcoin (BTC)",
-  "EVAA Protocol (EVAA)",
-  "Quantum Resistant Ledger (QRL)",
+  "Zcash (ZEC)",
   "Starknet (STRK)",
-  "Solana (SOL)",
-  "Ethereum (ETH)",
-  "NEAR Protocol (NEAR)"
+  "EVAA Protocol (EVAA)",
+  "Quantus (QTC)",
+  "XRP (XRP)",
+  "Ethereum (ETH)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-   "title_id": "Saham kripto anjlok seiring kenaikan saham keamanan siber akibat kekhawatiran keamanan AI",
-   "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph, Bitcoin Magazine"
+   "score": 9,
+   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+   "title_id": "Bitcoin Anjlok ke Level Terendah dalam Dua Tahun: Bukan Hanya Karena Kekhawatiran Terhadap AI dan Komputasi Kuantum",
+   "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+   "source": "Decrypt, The Block, CoinDesk"
   },
   {
    "no": "C2",
-   "score": 10,
-   "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
-   "title_id": "Bitcoin anjlok 15% di tengah peringatan kriptografi yang kembali muncul saat likuidasi mencapai lebih dari $2 miliar",
-   "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
-   "source": "The Block, CoinDesk"
-  },
-  {
-   "no": "C3",
-   "score": 9,
-   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-   "title_id": "Bitcoin Anjlok ke Level Terendah dalam Dua Tahun: Bukan Hanya Karena Kekhawatiran Terkait AI dan Komputasi Kuantum",
-   "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-   "source": "Decrypt, The Block, CoinTelegraph, CoinDesk"
-  },
-  {
-   "no": "C4",
    "score": 9,
    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-   "title_id": "ApeCoin Turun ke Level Terendah Sepanjang Masa Setelah Eksploitasi ApeChain Menghasilkan 268 Juta APE",
+   "title_id": "ApeCoin Turun ke Titik Terendah Sepanjang Masa Setelah Eksploitasi ApeChain Menghasilkan 268 Juta APE",
    "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
    "source": "Decrypt"
   },
   {
-   "no": "C5",
+   "no": "C3",
    "score": 9,
-   "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
-   "title_id": "Elon Musk Mengatakan ‘Masa Depan Jangka Panjang Bitcoin Bagus’ Meski Alami Penurunan Harga",
-   "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
-   "source": "Bitcoin Magazine, Decrypt, The Block"
+   "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+   "title_id": "ETF Bitcoin kehilangan $716 juta seiring lonjakan volume di tengah ‘hari kapitulasi terbesar sepanjang masa’",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+   "source": "The Block"
   },
   {
-   "no": "C6",
+   "no": "C4",
    "score": 8,
    "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
    "title_id": "Metaplanet Jepang mungkin akan menjual bitcoin senilai $400 juta, meninggalkan target 100.000 BTC",
    "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-   "source": "CoinDesk, CoinTelegraph, The Block"
+   "source": "CoinDesk, CoinTelegraph, Decrypt, The Block"
   },
   {
-   "no": "C7",
+   "no": "C5",
    "score": 8,
    "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
    "title_id": "Strategi Saylor memiliki dana tunai untuk bertahan dari anjloknya harga bitcoin, tetapi ujian sesungguhnya akan datang pada September 2027",
@@ -69,28 +53,44 @@
    "source": "CoinDesk, The Block"
   },
   {
+   "no": "C6",
+   "score": 8,
+   "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+   "title_id": "Saham kripto anjlok seiring kenaikan saham keamanan siber akibat kekhawatiran keamanan AI",
+   "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C7",
+   "score": 6,
+   "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+   "title_id": "Pendiri bersama MakerDAO, Rune Christensen, meninggalkan dewan Sky 3 hari setelah mengatakan bahwa ia akan tetap bertahan",
+   "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+   "source": "CoinDesk, The Block"
+  },
+  {
    "no": "C8",
-   "score": 7,
-   "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
-   "title_id": "Pengembang Bitcoin Menjadikan Tanda Tangan Pasca-Kuantum sebagai Prioritas Utama, Menargetkan Proposal Bulan Januari",
-   "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
-   "source": "Bitcoin Magazine, Decrypt, CoinDesk"
+   "score": 6,
+   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+   "title_id": "Para pengembang Bitcoin Core menjanjikan usulan perbaikan kuantum paling lambat akhir Januari 2027",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+   "source": "CoinDesk, CoinTelegraph, Decrypt"
   },
   {
    "no": "C9",
+   "score": 6,
+   "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
+   "title_id": "Ark menjual saham Cloudflare senilai $21,7 juta, membeli saham Coinbase dan Circle masing-masing senilai $13 juta",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
+   "source": "The Block, CoinDesk"
+  },
+  {
+   "no": "C10",
    "score": 6,
    "title": "Lido expands into lending with checks for stolen crypto collateral",
    "title_id": "Lido berekspansi ke bisnis pinjaman dengan pemeriksaan terhadap agunan kripto curian",
    "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
    "source": "The Block"
-  },
-  {
-   "no": "C10",
-   "score": 5,
-   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-   "title_id": "Hampir 7 juta bitcoin menghadapi ancaman kuantum. Inilah yang mungkin terjadi jika kriptografi berhasil dibobol",
-   "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-   "source": "CoinDesk"
   }
  ]
 }
