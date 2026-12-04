@@ -1,96 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-03 20:41 WIB",
+ "sent": "2026-12-04 17:43 WIB",
  "trending_coins": [
   "Bitcoin (BTC)",
-  "Quantus (QTC)",
-  "Algorand (ALGO)",
+  "EVAA Protocol (EVAA)",
   "Quantum Resistant Ledger (QRL)",
   "Starknet (STRK)",
-  "Hyperliquid (HYPE)",
-  "Solana (SOL)"
+  "Solana (SOL)",
+  "Ethereum (ETH)",
+  "NEAR Protocol (NEAR)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 10,
-   "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
-   "title_id": "Bitcoin anjlok 15% di tengah peringatan kriptografi yang kembali muncul saat likuidasi mencapai lebih dari $2 miliar",
-   "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
-   "source": "The Block, CoinDesk, Decrypt"
+   "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+   "title_id": "Saham kripto anjlok seiring kenaikan saham keamanan siber akibat kekhawatiran keamanan AI",
+   "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph, Bitcoin Magazine"
   },
   {
    "no": "C2",
-   "score": 9,
-   "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-   "title_id": "Crypto Long & Short: Pasokan stablecoin stagnan, tetapi pembayaran naik 45%",
-   "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-   "source": "CoinDesk"
+   "score": 10,
+   "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+   "title_id": "Bitcoin anjlok 15% di tengah peringatan kriptografi yang kembali muncul saat likuidasi mencapai lebih dari $2 miliar",
+   "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+   "source": "The Block, CoinDesk"
   },
   {
    "no": "C3",
-   "score": 8,
-   "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-   "title_id": "Berita terkini: Bitcoin anjlok di bawah $53.000 saat AS mengeluarkan peringatan terkait komputasi kuantum",
-   "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-   "source": "CoinDesk, CoinTelegraph"
+   "score": 9,
+   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+   "title_id": "Bitcoin Anjlok ke Level Terendah dalam Dua Tahun: Bukan Hanya Karena Kekhawatiran Terkait AI dan Komputasi Kuantum",
+   "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+   "source": "Decrypt, The Block, CoinTelegraph, CoinDesk"
   },
   {
    "no": "C4",
-   "score": 8,
-   "title": "Strategy Stock (MSTR) Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
-   "title_id": "Saham Strategy (MSTR) Anjlok 18% ke Level Terendah Sejak Awal 2024 seiring dengan Anjloknya Bitcoin",
-   "url": "https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash",
-   "source": "Bitcoin Magazine"
+   "score": 9,
+   "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+   "title_id": "ApeCoin Turun ke Level Terendah Sepanjang Masa Setelah Eksploitasi ApeChain Menghasilkan 268 Juta APE",
+   "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+   "source": "Decrypt"
   },
   {
    "no": "C5",
-   "score": 7,
-   "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-   "title_id": "CEO Binance Teng meminta maaf atas peretasan senilai $6,3 miliar di Korea Utara, tidak menyebutkan batas waktu dana keamanan",
-   "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-   "source": "CoinDesk"
+   "score": 9,
+   "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
+   "title_id": "Elon Musk Mengatakan ‘Masa Depan Jangka Panjang Bitcoin Bagus’ Meski Alami Penurunan Harga",
+   "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
+   "source": "Bitcoin Magazine, Decrypt, The Block"
   },
   {
    "no": "C6",
-   "score": 7,
-   "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
-   "title_id": "Persetujuan FINRA untuk Alpaca dapat membawa saham berwujud token ke ratusan broker dan perusahaan fintech",
-   "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
-   "source": "CoinDesk, The Block"
+   "score": 8,
+   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+   "title_id": "Metaplanet Jepang mungkin akan menjual bitcoin senilai $400 juta, meninggalkan target 100.000 BTC",
+   "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+   "source": "CoinDesk, CoinTelegraph, The Block"
   },
   {
    "no": "C7",
-   "score": 7,
-   "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-   "title_id": "ApeCoin turun 18% setelah pelaku eksploitasi mengubah 1 APE menjadi $9,9 juta",
-   "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 8,
+   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+   "title_id": "Strategi Saylor memiliki dana tunai untuk bertahan dari anjloknya harga bitcoin, tetapi ujian sesungguhnya akan datang pada September 2027",
+   "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+   "source": "CoinDesk, The Block"
   },
   {
    "no": "C8",
    "score": 7,
-   "title": "Frozen USD1 from Binance hack returned to exchange",
-   "title_id": "USD1 yang dibekukan dari peretasan Binance dikembalikan ke bursa",
-   "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
+   "title_id": "Pengembang Bitcoin Menjadikan Tanda Tangan Pasca-Kuantum sebagai Prioritas Utama, Menargetkan Proposal Bulan Januari",
+   "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+   "source": "Bitcoin Magazine, Decrypt, CoinDesk"
   },
   {
    "no": "C9",
-   "score": 7,
-   "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-   "title_id": "EKSKLUSIF: Bagaimana THORChain membuka kembali perdagangan Ether setelah peretasan Bybit senilai $1,5 Miliar",
-   "url": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 6,
+   "title": "Lido expands into lending with checks for stolen crypto collateral",
+   "title_id": "Lido berekspansi ke bisnis pinjaman dengan pemeriksaan terhadap agunan kripto curian",
+   "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+   "source": "The Block"
   },
   {
    "no": "C10",
-   "score": 7,
-   "title": "StoneX raises Hut 8 price target to $183 on $7.2 billion AI data center lease",
-   "title_id": "StoneX menaikkan target harga Hut 8 menjadi $183 berdasarkan nilai sewa pusat data AI sebesar $7,2 miliar",
-   "url": "https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025",
-   "source": "The Block"
+   "score": 5,
+   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+   "title_id": "Hampir 7 juta bitcoin menghadapi ancaman kuantum. Inilah yang mungkin terjadi jika kriptografi berhasil dibobol",
+   "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+   "source": "CoinDesk"
   }
  ]
 }
