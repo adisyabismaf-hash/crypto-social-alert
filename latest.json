@@ -1,32 +1,32 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-04 20:28 WIB",
+ "sent": "2026-12-05 14:57 WIB",
  "trending_coins": [
   "Bitcoin (BTC)",
-  "Zcash (ZEC)",
-  "Starknet (STRK)",
-  "EVAA Protocol (EVAA)",
-  "Quantus (QTC)",
-  "XRP (XRP)",
-  "Ethereum (ETH)"
+  "Hyperliquid (HYPE)",
+  "Ethereum (ETH)",
+  "Solana (SOL)",
+  "Sui (SUI)",
+  "Algorand (ALGO)",
+  "NEAR Protocol (NEAR)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 9,
-   "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-   "title_id": "Bitcoin Anjlok ke Level Terendah dalam Dua Tahun: Bukan Hanya Karena Kekhawatiran Terhadap AI dan Komputasi Kuantum",
-   "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-   "source": "Decrypt, The Block, CoinDesk"
+   "score": 10,
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+   "title_id": "Trump Media dilaporkan terkena margin call pada pinjaman senilai $200 juta yang dijamin oleh bitcoin",
+   "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+   "source": "CoinDesk, The Block, Bitcoin Magazine, CoinTelegraph, Decrypt"
   },
   {
    "no": "C2",
-   "score": 9,
-   "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-   "title_id": "ApeCoin Turun ke Titik Terendah Sepanjang Masa Setelah Eksploitasi ApeChain Menghasilkan 268 Juta APE",
-   "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-   "source": "Decrypt"
+   "score": 10,
+   "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+   "title_id": "Bitcoin makin merosot, turun di bawah $46.000 untuk pertama kalinya dalam hampir tiga tahun",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+   "source": "CoinDesk, The Block, Bitcoin Magazine"
   },
   {
    "no": "C3",
@@ -39,58 +39,58 @@
   {
    "no": "C4",
    "score": 8,
-   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-   "title_id": "Metaplanet Jepang mungkin akan menjual bitcoin senilai $400 juta, meninggalkan target 100.000 BTC",
-   "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-   "source": "CoinDesk, CoinTelegraph, Decrypt, The Block"
+   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+   "title_id": "ARK Milik Cathie Wood Membeli Saham Kripto Senilai $37 Juta, ETF Bitcoin Saat Pasar Anjlok",
+   "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+   "source": "Decrypt, The Block, CoinDesk"
   },
   {
    "no": "C5",
    "score": 8,
-   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-   "title_id": "Strategi Saylor memiliki dana tunai untuk bertahan dari anjloknya harga bitcoin, tetapi ujian sesungguhnya akan datang pada September 2027",
-   "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-   "source": "CoinDesk, The Block"
+   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+   "title_id": "StanChart memangkas target harga bitcoin, Metaplanet mungkin menjual BTC-nya senilai $320 juta, dan banyak lagi",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+   "source": "The Block, CoinDesk, Decrypt, CoinTelegraph"
   },
   {
    "no": "C6",
    "score": 8,
-   "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-   "title_id": "Saham kripto anjlok seiring kenaikan saham keamanan siber akibat kekhawatiran keamanan AI",
-   "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+   "title_id": "Salah satu pendiri F2Pool mendukung peningkatan bitcoin pascakuantum karena para pengembang menargetkan proposal pada bulan Januari",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+   "source": "The Block, CoinTelegraph, Decrypt, Bitcoin Magazine"
   },
   {
    "no": "C7",
-   "score": 6,
-   "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-   "title_id": "Pendiri bersama MakerDAO, Rune Christensen, meninggalkan dewan Sky 3 hari setelah mengatakan bahwa ia akan tetap bertahan",
-   "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
-   "source": "CoinDesk, The Block"
+   "score": 7,
+   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+   "title_id": "FinCEN menunda larangan transfer MEXC selama 30 hari saat bursa berupaya mencari penyelesaian",
+   "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C8",
-   "score": 6,
-   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-   "title_id": "Para pengembang Bitcoin Core menjanjikan usulan perbaikan kuantum paling lambat akhir Januari 2027",
-   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-   "source": "CoinDesk, CoinTelegraph, Decrypt"
+   "score": 7,
+   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "title_id": "Saham MSTR Strategy terus turun seiring kerugian bitcoin yang belum terealisasi mendekati $23 miliar",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "source": "The Block"
   },
   {
    "no": "C9",
    "score": 6,
-   "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
-   "title_id": "Ark menjual saham Cloudflare senilai $21,7 juta, membeli saham Coinbase dan Circle masing-masing senilai $13 juta",
-   "url": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
-   "source": "The Block, CoinDesk"
+   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+   "title_id": "Bitcoin turun di bawah $42.000, membuat para trader yang menggunakan leverage dan peminjam yang menggunakan bitcoin sebagai jaminan menjadi rentan",
+   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+   "source": "CoinDesk"
   },
   {
    "no": "C10",
    "score": 6,
-   "title": "Lido expands into lending with checks for stolen crypto collateral",
-   "title_id": "Lido berekspansi ke bisnis pinjaman dengan pemeriksaan terhadap agunan kripto curian",
-   "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
-   "source": "The Block"
+   "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+   "title_id": "Ethereum memprioritaskan keamanan kuantum, menunda elemen utama pembaruan tahun 2027",
+   "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+   "source": "CoinDesk, The Block"
   }
  ]
 }
