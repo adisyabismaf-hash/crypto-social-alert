@@ -1,96 +1,86 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-06 07:47 WIB",
+ "sent": "2026-12-06 14:43 WIB",
  "trending_coins": [
   "Starknet (STRK)",
   "Bitcoin (BTC)",
-  "Algorand (ALGO)",
-  "NEAR Protocol (NEAR)",
-  "Quantum Resistant Ledger (QRL)",
   "Solana (SOL)",
-  "Quantus (QTC)"
+  "Quantus (QTC)",
+  "NEAR Protocol (NEAR)",
+  "Pudgy Penguins (PENGU)",
+  "Algorand (ALGO)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
-   "title_id": "Anjloknya Harga Bitcoin Membuat BTC Menuju $42.000 dalam Kurang dari Satu Jam",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
-   "source": "Bitcoin Magazine, The Block, CoinDesk"
-  },
-  {
-   "no": "C2",
-   "score": 8,
-   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-   "title_id": "Penurunan harga Bitcoin memaksa Trump Media mengirim $25 juta untuk memenuhi panggilan margin Blockchain.com: Reuters",
-   "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-   "source": "The Block, Bitcoin Magazine, CoinTelegraph"
-  },
-  {
-   "no": "C3",
    "score": 7,
    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-   "title_id": "Pria Bronx didakwa atas pencurian kripto senilai $6 juta dalam penipuan peniruan identitas Coinbase",
    "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
-   "no": "C4",
+   "no": "C2",
    "score": 6,
    "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-   "title_id": "FinCEN menunda larangan transfer AS terhadap bursa kripto MEXC karena kekhawatiran pencucian uang",
    "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
    "source": "CoinDesk"
   },
   {
-   "no": "C5",
+   "no": "C3",
    "score": 6,
    "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-   "title_id": "Jika AI Membantu Meretas Perusahaan Anda, Siapa yang Menanggung Biayanya? Perusahaan Besar Sebenarnya Tidak Tahu",
    "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
    "source": "Decrypt"
   },
   {
-   "no": "C6",
+   "no": "C4",
    "score": 5,
    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-   "title_id": "Iran membatasi penarikan dana bank di 8 bursa kripto seiring melemahnya nilai rial terhadap dolar",
    "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
    "source": "CoinDesk"
   },
   {
-   "no": "C7",
+   "no": "C5",
    "score": 5,
    "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-   "title_id": "Bitcoin senilai $414 juta yang ditambang paling awal mulai berpindah tangan untuk pertama kalinya minggu ini",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
    "source": "The Block"
   },
   {
-   "no": "C8",
+   "no": "C6",
    "score": 5,
    "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
-   "title_id": "Anthropic, OpenAI Mengatakan Celah Enkripsi yang Ditemukan AI Tidak Menimbulkan Ancaman Langsung",
    "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
    "source": "Bitcoin Magazine, CoinDesk, The Block"
   },
   {
-   "no": "C9",
+   "no": "C7",
    "score": 4,
    "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-   "title_id": "Permintaan stablecoin menurunkan imbal hasil Treasury AS dan mengangkat nilai dolar: Laporan BIS",
    "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
    "source": "CoinDesk"
   },
   {
-   "no": "C10",
+   "no": "C8",
    "score": 4,
    "title": "Binance announces post-quantum upgrade for blockchain security",
-   "title_id": "Binance mengumumkan peningkatan pascakuantum untuk keamanan blockchain",
    "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
+  },
+  {
+   "no": "C9",
+   "score": 3,
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C10",
+   "score": 3,
+   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "source": "Decrypt"
   }
  ]
 }
