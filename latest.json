@@ -1,96 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-05 14:57 WIB",
+ "sent": "2026-12-06 07:47 WIB",
  "trending_coins": [
+  "Starknet (STRK)",
   "Bitcoin (BTC)",
-  "Hyperliquid (HYPE)",
-  "Ethereum (ETH)",
-  "Solana (SOL)",
-  "Sui (SUI)",
   "Algorand (ALGO)",
-  "NEAR Protocol (NEAR)"
+  "NEAR Protocol (NEAR)",
+  "Quantum Resistant Ledger (QRL)",
+  "Solana (SOL)",
+  "Quantus (QTC)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 10,
-   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-   "title_id": "Trump Media dilaporkan terkena margin call pada pinjaman senilai $200 juta yang dijamin oleh bitcoin",
-   "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-   "source": "CoinDesk, The Block, Bitcoin Magazine, CoinTelegraph, Decrypt"
+   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+   "title_id": "Anjloknya Harga Bitcoin Membuat BTC Menuju $42.000 dalam Kurang dari Satu Jam",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+   "source": "Bitcoin Magazine, The Block, CoinDesk"
   },
   {
    "no": "C2",
-   "score": 10,
-   "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-   "title_id": "Bitcoin makin merosot, turun di bawah $46.000 untuk pertama kalinya dalam hampir tiga tahun",
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-   "source": "CoinDesk, The Block, Bitcoin Magazine"
+   "score": 8,
+   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+   "title_id": "Penurunan harga Bitcoin memaksa Trump Media mengirim $25 juta untuk memenuhi panggilan margin Blockchain.com: Reuters",
+   "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "source": "The Block, Bitcoin Magazine, CoinTelegraph"
   },
   {
    "no": "C3",
-   "score": 9,
-   "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-   "title_id": "ETF Bitcoin kehilangan $716 juta seiring lonjakan volume di tengah ‘hari kapitulasi terbesar sepanjang masa’",
-   "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-   "source": "The Block"
-  },
-  {
-   "no": "C4",
-   "score": 8,
-   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-   "title_id": "ARK Milik Cathie Wood Membeli Saham Kripto Senilai $37 Juta, ETF Bitcoin Saat Pasar Anjlok",
-   "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-   "source": "Decrypt, The Block, CoinDesk"
-  },
-  {
-   "no": "C5",
-   "score": 8,
-   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-   "title_id": "StanChart memangkas target harga bitcoin, Metaplanet mungkin menjual BTC-nya senilai $320 juta, dan banyak lagi",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-   "source": "The Block, CoinDesk, Decrypt, CoinTelegraph"
-  },
-  {
-   "no": "C6",
-   "score": 8,
-   "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
-   "title_id": "Salah satu pendiri F2Pool mendukung peningkatan bitcoin pascakuantum karena para pengembang menargetkan proposal pada bulan Januari",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
-   "source": "The Block, CoinTelegraph, Decrypt, Bitcoin Magazine"
-  },
-  {
-   "no": "C7",
    "score": 7,
-   "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-   "title_id": "FinCEN menunda larangan transfer MEXC selama 30 hari saat bursa berupaya mencari penyelesaian",
-   "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+   "title_id": "Pria Bronx didakwa atas pencurian kripto senilai $6 juta dalam penipuan peniruan identitas Coinbase",
+   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
-   "no": "C8",
-   "score": 7,
-   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-   "title_id": "Saham MSTR Strategy terus turun seiring kerugian bitcoin yang belum terealisasi mendekati $23 miliar",
-   "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "no": "C4",
+   "score": 6,
+   "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+   "title_id": "FinCEN menunda larangan transfer AS terhadap bursa kripto MEXC karena kekhawatiran pencucian uang",
+   "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C5",
+   "score": 6,
+   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+   "title_id": "Jika AI Membantu Meretas Perusahaan Anda, Siapa yang Menanggung Biayanya? Perusahaan Besar Sebenarnya Tidak Tahu",
+   "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+   "source": "Decrypt"
+  },
+  {
+   "no": "C6",
+   "score": 5,
+   "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+   "title_id": "Iran membatasi penarikan dana bank di 8 bursa kripto seiring melemahnya nilai rial terhadap dolar",
+   "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C7",
+   "score": 5,
+   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+   "title_id": "Bitcoin senilai $414 juta yang ditambang paling awal mulai berpindah tangan untuk pertama kalinya minggu ini",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
    "source": "The Block"
   },
   {
+   "no": "C8",
+   "score": 5,
+   "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+   "title_id": "Anthropic, OpenAI Mengatakan Celah Enkripsi yang Ditemukan AI Tidak Menimbulkan Ancaman Langsung",
+   "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+   "source": "Bitcoin Magazine, CoinDesk, The Block"
+  },
+  {
    "no": "C9",
-   "score": 6,
-   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-   "title_id": "Bitcoin turun di bawah $42.000, membuat para trader yang menggunakan leverage dan peminjam yang menggunakan bitcoin sebagai jaminan menjadi rentan",
-   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+   "score": 4,
+   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+   "title_id": "Permintaan stablecoin menurunkan imbal hasil Treasury AS dan mengangkat nilai dolar: Laporan BIS",
+   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
    "source": "CoinDesk"
   },
   {
    "no": "C10",
-   "score": 6,
-   "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-   "title_id": "Ethereum memprioritaskan keamanan kuantum, menunda elemen utama pembaruan tahun 2027",
-   "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-   "source": "CoinDesk, The Block"
+   "score": 4,
+   "title": "Binance announces post-quantum upgrade for blockchain security",
+   "title_id": "Binance mengumumkan peningkatan pascakuantum untuk keamanan blockchain",
+   "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   }
  ]
 }
