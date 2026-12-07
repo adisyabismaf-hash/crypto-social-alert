@@ -1,86 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-06 14:43 WIB",
+ "sent": "2026-12-07 07:50 WIB",
  "trending_coins": [
-  "Starknet (STRK)",
   "Bitcoin (BTC)",
-  "Solana (SOL)",
-  "Quantus (QTC)",
-  "NEAR Protocol (NEAR)",
+  "Official Trump (TRUMP)",
   "Pudgy Penguins (PENGU)",
-  "Algorand (ALGO)"
+  "Starknet (STRK)",
+  "Quantus (QTC)",
+  "Zcash (ZEC)",
+  "Ethereum (ETH)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 7,
-   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 9,
+   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+   "title_id": "Meta telah memangkas 1,5 juta akun remaja setelah larangan media sosial di Australia: Reuters",
+   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
    "no": "C2",
-   "score": 6,
-   "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-   "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-   "source": "CoinDesk"
+   "score": 9,
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "title_id": "Kelemahan Kriptografi yang Ditemukan AI Bukan 'Ancaman Langsung,' Kata Anthropic dan OpenAI",
+   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+   "source": "Decrypt, CoinTelegraph, The Block"
   },
   {
    "no": "C3",
    "score": 6,
-   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-   "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-   "source": "Decrypt"
+   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+   "title_id": "Puncak ketakutan: VIX Bitcoin melonjak jauh melampaui puncaknya selama kebangkrutan FTX",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "source": "CoinDesk"
   },
   {
    "no": "C4",
    "score": 5,
-   "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-   "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-   "source": "CoinDesk"
+   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+   "title_id": "EF mengatakan bahwa kriptografi di balik Tornado Cash ‘tidak lagi bisa dipercaya’",
+   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph, The Block"
   },
   {
    "no": "C5",
    "score": 5,
-   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-   "source": "The Block"
+   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+   "title_id": "Proyek yang Didukung a16z Ini Mengatakan Bisa Melindungi Bitcoin dari Serangan Kuantum Saat Ini—Dengan Laptop",
+   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+   "source": "Decrypt"
   },
   {
    "no": "C6",
-   "score": 5,
-   "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
-   "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-   "source": "Bitcoin Magazine, CoinDesk, The Block"
+   "score": 4,
+   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+   "title_id": "Pengguna Tornado Cash Disarankan untuk 'Tenang' Saat Menarik Dana karena Ethereum Foundation Memberi Tanda pada Cacat BN254",
+   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+   "source": "Decrypt"
   },
   {
    "no": "C7",
-   "score": 4,
-   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-   "source": "CoinDesk"
+   "score": 3,
+   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+   "title_id": "Harga Bitcoin Memantul di Atas $47.000 Sehari Setelah Menjajal $40.000",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+   "source": "Bitcoin Magazine"
   },
   {
    "no": "C8",
-   "score": 4,
-   "title": "Binance announces post-quantum upgrade for blockchain security",
-   "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 2,
+   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+   "title_id": "Mengungkap cara ancaman AI terhadap kriptografi diungkapkan: State of Crypto",
+   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+   "source": "CoinDesk"
   },
   {
    "no": "C9",
-   "score": 3,
-   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-   "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 2,
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "title_id": "Kripto melawan balik! Apakah AI menemukan backdoor rahasia NSA? Hodler's Digest",
+   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
    "no": "C10",
-   "score": 3,
-   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-   "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-   "source": "Decrypt"
+   "score": 2,
+   "title": "Here’s what happened in crypto today",
+   "title_id": "Inilah yang terjadi di dunia kripto hari ini",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   }
  ]
 }
