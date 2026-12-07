@@ -1,19 +1,27 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-07 07:50 WIB",
+ "sent": "2026-12-07 15:26 WIB",
  "trending_coins": [
-  "Bitcoin (BTC)",
-  "Official Trump (TRUMP)",
-  "Pudgy Penguins (PENGU)",
   "Starknet (STRK)",
-  "Quantus (QTC)",
-  "Zcash (ZEC)",
-  "Ethereum (ETH)"
+  "Bitcoin (BTC)",
+  "Pudgy Penguins (PENGU)",
+  "Aztec (AZTEC)",
+  "Hyperliquid (HYPE)",
+  "Quantum Resistant Ledger (QRL)",
+  "Quantus (QTC)"
  ],
  "items": [
   {
    "no": "C1",
+   "score": 9,
+   "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+   "title_id": "Binance memindahkan 248.600 bitcoin, senilai $11 miliar, ke dompet baru setelah peringatan AI",
+   "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C2",
    "score": 9,
    "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
    "title_id": "Meta telah memangkas 1,5 juta akun remaja setelah larangan media sosial di Australia: Reuters",
@@ -21,31 +29,47 @@
    "source": "CoinTelegraph"
   },
   {
-   "no": "C2",
-   "score": 9,
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "title_id": "Kelemahan Kriptografi yang Ditemukan AI Bukan 'Ancaman Langsung,' Kata Anthropic dan OpenAI",
-   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "source": "Decrypt, CoinTelegraph, The Block"
-  },
-  {
    "no": "C3",
-   "score": 6,
-   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-   "title_id": "Puncak ketakutan: VIX Bitcoin melonjak jauh melampaui puncaknya selama kebangkrutan FTX",
-   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "score": 7,
+   "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+   "title_id": "Bitcoin melonjak 2% setelah mengalami penurunan mingguan paling tajam sejak kebangkrutan Three Arrows",
+   "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
    "source": "CoinDesk"
   },
   {
    "no": "C4",
+   "score": 7,
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "title_id": "Kelemahan Kriptografi yang Ditemukan AI Bukan 'Ancaman Langsung,' Kata Anthropic dan OpenAI",
+   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+   "source": "Decrypt, The Block"
+  },
+  {
+   "no": "C5",
+   "score": 7,
+   "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+   "title_id": "ETF bitcoin spot kehilangan $1,8 miliar dalam arus keluar mingguan terbesar kedua yang tercatat",
+   "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+   "source": "The Block"
+  },
+  {
+   "no": "C6",
+   "score": 6,
+   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+   "title_id": "Puncak ketakutan: VIX Bitcoin melonjak jauh melampaui puncaknya selama kejatuhan FTX",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C7",
    "score": 5,
    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-   "title_id": "EF mengatakan bahwa kriptografi di balik Tornado Cash ‘tidak lagi bisa dipercaya’",
+   "title_id": "EF mengatakan bahwa kriptografi di balik Tornado Cash ‘tidak lagi dapat dipercaya’",
    "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph, The Block"
   },
   {
-   "no": "C5",
+   "no": "C8",
    "score": 5,
    "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
    "title_id": "Proyek yang Didukung a16z Ini Mengatakan Bisa Melindungi Bitcoin dari Serangan Kuantum Saat Ini—Dengan Laptop",
@@ -53,7 +77,7 @@
    "source": "Decrypt"
   },
   {
-   "no": "C6",
+   "no": "C9",
    "score": 4,
    "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
    "title_id": "Pengguna Tornado Cash Disarankan untuk 'Tenang' Saat Menarik Dana karena Ethereum Foundation Memberi Tanda pada Cacat BN254",
@@ -61,36 +85,12 @@
    "source": "Decrypt"
   },
   {
-   "no": "C7",
-   "score": 3,
-   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
-   "title_id": "Harga Bitcoin Memantul di Atas $47.000 Sehari Setelah Menjajal $40.000",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-   "source": "Bitcoin Magazine"
-  },
-  {
-   "no": "C8",
-   "score": 2,
-   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-   "title_id": "Mengungkap cara ancaman AI terhadap kriptografi diungkapkan: State of Crypto",
-   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-   "source": "CoinDesk"
-  },
-  {
-   "no": "C9",
-   "score": 2,
-   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-   "title_id": "Kripto melawan balik! Apakah AI menemukan backdoor rahasia NSA? Hodler's Digest",
-   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
    "no": "C10",
-   "score": 2,
-   "title": "Here’s what happened in crypto today",
-   "title_id": "Inilah yang terjadi di dunia kripto hari ini",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 3,
+   "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+   "title_id": "Google, OpenAI, dan Anthropic dilaporkan menghentikan penelitian enkripsi AI atas permintaan NSA",
+   "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+   "source": "CoinDesk"
   }
  ]
 }
