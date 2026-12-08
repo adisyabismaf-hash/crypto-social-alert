@@ -1,35 +1,83 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-07 15:26 WIB",
+ "sent": "2026-12-08 07:48 WIB",
  "trending_coins": [
-  "Starknet (STRK)",
   "Bitcoin (BTC)",
-  "Pudgy Penguins (PENGU)",
-  "Aztec (AZTEC)",
-  "Hyperliquid (HYPE)",
-  "Quantum Resistant Ledger (QRL)",
-  "Quantus (QTC)"
+  "Official Trump (TRUMP)",
+  "NEAR Protocol (NEAR)",
+  "Starknet (STRK)",
+  "ZetaChain (ZETA)",
+  "Monad (MON)",
+  "Internet Computer (ICP)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 9,
+   "score": 10,
    "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
    "title_id": "Binance memindahkan 248.600 bitcoin, senilai $11 miliar, ke dompet baru setelah peringatan AI",
    "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-   "source": "CoinDesk"
+   "source": "CoinDesk, Decrypt, Bitcoin Magazine"
   },
   {
    "no": "C2",
-   "score": 9,
-   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-   "title_id": "Meta telah memangkas 1,5 juta akun remaja setelah larangan media sosial di Australia: Reuters",
-   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 10,
+   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+   "title_id": "Bitcoin bertahan di bawah $50 ribu saat saham Tesla turun setelah pembicaraan merger SpaceX gagal",
+   "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph, Decrypt, The Block, CoinDesk, Bitcoin Magazine"
   },
   {
    "no": "C3",
+   "score": 10,
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "title_id": "Aset ETF Bitcoin anjlok 21% dalam sepekan di tengah kekhawatiran terkait kuantum dan AI",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C4",
+   "score": 10,
+   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+   "title_id": "Bitcoin OG yang Menyebut Craig Wright Penipu Memindahkan $714 Juta saat BTC yang Tidak Aktif Bangkit Kembali",
+   "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+   "source": "Decrypt, The Block"
+  },
+  {
+   "no": "C5",
+   "score": 10,
+   "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+   "title_id": "Strategi Michael Saylor membeli 500 BTC lagi meskipun ada kerugian bitcoin yang belum terealisasi sebesar $24 miliar di tengah kekhawatiran terkait AI",
+   "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+   "source": "The Block, Decrypt, CoinTelegraph"
+  },
+  {
+   "no": "C6",
+   "score": 9,
+   "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+   "title_id": "Aksi jual Bitcoin memicu likuidasi terbesar sejak 2021 karena kerugian mencapai rekor tertinggi",
+   "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C7",
+   "score": 9,
+   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+   "title_id": "Nestlé Selidiki Pembobolan Data oleh Peretas yang Menuntut Tebusan $80 Juta dalam Bentuk Bitcoin atau Monero",
+   "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+   "source": "Decrypt"
+  },
+  {
+   "no": "C8",
+   "score": 8,
+   "title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
+   "title_id": "Coinbase Memberikan $1 Juta kepada Localhost Research untuk Tanda Tangan Bitcoin Tahan Kuantum",
+   "url": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
+   "source": "Bitcoin Magazine, CoinDesk, Decrypt, The Block"
+  },
+  {
+   "no": "C9",
    "score": 7,
    "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
    "title_id": "Bitcoin melonjak 2% setelah mengalami penurunan mingguan paling tajam sejak kebangkrutan Three Arrows",
@@ -37,60 +85,12 @@
    "source": "CoinDesk"
   },
   {
-   "no": "C4",
-   "score": 7,
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "title_id": "Kelemahan Kriptografi yang Ditemukan AI Bukan 'Ancaman Langsung,' Kata Anthropic dan OpenAI",
-   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "source": "Decrypt, The Block"
-  },
-  {
-   "no": "C5",
-   "score": 7,
-   "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-   "title_id": "ETF bitcoin spot kehilangan $1,8 miliar dalam arus keluar mingguan terbesar kedua yang tercatat",
-   "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-   "source": "The Block"
-  },
-  {
-   "no": "C6",
-   "score": 6,
-   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-   "title_id": "Puncak ketakutan: VIX Bitcoin melonjak jauh melampaui puncaknya selama kejatuhan FTX",
-   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-   "source": "CoinDesk"
-  },
-  {
-   "no": "C7",
-   "score": 5,
-   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-   "title_id": "EF mengatakan bahwa kriptografi di balik Tornado Cash ‘tidak lagi dapat dipercaya’",
-   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph, The Block"
-  },
-  {
-   "no": "C8",
-   "score": 5,
-   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-   "title_id": "Proyek yang Didukung a16z Ini Mengatakan Bisa Melindungi Bitcoin dari Serangan Kuantum Saat Ini—Dengan Laptop",
-   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-   "source": "Decrypt"
-  },
-  {
-   "no": "C9",
-   "score": 4,
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-   "title_id": "Pengguna Tornado Cash Disarankan untuk 'Tenang' Saat Menarik Dana karena Ethereum Foundation Memberi Tanda pada Cacat BN254",
-   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-   "source": "Decrypt"
-  },
-  {
    "no": "C10",
-   "score": 3,
-   "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
-   "title_id": "Google, OpenAI, dan Anthropic dilaporkan menghentikan penelitian enkripsi AI atas permintaan NSA",
-   "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
-   "source": "CoinDesk"
+   "score": 7,
+   "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+   "title_id": "'Tembak, Siap, Bidik': Tom Lee Membeli Ethereum Saat Turun Nilai Akibat Quantum Crash",
+   "url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+   "source": "Decrypt, The Block"
   }
  ]
 }
