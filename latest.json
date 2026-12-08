@@ -1,27 +1,19 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-08 07:48 WIB",
+ "sent": "2026-12-08 17:59 WIB",
  "trending_coins": [
-  "Bitcoin (BTC)",
-  "Official Trump (TRUMP)",
-  "NEAR Protocol (NEAR)",
-  "Starknet (STRK)",
   "ZetaChain (ZETA)",
-  "Monad (MON)",
-  "Internet Computer (ICP)"
+  "Bitcoin (BTC)",
+  "Starknet (STRK)",
+  "Official Trump (TRUMP)",
+  "Hyperliquid (HYPE)",
+  "Venice Token (VVV)",
+  "Extended (XTEN)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-   "title_id": "Binance memindahkan 248.600 bitcoin, senilai $11 miliar, ke dompet baru setelah peringatan AI",
-   "url": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-   "source": "CoinDesk, Decrypt, Bitcoin Magazine"
-  },
-  {
-   "no": "C2",
    "score": 10,
    "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
    "title_id": "Bitcoin bertahan di bawah $50 ribu saat saham Tesla turun setelah pembicaraan merger SpaceX gagal",
@@ -29,15 +21,7 @@
    "source": "CoinTelegraph, Decrypt, The Block, CoinDesk, Bitcoin Magazine"
   },
   {
-   "no": "C3",
-   "score": 10,
-   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-   "title_id": "Aset ETF Bitcoin anjlok 21% dalam sepekan di tengah kekhawatiran terkait kuantum dan AI",
-   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
-   "no": "C4",
+   "no": "C2",
    "score": 10,
    "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
    "title_id": "Bitcoin OG yang Menyebut Craig Wright Penipu Memindahkan $714 Juta saat BTC yang Tidak Aktif Bangkit Kembali",
@@ -45,15 +29,15 @@
    "source": "Decrypt, The Block"
   },
   {
-   "no": "C5",
+   "no": "C3",
    "score": 10,
-   "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
-   "title_id": "Strategi Michael Saylor membeli 500 BTC lagi meskipun ada kerugian bitcoin yang belum terealisasi sebesar $24 miliar di tengah kekhawatiran terkait AI",
-   "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-   "source": "The Block, Decrypt, CoinTelegraph"
+   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+   "title_id": "Binance Memindahkan Bitcoin Senilai $15 Miliar ke Dompet Baru di Tengah Kekhawatiran Keamanan AI dan Kuantum",
+   "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+   "source": "Decrypt, The Block, Bitcoin Magazine, CoinDesk, CoinTelegraph"
   },
   {
-   "no": "C6",
+   "no": "C4",
    "score": 9,
    "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
    "title_id": "Aksi jual Bitcoin memicu likuidasi terbesar sejak 2021 karena kerugian mencapai rekor tertinggi",
@@ -61,12 +45,28 @@
    "source": "CoinDesk"
   },
   {
-   "no": "C7",
+   "no": "C5",
    "score": 9,
    "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-   "title_id": "Nestlé Selidiki Pembobolan Data oleh Peretas yang Menuntut Tebusan $80 Juta dalam Bentuk Bitcoin atau Monero",
+   "title_id": "Nestlé Selidiki Pembobolan Data saat Peretas Menuntut $80 Juta dalam Bentuk Bitcoin atau Monero",
    "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
    "source": "Decrypt"
+  },
+  {
+   "no": "C6",
+   "score": 8,
+   "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+   "title_id": "Strategy Membeli Bitcoin senilai $24 Juta, Mengatakan 'Ketakutan Lebih Keras dari Ancaman'",
+   "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+   "source": "Decrypt, CoinTelegraph"
+  },
+  {
+   "no": "C7",
+   "score": 8,
+   "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
+   "title_id": "Tom Lee menyebut aksi jual kripto akibat kekhawatiran terkait AI dan komputasi kuantum sebagai reaksi ‘tembak, siap, bidik’ saat Bitmine menambah 8.623 ETH",
+   "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+   "source": "The Block, Decrypt"
   },
   {
    "no": "C8",
@@ -74,22 +74,22 @@
    "title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
    "title_id": "Coinbase Memberikan $1 Juta kepada Localhost Research untuk Tanda Tangan Bitcoin Tahan Kuantum",
    "url": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
-   "source": "Bitcoin Magazine, CoinDesk, Decrypt, The Block"
+   "source": "Bitcoin Magazine, CoinTelegraph, CoinDesk, Decrypt"
   },
   {
    "no": "C9",
    "score": 7,
-   "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
-   "title_id": "Bitcoin melonjak 2% setelah mengalami penurunan mingguan paling tajam sejak kebangkrutan Three Arrows",
-   "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
+   "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+   "title_id": "Jatuhnya harga Bitcoin mendorong empat perusahaan untuk menjual atau menyerahkan 1.100 BTC guna melunasi pinjaman",
+   "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
    "source": "CoinDesk"
   },
   {
    "no": "C10",
    "score": 7,
-   "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-   "title_id": "'Tembak, Siap, Bidik': Tom Lee Membeli Ethereum Saat Turun Nilai Akibat Quantum Crash",
-   "url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "title_id": "Anthropic, OpenAI Menemukan Cacat dalam Versi yang Lebih Lemah dari Kriptografi Kurva Elips: Laporan",
+   "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
    "source": "Decrypt, The Block"
   }
  ]
