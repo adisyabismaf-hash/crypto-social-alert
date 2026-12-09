@@ -1,83 +1,59 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-08 17:59 WIB",
+ "sent": "2026-12-09 07:46 WIB",
  "trending_coins": [
-  "ZetaChain (ZETA)",
-  "Bitcoin (BTC)",
-  "Starknet (STRK)",
   "Official Trump (TRUMP)",
-  "Hyperliquid (HYPE)",
-  "Venice Token (VVV)",
-  "Extended (XTEN)"
+  "Pudgy Penguins (PENGU)",
+  "Bitcoin (BTC)",
+  "ZetaChain (ZETA)",
+  "Solana (SOL)",
+  "Ethereum (ETH)",
+  "Aero (AERO)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 10,
-   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-   "title_id": "Bitcoin bertahan di bawah $50 ribu saat saham Tesla turun setelah pembicaraan merger SpaceX gagal",
-   "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph, Decrypt, The Block, CoinDesk, Bitcoin Magazine"
+   "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+   "title_id": "Kripto dalam 401(k) mendapatkan aturan dasar baru dari Departemen Tenaga Kerja AS",
+   "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph, The Block, Bitcoin Magazine"
   },
   {
    "no": "C2",
-   "score": 10,
-   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-   "title_id": "Bitcoin OG yang Menyebut Craig Wright Penipu Memindahkan $714 Juta saat BTC yang Tidak Aktif Bangkit Kembali",
-   "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-   "source": "Decrypt, The Block"
+   "score": 9,
+   "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+   "title_id": "Pembuat kebijakan UE mengusulkan larangan terhadap bursa kripto KuCoin dalam sanksi terbaru terhadap Rusia",
+   "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+   "source": "CoinDesk, CoinTelegraph, Decrypt"
   },
   {
    "no": "C3",
-   "score": 10,
-   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-   "title_id": "Binance Memindahkan Bitcoin Senilai $15 Miliar ke Dompet Baru di Tengah Kekhawatiran Keamanan AI dan Kuantum",
-   "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-   "source": "Decrypt, The Block, Bitcoin Magazine, CoinDesk, CoinTelegraph"
+   "score": 9,
+   "title": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
+   "title_id": "Dalang Skema Penipuan Kripto dan Opsi Biner senilai $62 Juta Mengakui Bersalah atas Konspirasi Penipuan Elektronik",
+   "url": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto",
+   "source": "Bitcoin Magazine"
   },
   {
    "no": "C4",
-   "score": 9,
-   "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-   "title_id": "Aksi jual Bitcoin memicu likuidasi terbesar sejak 2021 karena kerugian mencapai rekor tertinggi",
-   "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
-   "source": "CoinDesk"
+   "score": 8,
+   "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+   "title_id": "Ionic Digital menjual seluruh kas bitcoin senilai $175 juta untuk mendanai ekspansi AI",
+   "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+   "source": "The Block, Bitcoin Magazine, CoinTelegraph"
   },
   {
    "no": "C5",
-   "score": 9,
-   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-   "title_id": "Nestlé Selidiki Pembobolan Data saat Peretas Menuntut $80 Juta dalam Bentuk Bitcoin atau Monero",
-   "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-   "source": "Decrypt"
+   "score": 7,
+   "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
+   "title_id": "Tether berencana untuk membawa stablecoin dan emas yang ditokenisasi lebih jauh ke dalam DeFi dengan investasi Ethena",
+   "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+   "source": "CoinDesk, CoinTelegraph, The Block"
   },
   {
    "no": "C6",
-   "score": 8,
-   "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-   "title_id": "Strategy Membeli Bitcoin senilai $24 Juta, Mengatakan 'Ketakutan Lebih Keras dari Ancaman'",
-   "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
-   "source": "Decrypt, CoinTelegraph"
-  },
-  {
-   "no": "C7",
-   "score": 8,
-   "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
-   "title_id": "Tom Lee menyebut aksi jual kripto akibat kekhawatiran terkait AI dan komputasi kuantum sebagai reaksi ‘tembak, siap, bidik’ saat Bitmine menambah 8.623 ETH",
-   "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
-   "source": "The Block, Decrypt"
-  },
-  {
-   "no": "C8",
-   "score": 8,
-   "title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
-   "title_id": "Coinbase Memberikan $1 Juta kepada Localhost Research untuk Tanda Tangan Bitcoin Tahan Kuantum",
-   "url": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
-   "source": "Bitcoin Magazine, CoinTelegraph, CoinDesk, Decrypt"
-  },
-  {
-   "no": "C9",
    "score": 7,
    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
    "title_id": "Jatuhnya harga Bitcoin mendorong empat perusahaan untuk menjual atau menyerahkan 1.100 BTC guna melunasi pinjaman",
@@ -85,10 +61,34 @@
    "source": "CoinDesk"
   },
   {
+   "no": "C7",
+   "score": 7,
+   "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+   "title_id": "ApeChain berencana untuk memulai kembali setelah eksploitasi senilai $9,9 juta dan pemeriksaan keamanan OpenAI",
+   "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C8",
+   "score": 7,
+   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "title_id": "Pemegang Bitcoin Merugi $177 Miliar, Kerugian di Atas Kertas Terbesar dalam Sejarah",
+   "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+   "source": "Decrypt"
+  },
+  {
+   "no": "C9",
+   "score": 7,
+   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "title_id": "Morning Minute: Lembaga-Lembaga Mendukung Rencana Pertahanan Kuantum Bitcoin",
+   "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+   "source": "Decrypt, CoinDesk, The Block"
+  },
+  {
    "no": "C10",
    "score": 7,
    "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "title_id": "Anthropic, OpenAI Menemukan Cacat dalam Versi yang Lebih Lemah dari Kriptografi Kurva Elips: Laporan",
+   "title_id": "Anthropic, OpenAI Menemukan Celah pada Versi Kriptografi Kurva Elips yang Lebih Lemah: Laporan",
    "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
    "source": "Decrypt, The Block"
   }
