@@ -1,15 +1,15 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-09 07:46 WIB",
+ "sent": "2026-12-09 18:36 WIB",
  "trending_coins": [
-  "Official Trump (TRUMP)",
-  "Pudgy Penguins (PENGU)",
-  "Bitcoin (BTC)",
   "ZetaChain (ZETA)",
-  "Solana (SOL)",
+  "Bitcoin (BTC)",
+  "OpenEden (EDEN)",
   "Ethereum (ETH)",
-  "Aero (AERO)"
+  "Hyperliquid (HYPE)",
+  "Pearl (PEARL)",
+  "Ethena (ENA)"
  ],
  "items": [
   {
@@ -39,13 +39,21 @@
   {
    "no": "C4",
    "score": 8,
-   "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-   "title_id": "Ionic Digital menjual seluruh kas bitcoin senilai $175 juta untuk mendanai ekspansi AI",
-   "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
-   "source": "The Block, Bitcoin Magazine, CoinTelegraph"
+   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "title_id": "GameStop Menjual Bitcoin senilai $329 Juta, Menarik Dana dari Kas yang Dibentuknya senilai $500 Juta",
+   "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+   "source": "Decrypt, The Block, Bitcoin Magazine"
   },
   {
    "no": "C5",
+   "score": 7,
+   "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
+   "title_id": "Institusi Bitcoin tidak mungkin memimpin pembekuan koin terkait kuantum, kata pakar privasi",
+   "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
+   "source": "CoinDesk, Decrypt"
+  },
+  {
+   "no": "C6",
    "score": 7,
    "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
    "title_id": "Tether berencana untuk membawa stablecoin dan emas yang ditokenisasi lebih jauh ke dalam DeFi dengan investasi Ethena",
@@ -53,44 +61,36 @@
    "source": "CoinDesk, CoinTelegraph, The Block"
   },
   {
-   "no": "C6",
-   "score": 7,
-   "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-   "title_id": "Jatuhnya harga Bitcoin mendorong empat perusahaan untuk menjual atau menyerahkan 1.100 BTC guna melunasi pinjaman",
-   "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
-   "source": "CoinDesk"
-  },
-  {
    "no": "C7",
    "score": 7,
-   "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-   "title_id": "ApeChain berencana untuk memulai kembali setelah eksploitasi senilai $9,9 juta dan pemeriksaan keamanan OpenAI",
-   "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "title_id": "Harga terealisasi Bitcoin turun selama sebulan sebelum anjlok ke $40,8 ribu",
+   "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
    "no": "C8",
    "score": 7,
    "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "title_id": "Pemegang Bitcoin Merugi $177 Miliar, Kerugian di Atas Kertas Terbesar dalam Sejarah",
+   "title_id": "Pemegang Bitcoin Merugi $177 Miliar, Kerugian Nominal Terbesar dalam Sejarah",
    "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
    "source": "Decrypt"
   },
   {
    "no": "C9",
    "score": 7,
-   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-   "title_id": "Morning Minute: Lembaga-Lembaga Mendukung Rencana Pertahanan Kuantum Bitcoin",
-   "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
-   "source": "Decrypt, CoinDesk, The Block"
+   "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+   "title_id": "Anthropic melarang Claude melakukan pekerjaan pemecahan kriptografi, para pengembang Bitcoin menguraikan rencana pascakuantum, dan banyak lagi",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+   "source": "The Block, CoinDesk, Decrypt, Bitcoin Magazine"
   },
   {
    "no": "C10",
-   "score": 7,
-   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "title_id": "Anthropic, OpenAI Menemukan Celah pada Versi Kriptografi Kurva Elips yang Lebih Lemah: Laporan",
-   "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-   "source": "Decrypt, The Block"
+   "score": 6,
+   "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+   "title_id": "Perusahaan perdagangan kripto Amber Group sedang mencari pembeli dengan harga ‘jauh di bawah’ valuasi sebelumnya",
+   "url": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+   "source": "CoinDesk"
   }
  ]
 }
