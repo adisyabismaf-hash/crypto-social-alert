@@ -1,96 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-09 18:36 WIB",
+ "sent": "2026-12-10 21:33 WIB",
  "trending_coins": [
-  "ZetaChain (ZETA)",
   "Bitcoin (BTC)",
-  "OpenEden (EDEN)",
-  "Ethereum (ETH)",
-  "Hyperliquid (HYPE)",
+  "Pudgy Penguins (PENGU)",
   "Pearl (PEARL)",
+  "Canton (CC)",
+  "Lighter (LIT)",
+  "Starknet (STRK)",
   "Ethena (ENA)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-   "title_id": "Kripto dalam 401(k) mendapatkan aturan dasar baru dari Departemen Tenaga Kerja AS",
-   "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph, The Block, Bitcoin Magazine"
+   "score": 9,
+   "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+   "title_id": "Uni Eropa Mencapai Kesepakatan untuk Menciptakan Euro Digital, Melarang Tanda 'Tidak Menerima Uang Tunai'",
+   "url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+   "source": "Decrypt, The Block, CoinDesk"
   },
   {
    "no": "C2",
-   "score": 9,
-   "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-   "title_id": "Pembuat kebijakan UE mengusulkan larangan terhadap bursa kripto KuCoin dalam sanksi terbaru terhadap Rusia",
-   "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
-   "source": "CoinDesk, CoinTelegraph, Decrypt"
+   "score": 8,
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "title_id": "Ethereum Foundation Memasuki 'Mode Perang' Melawan Ancaman Kuantum, Menargetkan Upgrade Awal 2027",
+   "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+   "source": "Decrypt, The Block, CoinDesk, CoinTelegraph"
   },
   {
    "no": "C3",
-   "score": 9,
-   "title": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
-   "title_id": "Dalang Skema Penipuan Kripto dan Opsi Biner senilai $62 Juta Mengakui Bersalah atas Konspirasi Penipuan Elektronik",
-   "url": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto",
-   "source": "Bitcoin Magazine"
+   "score": 8,
+   "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+   "title_id": "Paus bitcoin yang tidak aktif memindahkan BTC senilai $28 juta untuk pertama kalinya dalam lebih dari 15 tahun",
+   "url": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+   "source": "The Block, CoinDesk, Decrypt"
   },
   {
    "no": "C4",
-   "score": 8,
-   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
-   "title_id": "GameStop Menjual Bitcoin senilai $329 Juta, Menarik Dana dari Kas yang Dibentuknya senilai $500 Juta",
-   "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
-   "source": "Decrypt, The Block, Bitcoin Magazine"
+   "score": 7,
+   "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
+   "title_id": "Nscale Inggris menunda pembangunan pusat data Anthropic senilai $45 miliar, menyebabkan pasar berisiko turun",
+   "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+   "source": "CoinDesk"
   },
   {
    "no": "C5",
    "score": 7,
-   "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
-   "title_id": "Institusi Bitcoin tidak mungkin memimpin pembekuan koin terkait kuantum, kata pakar privasi",
-   "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
-   "source": "CoinDesk, Decrypt"
-  },
-  {
-   "no": "C6",
-   "score": 7,
-   "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-   "title_id": "Tether berencana untuk membawa stablecoin dan emas yang ditokenisasi lebih jauh ke dalam DeFi dengan investasi Ethena",
-   "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
-   "source": "CoinDesk, CoinTelegraph, The Block"
-  },
-  {
-   "no": "C7",
-   "score": 7,
-   "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-   "title_id": "Harga terealisasi Bitcoin turun selama sebulan sebelum anjlok ke $40,8 ribu",
-   "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
-   "no": "C8",
-   "score": 7,
-   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "title_id": "Pemegang Bitcoin Merugi $177 Miliar, Kerugian Nominal Terbesar dalam Sejarah",
-   "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+   "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+   "title_id": "Google Mengatakan 13 Komputer Kuantum Dapat Memecahkan Kunci Bitcoin dalam 21 Detik—Namun Ada Satu Syarat Besar",
+   "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
    "source": "Decrypt"
   },
   {
+   "no": "C6",
+   "score": 6,
+   "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+   "title_id": "The Fed menaikkan suku bunga sebesar 25 basis poin, dan memperkirakan setidaknya dua kenaikan lagi tahun depan",
+   "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
+   "source": "CoinDesk, CoinTelegraph, Decrypt, Bitcoin Magazine, The Block"
+  },
+  {
+   "no": "C7",
+   "score": 6,
+   "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
+   "title_id": "Bagaimana parodi tweet CEO Cloudflare berubah menjadi spekulasi tentang pelanggaran keamanan",
+   "url": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C8",
+   "score": 6,
+   "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+   "title_id": "Serangan kurva eliptik Anthropic bisa menelan biaya ‘ratusan juta hingga miliaran’",
+   "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
    "no": "C9",
-   "score": 7,
-   "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
-   "title_id": "Anthropic melarang Claude melakukan pekerjaan pemecahan kriptografi, para pengembang Bitcoin menguraikan rencana pascakuantum, dan banyak lagi",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
-   "source": "The Block, CoinDesk, Decrypt, Bitcoin Magazine"
+   "score": 6,
+   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+   "title_id": "Coinbase, Ripple, dan a16z Termasuk di Antara 83 Perusahaan Kripto yang Menjanjikan Peta Jalan Pasca-Kuantum",
+   "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+   "source": "Decrypt, The Block, Bitcoin Magazine, CoinDesk"
   },
   {
    "no": "C10",
    "score": 6,
-   "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
-   "title_id": "Perusahaan perdagangan kripto Amber Group sedang mencari pembeli dengan harga ‘jauh di bawah’ valuasi sebelumnya",
-   "url": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
-   "source": "CoinDesk"
+   "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+   "title_id": "Saham Cloudflare Turun Saat Pendukung Bitcoin Melawan FUD dengan FUD",
+   "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+   "source": "Decrypt"
   }
  ]
 }
