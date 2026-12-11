@@ -1,96 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-10 21:33 WIB",
+ "sent": "2026-12-11 10:46 WIB",
  "trending_coins": [
   "Bitcoin (BTC)",
+  "Pons (PONS)",
+  "Hyperliquid (HYPE)",
+  "Venice Token (VVV)",
   "Pudgy Penguins (PENGU)",
-  "Pearl (PEARL)",
-  "Canton (CC)",
-  "Lighter (LIT)",
-  "Starknet (STRK)",
-  "Ethena (ENA)"
+  "NEAR Protocol (NEAR)",
+  "Starknet (STRK)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 9,
-   "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
-   "title_id": "Uni Eropa Mencapai Kesepakatan untuk Menciptakan Euro Digital, Melarang Tanda 'Tidak Menerima Uang Tunai'",
-   "url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
-   "source": "Decrypt, The Block, CoinDesk"
+   "score": 10,
+   "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
+   "title_id": "Bybit menargetkan September 2027 untuk peningkatan keamanan terhadap serangan kuantum di masa depan",
+   "url": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+   "source": "CoinDesk, The Block"
   },
   {
    "no": "C2",
-   "score": 8,
-   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "title_id": "Ethereum Foundation Memasuki 'Mode Perang' Melawan Ancaman Kuantum, Menargetkan Upgrade Awal 2027",
-   "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-   "source": "Decrypt, The Block, CoinDesk, CoinTelegraph"
+   "score": 9,
+   "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+   "title_id": "Nestlé mengonfirmasi adanya pembobolan data saat peretas menuntut tebusan sebesar $80 juta dalam bentuk bitcoin dan monero",
+   "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+   "source": "The Block"
   },
   {
    "no": "C3",
    "score": 8,
-   "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
-   "title_id": "Paus bitcoin yang tidak aktif memindahkan BTC senilai $28 juta untuk pertama kalinya dalam lebih dari 15 tahun",
-   "url": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
-   "source": "The Block, CoinDesk, Decrypt"
+   "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
+   "title_id": "Pasar saham tokenisasi Nasdaq ditargetkan akan diluncurkan pada tahun 2027 dengan BNY, induk perusahaan Kraken, yang ikut serta",
+   "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+   "source": "CoinDesk, CoinTelegraph, Bitcoin Magazine"
   },
   {
    "no": "C4",
    "score": 7,
-   "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
-   "title_id": "Nscale Inggris menunda pembangunan pusat data Anthropic senilai $45 miliar, menyebabkan pasar berisiko turun",
-   "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+   "title": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
+   "title_id": "Berita terkini: Bitcoin menambah kerugian seiring anjloknya saham AS hampir 3%",
+   "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
    "source": "CoinDesk"
   },
   {
    "no": "C5",
    "score": 7,
-   "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
-   "title_id": "Google Mengatakan 13 Komputer Kuantum Dapat Memecahkan Kunci Bitcoin dalam 21 Detik—Namun Ada Satu Syarat Besar",
-   "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-   "source": "Decrypt"
+   "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+   "title_id": "Likuidasi posisi long Bitcoin mendekati $10 miliar pada Kuartal IV, tertinggi kedua sepanjang sejarah",
+   "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+   "source": "The Block"
   },
   {
    "no": "C6",
-   "score": 6,
-   "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-   "title_id": "The Fed menaikkan suku bunga sebesar 25 basis poin, dan memperkirakan setidaknya dua kenaikan lagi tahun depan",
-   "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-   "source": "CoinDesk, CoinTelegraph, Decrypt, Bitcoin Magazine, The Block"
+   "score": 7,
+   "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
+   "title_id": "CIO Bitwise melihat jalan menuju rekor tertinggi baru mata uang kripto seiring menurunnya taruhan anjloknya harga bitcoin saat Natal",
+   "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+   "source": "The Block, Bitcoin Magazine"
   },
   {
    "no": "C7",
    "score": 6,
-   "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
-   "title_id": "Bagaimana parodi tweet CEO Cloudflare berubah menjadi spekulasi tentang pelanggaran keamanan",
-   "url": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
+   "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
+   "title_id": "Bagaimana usaha kripto keluarga Trump menjadi pemberi pinjaman, peminjam, dan penyimpan dana sekaligus",
+   "url": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
    "source": "CoinDesk"
   },
   {
    "no": "C8",
    "score": 6,
-   "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-   "title_id": "Serangan kurva eliptik Anthropic bisa menelan biaya ‘ratusan juta hingga miliaran’",
-   "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "Dormant bitcoin address moves $28 million after 15 years",
+   "title_id": "Alamat bitcoin yang tidak aktif memindahkan $28 juta setelah 15 tahun",
+   "url": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years",
+   "source": "CoinDesk, The Block"
   },
   {
    "no": "C9",
    "score": 6,
-   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-   "title_id": "Coinbase, Ripple, dan a16z Termasuk di Antara 83 Perusahaan Kripto yang Menjanjikan Peta Jalan Pasca-Kuantum",
-   "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-   "source": "Decrypt, The Block, Bitcoin Magazine, CoinDesk"
+   "title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+   "title_id": "Lembaga-lembaga Uni Eropa mencapai kesepakatan terkait euro digital, membuka jalan bagi proyek percontohan tahun 2027",
+   "url": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+   "source": "The Block, CoinDesk, CoinTelegraph"
   },
   {
    "no": "C10",
-   "score": 6,
-   "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-   "title_id": "Saham Cloudflare Turun Saat Pendukung Bitcoin Melawan FUD dengan FUD",
-   "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-   "source": "Decrypt"
+   "score": 5,
+   "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
+   "title_id": "Kejatuhan kas Bitcoin pada tahun 2026 membuat Strategy berada di bawah NAV dan para pesaingnya bergegas keluar",
+   "url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
+   "source": "CoinDesk"
   }
  ]
 }
