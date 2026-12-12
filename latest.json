@@ -1,95 +1,95 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-11 10:46 WIB",
+ "sent": "2026-12-12 21:53 WIB",
  "trending_coins": [
   "Bitcoin (BTC)",
   "Pons (PONS)",
+  "Pi Network (PI)",
   "Hyperliquid (HYPE)",
-  "Venice Token (VVV)",
-  "Pudgy Penguins (PENGU)",
-  "NEAR Protocol (NEAR)",
-  "Starknet (STRK)"
+  "Pepe (PEPE)",
+  "Bitway (BTW)",
+  "Solana (SOL)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
-   "title_id": "Bybit menargetkan September 2027 untuk peningkatan keamanan terhadap serangan kuantum di masa depan",
-   "url": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
-   "source": "CoinDesk, The Block"
+   "score": 7,
+   "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
+   "title_id": "Pemilik Kraken, Payward, menawarkan untuk membeli FalconX dengan harga sekitar $2 miliar tahun lalu",
+   "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
+   "source": "CoinDesk"
   },
   {
    "no": "C2",
-   "score": 9,
-   "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
-   "title_id": "Nestlé mengonfirmasi adanya pembobolan data saat peretas menuntut tebusan sebesar $80 juta dalam bentuk bitcoin dan monero",
-   "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-   "source": "The Block"
+   "score": 7,
+   "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+   "title_id": "Goldman Sachs membatalkan ETF pendapatan Bitcoin karena akuisisi mengubah strategi",
+   "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph, The Block, Bitcoin Magazine"
   },
   {
    "no": "C3",
-   "score": 8,
-   "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
-   "title_id": "Pasar saham tokenisasi Nasdaq ditargetkan akan diluncurkan pada tahun 2027 dengan BNY, induk perusahaan Kraken, yang ikut serta",
-   "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
-   "source": "CoinDesk, CoinTelegraph, Bitcoin Magazine"
+   "score": 7,
+   "title": "Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption",
+   "title_id": "Anggota Legislatif Mendorong Anggaran $2 Miliar untuk NSA Setelah Briefing Rahasia tentang AI dan Enkripsi",
+   "url": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa",
+   "source": "Bitcoin Magazine"
   },
   {
    "no": "C4",
-   "score": 7,
-   "title": "Live updates: Bitcoin adds to losses as U.S. stocks plunge nearly 3%",
-   "title_id": "Berita terkini: Bitcoin menambah kerugian seiring anjloknya saham AS hampir 3%",
-   "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+   "score": 5,
+   "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+   "title_id": "Bitcoin bangkit menuju $48.000 saat mendekati akhir penurunan selama sembilan minggu",
+   "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
    "source": "CoinDesk"
   },
   {
    "no": "C5",
-   "score": 7,
-   "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-   "title_id": "Likuidasi posisi long Bitcoin mendekati $10 miliar pada Kuartal IV, tertinggi kedua sepanjang sejarah",
-   "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+   "score": 4,
+   "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+   "title_id": "Ledger mengonfirmasi adanya celah di aplikasi Bitcoin, CEO BitGo membahas pembuangan koin Satoshi, dan banyak lagi",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
    "source": "The Block"
   },
   {
    "no": "C6",
-   "score": 7,
-   "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-   "title_id": "CIO Bitwise melihat jalan menuju rekor tertinggi baru mata uang kripto seiring menurunnya taruhan anjloknya harga bitcoin saat Natal",
-   "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+   "score": 4,
+   "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+   "title_id": "TD Cowen memangkas perkiraan harga bitcoin pada akhir tahun 2027 menjadi $104.000, menurunkan target saham kas kripto setelah aksi jual besar-besaran",
+   "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
    "source": "The Block, Bitcoin Magazine"
   },
   {
    "no": "C7",
-   "score": 6,
-   "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
-   "title_id": "Bagaimana usaha kripto keluarga Trump menjadi pemberi pinjaman, peminjam, dan penyimpan dana sekaligus",
-   "url": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
-   "source": "CoinDesk"
+   "score": 4,
+   "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
+   "title_id": "Block (XYZ) Mempercepat Pekerjaan Keamanan Pasca-Kuantum, Mengatakan Sedang Mengevaluasi Desain Upgrade Pengembang Bitcoin",
+   "url": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
+   "source": "Bitcoin Magazine"
   },
   {
    "no": "C8",
-   "score": 6,
-   "title": "Dormant bitcoin address moves $28 million after 15 years",
-   "title_id": "Alamat bitcoin yang tidak aktif memindahkan $28 juta setelah 15 tahun",
-   "url": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years",
-   "source": "CoinDesk, The Block"
+   "score": 3,
+   "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+   "title_id": "Setelah AI menghabiskan pendanaan awal, perusahaan ventura kripto menghadapi perhitungan di tahun 2027",
+   "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+   "source": "CoinDesk"
   },
   {
    "no": "C9",
-   "score": 6,
-   "title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
-   "title_id": "Lembaga-lembaga Uni Eropa mencapai kesepakatan terkait euro digital, membuka jalan bagi proyek percontohan tahun 2027",
-   "url": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
-   "source": "The Block, CoinDesk, CoinTelegraph"
+   "score": 3,
+   "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+   "title_id": "Agen AI menjadi tren utama pada tahun 2026, tetapi penggunaan kripto oleh mereka sebagian besar terbatas pada pembayaran mikro. Itu mungkin tidak akan berubah pada tahun 2027",
+   "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+   "source": "CoinDesk"
   },
   {
    "no": "C10",
-   "score": 5,
-   "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-   "title_id": "Kejatuhan kas Bitcoin pada tahun 2026 membuat Strategy berada di bawah NAV dan para pesaingnya bergegas keluar",
-   "url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
+   "score": 3,
+   "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+   "title_id": "AI memecahkan perhitungan matematika yang dulu dianggap mustahil. Apa artinya bagi Bitcoin pada tahun 2027?",
+   "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
    "source": "CoinDesk"
   }
  ]
