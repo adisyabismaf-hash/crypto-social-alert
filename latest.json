@@ -1,43 +1,67 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-12 21:53 WIB",
+ "sent": "2026-12-13 07:50 WIB",
  "trending_coins": [
+  "Monad (MON)",
   "Bitcoin (BTC)",
+  "Quant (QNT)",
   "Pons (PONS)",
-  "Pi Network (PI)",
-  "Hyperliquid (HYPE)",
-  "Pepe (PEPE)",
-  "Bitway (BTW)",
-  "Solana (SOL)"
+  "Pudgy Penguins (PENGU)",
+  "Pearl (PEARL)",
+  "EVAA Protocol (EVAA)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 7,
-   "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-   "title_id": "Pemilik Kraken, Payward, menawarkan untuk membeli FalconX dengan harga sekitar $2 miliar tahun lalu",
-   "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
+   "score": 9,
+   "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+   "title_id": "Protokol DeFi mengumpulkan biaya sebesar $2,68 juta saat peretasan menghapus $9,9 juta dari depositnya",
+   "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
    "source": "CoinDesk"
   },
   {
    "no": "C2",
-   "score": 7,
-   "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-   "title_id": "Goldman Sachs membatalkan ETF pendapatan Bitcoin karena akuisisi mengubah strategi",
-   "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph, The Block, Bitcoin Magazine"
+   "score": 9,
+   "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+   "title_id": "‘gg no re’: Peretas meraup $5,2 juta dari protokol Solana Hylo dalam 12 detik",
+   "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+   "source": "The Block"
   },
   {
    "no": "C3",
    "score": 7,
-   "title": "Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption",
-   "title_id": "Anggota Legislatif Mendorong Anggaran $2 Miliar untuk NSA Setelah Briefing Rahasia tentang AI dan Enkripsi",
-   "url": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa",
-   "source": "Bitcoin Magazine"
+   "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+   "title_id": "Perintis staking Bitcoin, Babylon, mencatat penurunan deposit sebesar 92% dalam 17 hari setelah Kraken keluar",
+   "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+   "source": "CoinDesk"
   },
   {
    "no": "C4",
+   "score": 6,
+   "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+   "title_id": "Ahli kriptografi Bitcoin mengatakan bahwa beralih ke kriptografi tanda tangan baru ‘harus menjadi prioritas utama Bitcoin’",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+   "source": "The Block"
+  },
+  {
+   "no": "C5",
+   "score": 5,
+   "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+   "title_id": "Penambang bitcoin mengumpulkan BTC senilai $1,1 juta yang salah tempat setelah terjadi kesalahan transfer yang jelas",
+   "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C6",
+   "score": 5,
+   "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+   "title_id": "Aplikasi kripto Australia, Bamboo, membekukan penarikan dana, membuat dana nasabah senilai $18,5 juta dalam keadaan tidak pasti",
+   "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C7",
    "score": 5,
    "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
    "title_id": "Bitcoin bangkit menuju $48.000 saat mendekati akhir penurunan selama sembilan minggu",
@@ -45,52 +69,28 @@
    "source": "CoinDesk"
   },
   {
-   "no": "C5",
+   "no": "C8",
+   "score": 5,
+   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+   "title_id": "ETF Bitcoin memutus tren arus keluar selama enam minggu dengan arus masuk mingguan sebesar $571 juta, meskipun mengalami kerugian pada hari Jumat",
+   "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "source": "The Block"
+  },
+  {
+   "no": "C9",
    "score": 4,
    "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-   "title_id": "Ledger mengonfirmasi adanya celah di aplikasi Bitcoin, CEO BitGo membahas pembuangan koin Satoshi, dan banyak lagi",
+   "title_id": "Ledger mengonfirmasi adanya celah keamanan di aplikasi Bitcoin, CEO BitGo membahas penjualan besar-besaran koin Satoshi, dan banyak lagi",
    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
    "source": "The Block"
   },
   {
-   "no": "C6",
-   "score": 4,
-   "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
-   "title_id": "TD Cowen memangkas perkiraan harga bitcoin pada akhir tahun 2027 menjadi $104.000, menurunkan target saham kas kripto setelah aksi jual besar-besaran",
-   "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-   "source": "The Block, Bitcoin Magazine"
-  },
-  {
-   "no": "C7",
-   "score": 4,
-   "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
-   "title_id": "Block (XYZ) Mempercepat Pekerjaan Keamanan Pasca-Kuantum, Mengatakan Sedang Mengevaluasi Desain Upgrade Pengembang Bitcoin",
-   "url": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
-   "source": "Bitcoin Magazine"
-  },
-  {
-   "no": "C8",
-   "score": 3,
-   "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-   "title_id": "Setelah AI menghabiskan pendanaan awal, perusahaan ventura kripto menghadapi perhitungan di tahun 2027",
-   "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-   "source": "CoinDesk"
-  },
-  {
-   "no": "C9",
-   "score": 3,
-   "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-   "title_id": "Agen AI menjadi tren utama pada tahun 2026, tetapi penggunaan kripto oleh mereka sebagian besar terbatas pada pembayaran mikro. Itu mungkin tidak akan berubah pada tahun 2027",
-   "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
-   "source": "CoinDesk"
-  },
-  {
    "no": "C10",
    "score": 3,
-   "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-   "title_id": "AI memecahkan perhitungan matematika yang dulu dianggap mustahil. Apa artinya bagi Bitcoin pada tahun 2027?",
-   "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
-   "source": "CoinDesk"
+   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "title_id": "Scaramucci mengatakan harga Bitcoin mungkin turun ke kisaran $30.000-an: Laporan",
+   "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   }
  ]
 }
