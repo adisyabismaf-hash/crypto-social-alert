@@ -1,51 +1,75 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-14 09:26 WIB",
+ "sent": "2026-12-14 21:22 WIB",
  "trending_coins": [
-  "Taiko (TAIKO)",
-  "Pons (PONS)",
   "Bitcoin (BTC)",
-  "Pi Network (PI)",
-  "Ondo (ONDO)",
-  "Terra Luna Classic (LUNC)",
-  "Solana (SOL)"
+  "Pearl (PEARL)",
+  "World Liberty Financial (WLFI)",
+  "Pudgy Penguins (PENGU)",
+  "Hyperliquid (HYPE)",
+  "Solana (SOL)",
+  "Lighter (LIT)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 7,
-   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-   "title_id": "PM Australia akan membahas gelombang serangan siber dengan para pemimpin AI di G-20",
-   "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 10,
+   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+   "title_id": "Strategy Membeli Bitcoin senilai $23,8 Juta, Menambahkan 500 BTC Lagi ke Kepemilikannya",
+   "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+   "source": "Decrypt, The Block, CoinTelegraph, Bitcoin Magazine"
   },
   {
    "no": "C2",
-   "score": 7,
-   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-   "title_id": "Hylo menawarkan imbalan 10% untuk mendapatkan kembali dana setelah eksploitasi Solana senilai $9,86 juta",
-   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 9,
+   "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+   "title_id": "Penjualan paksa Bitcoin telah berakhir, kata analis yang memprediksi anjloknya harga dari $126.000",
+   "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+   "source": "CoinDesk"
   },
   {
    "no": "C3",
-   "score": 7,
-   "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
-   "title_id": "Saylor mengisyaratkan pembelian bitcoin lagi karena pembelian kembali STRC Strategy mencapai lebih dari $2 miliar pada kuartal ini",
-   "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
-   "source": "The Block"
+   "score": 8,
+   "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
+   "title_id": "A7 yang didukung Kremlin menerima USDT Tether senilai $10,4 miliar untuk membayar impor Rusia",
+   "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
+   "source": "CoinDesk, The Block"
   },
   {
    "no": "C4",
-   "score": 7,
-   "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
-   "title_id": "Perusahaan Rusia yang dikenai sanksi, A7, menukar uang tunai di Moskow dengan USDT Tether dalam skema senilai $10 miliar: FT",
-   "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-   "source": "The Block"
+   "score": 8,
+   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "title_id": "Bitcoin Kembali di Bawah $47 Ribu saat ETF Mengakhiri Tren Penurunan Enam Minggu Berturut-turut",
+   "url": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+   "source": "Decrypt, CoinDesk, CoinTelegraph"
   },
   {
    "no": "C5",
+   "score": 8,
+   "title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
+   "title_id": "Harga Bitcoin Turun Kembali di Bawah $47.000 Setelah Kenaikan Mingguan Pertama dalam 10 Minggu",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000",
+   "source": "Bitcoin Magazine, CoinTelegraph"
+  },
+  {
+   "no": "C6",
+   "score": 7,
+   "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
+   "title_id": "Utang yang didukung chip AI naik menjadi $232 miliar seiring anjloknya saham teknologi",
+   "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C7",
+   "score": 6,
+   "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+   "title_id": "Pengadilan Kepulauan Cayman mencabut kekuasaan dewan BitMart dan menyerahkan kendali kepada likuidator sementara",
+   "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C8",
    "score": 5,
    "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
    "title_id": "Koleksi bitcoin langka terkait dengan transfer senilai $30 juta di tengah perdebatan kuantum",
@@ -53,44 +77,20 @@
    "source": "CoinDesk"
   },
   {
-   "no": "C6",
+   "no": "C9",
    "score": 5,
    "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-   "title_id": "Periode tunggu staking Ethereum selama 25 hari telah berubah dari masuk menjadi keluar",
+   "title_id": "Masa tunggu staking Ethereum selama 25 hari telah berubah dari masuk menjadi keluar",
    "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
    "source": "CoinDesk"
   },
   {
-   "no": "C7",
+   "no": "C10",
    "score": 5,
    "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
    "title_id": "Vitalik ‘tidak menjual’, pengembang Bitcoin OG mendukung fork mendesak dan P-521: Hodler's Digest",
    "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
-  },
-  {
-   "no": "C8",
-   "score": 3,
-   "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-   "title_id": "Bank berbasis blockchain N3XT bertaruh pada perbankan cadangan penuh karena AI mengancam akan mempercepat penarikan massal dana nasabah",
-   "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-   "source": "CoinDesk"
-  },
-  {
-   "no": "C9",
-   "score": 3,
-   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "title_id": "Bitcoin memutus tren penurunan selama 9 minggu berturut-turut dengan kenaikan hampir 3%",
-   "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
-   "no": "C10",
-   "score": 2,
-   "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-   "title_id": "Kalshi meminta SCOTUS untuk tidak ikut campur sekarang: State of Crypto",
-   "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-   "source": "CoinDesk"
   }
  ]
 }
