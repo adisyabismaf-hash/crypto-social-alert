@@ -1,75 +1,83 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-15 07:45 WIB",
+ "sent": "2026-12-16 02:37 WIB",
  "trending_coins": [
+  "Venice Token (VVV)",
+  "Pudgy Penguins (PENGU)",
+  "Peanut the Squirrel (PNUT)",
+  "Solana (SOL)",
   "Bitcoin (BTC)",
   "Starknet (STRK)",
-  "Solana (SOL)",
-  "Hyperliquid (HYPE)",
-  "Ethereum (ETH)",
-  "Sui (SUI)",
-  "Zcash (ZEC)"
+  "Sui (SUI)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
-   "title_id": "Penjualan paksa Bitcoin telah berakhir, kata analis yang memprediksi anjloknya harga dari $126.000",
-   "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-   "source": "CoinDesk, Bitcoin Magazine"
+   "score": 9,
+   "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+   "title_id": "Bank of England mempertahankan batas £40 miliar dalam kerangka kerja stablecoin Inggris yang final",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+   "source": "The Block"
   },
   {
    "no": "C2",
-   "score": 10,
-   "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "title_id": "Paus Bitcoin Memindahkan $186 Juta Setelah Enam Tahun Saat Dompet Tidak Aktif Terus Bangun dari Tidurnya",
-   "url": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
-   "source": "Decrypt, The Block"
+   "score": 9,
+   "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+   "title_id": "Jack Mallers menentang pembekuan bitcoin Satoshi, paus BTC yang tidak aktif memindahkan $186 juta, dan banyak lagi",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+   "source": "The Block"
   },
   {
    "no": "C3",
-   "score": 10,
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "title_id": "Strategy Membeli Bitcoin senilai $23,8 Juta, Menambahkan 500 BTC Lagi ke Kepemilikannya",
-   "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-   "source": "Decrypt, The Block, CoinTelegraph"
+   "score": 9,
+   "title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
+   "title_id": "Harga Bitcoin Turun Menjadi $43.629 Semalam Saat ETF Bitcoin Spot Melepaskan $289 Juta pada Hari Senin",
+   "url": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
+   "source": "Bitcoin Magazine"
   },
   {
    "no": "C4",
-   "score": 9,
-   "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-   "title_id": "Mahkamah Agung Massachusetts mendukung larangan terhadap kontrak olahraga Kalshi",
-   "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph, CoinDesk"
+   "score": 8,
+   "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+   "title_id": "WisdomTree mendapat keringanan dari SEC yang berpotensi membuka pasar ETF senilai $16 triliun untuk tokenisasi",
+   "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+   "source": "CoinDesk, The Block, Decrypt"
   },
   {
    "no": "C5",
    "score": 8,
-   "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
-   "title_id": "A7 yang didukung Kremlin menerima USDT Tether senilai $10,4 miliar untuk membayar impor Rusia",
-   "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
-   "source": "CoinDesk, The Block"
+   "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+   "title_id": "Mahkamah Agung Massachusetts mendukung larangan kontrak olahraga Kalshi",
+   "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C6",
-   "score": 7,
-   "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-   "title_id": "Periode pengajuan permohonan di AS dibuka untuk penerbit stablecoin, dan OCC mendesak agar segera mengambil tindakan",
-   "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
-   "source": "CoinDesk, Decrypt, The Block"
+   "score": 8,
+   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "title_id": "Kerugian Akibat Peretasan Kripto Mencapai Rekor $9,6 Miliar pada Tahun 2026, Didominasi oleh Perampokan Binance: CertiK",
+   "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+   "source": "Decrypt, CoinTelegraph"
   },
   {
    "no": "C7",
-   "score": 7,
-   "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
-   "title_id": "Utang yang didukung chip AI naik menjadi $232 miliar seiring anjloknya saham-saham teknologi",
-   "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
-   "source": "CoinDesk"
+   "score": 8,
+   "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+   "title_id": "Vitalik Buterin Mengatakan Ethereum Harus Beralih ke Keamanan 160-Bit karena Ancaman AI Makin Dekat",
+   "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+   "source": "Decrypt, CoinTelegraph, The Block"
   },
   {
    "no": "C8",
+   "score": 8,
+   "title": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion",
+   "title_id": "Strategy (MSTR) Mengakui Telah Terlalu Banyak Menerbitkan Saham Preferen STRC Saat Pembelian Kembali Saham Mencapai Lebih dari $2,6 Miliar",
+   "url": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
+   "source": "Bitcoin Magazine, Decrypt"
+  },
+  {
+   "no": "C9",
    "score": 7,
    "title": "US disrupts Akira ransomware network following $3M USDT seizure",
    "title_id": "AS menggagalkan jaringan ransomware Akira setelah menyita USDT senilai $3 juta",
@@ -77,20 +85,12 @@
    "source": "CoinTelegraph"
   },
   {
-   "no": "C9",
-   "score": 6,
-   "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
-   "title_id": "Pengadilan Kepulauan Cayman mencabut kekuasaan dewan BitMart dan menyerahkan kendali kepada likuidator sementara",
-   "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
-   "source": "CoinDesk"
-  },
-  {
    "no": "C10",
-   "score": 6,
-   "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-   "title_id": "Etherscan mengungkapkan adanya pembobolan server yang terkait dengan kerentanan Microsoft",
-   "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 7,
+   "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "title_id": "Saham Anthropic Melonjak Setelah Pembuat Claude Mengamankan Kesepakatan Pusat Data Australia Senilai $1,9 Miliar",
+   "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+   "source": "Decrypt"
   }
  ]
 }
