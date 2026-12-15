@@ -1,35 +1,51 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-14 21:22 WIB",
+ "sent": "2026-12-15 07:45 WIB",
  "trending_coins": [
   "Bitcoin (BTC)",
-  "Pearl (PEARL)",
-  "World Liberty Financial (WLFI)",
-  "Pudgy Penguins (PENGU)",
-  "Hyperliquid (HYPE)",
+  "Starknet (STRK)",
   "Solana (SOL)",
-  "Lighter (LIT)"
+  "Hyperliquid (HYPE)",
+  "Ethereum (ETH)",
+  "Sui (SUI)",
+  "Zcash (ZEC)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 10,
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "title_id": "Strategy Membeli Bitcoin senilai $23,8 Juta, Menambahkan 500 BTC Lagi ke Kepemilikannya",
-   "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-   "source": "Decrypt, The Block, CoinTelegraph, Bitcoin Magazine"
-  },
-  {
-   "no": "C2",
-   "score": 9,
    "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
    "title_id": "Penjualan paksa Bitcoin telah berakhir, kata analis yang memprediksi anjloknya harga dari $126.000",
    "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-   "source": "CoinDesk"
+   "source": "CoinDesk, Bitcoin Magazine"
+  },
+  {
+   "no": "C2",
+   "score": 10,
+   "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+   "title_id": "Paus Bitcoin Memindahkan $186 Juta Setelah Enam Tahun Saat Dompet Tidak Aktif Terus Bangun dari Tidurnya",
+   "url": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
+   "source": "Decrypt, The Block"
   },
   {
    "no": "C3",
+   "score": 10,
+   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+   "title_id": "Strategy Membeli Bitcoin senilai $23,8 Juta, Menambahkan 500 BTC Lagi ke Kepemilikannya",
+   "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+   "source": "Decrypt, The Block, CoinTelegraph"
+  },
+  {
+   "no": "C4",
+   "score": 9,
+   "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+   "title_id": "Mahkamah Agung Massachusetts mendukung larangan terhadap kontrak olahraga Kalshi",
+   "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph, CoinDesk"
+  },
+  {
+   "no": "C5",
    "score": 8,
    "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
    "title_id": "A7 yang didukung Kremlin menerima USDT Tether senilai $10,4 miliar untuk membayar impor Rusia",
@@ -37,31 +53,31 @@
    "source": "CoinDesk, The Block"
   },
   {
-   "no": "C4",
-   "score": 8,
-   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "title_id": "Bitcoin Kembali di Bawah $47 Ribu saat ETF Mengakhiri Tren Penurunan Enam Minggu Berturut-turut",
-   "url": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-   "source": "Decrypt, CoinDesk, CoinTelegraph"
-  },
-  {
-   "no": "C5",
-   "score": 8,
-   "title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
-   "title_id": "Harga Bitcoin Turun Kembali di Bawah $47.000 Setelah Kenaikan Mingguan Pertama dalam 10 Minggu",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000",
-   "source": "Bitcoin Magazine, CoinTelegraph"
-  },
-  {
    "no": "C6",
    "score": 7,
+   "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+   "title_id": "Periode pengajuan permohonan di AS dibuka untuk penerbit stablecoin, dan OCC mendesak agar segera mengambil tindakan",
+   "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+   "source": "CoinDesk, Decrypt, The Block"
+  },
+  {
+   "no": "C7",
+   "score": 7,
    "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
-   "title_id": "Utang yang didukung chip AI naik menjadi $232 miliar seiring anjloknya saham teknologi",
+   "title_id": "Utang yang didukung chip AI naik menjadi $232 miliar seiring anjloknya saham-saham teknologi",
    "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
    "source": "CoinDesk"
   },
   {
-   "no": "C7",
+   "no": "C8",
+   "score": 7,
+   "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+   "title_id": "AS menggagalkan jaringan ransomware Akira setelah menyita USDT senilai $3 juta",
+   "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C9",
    "score": 6,
    "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
    "title_id": "Pengadilan Kepulauan Cayman mencabut kekuasaan dewan BitMart dan menyerahkan kendali kepada likuidator sementara",
@@ -69,27 +85,11 @@
    "source": "CoinDesk"
   },
   {
-   "no": "C8",
-   "score": 5,
-   "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-   "title_id": "Koleksi bitcoin langka terkait dengan transfer senilai $30 juta di tengah perdebatan kuantum",
-   "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-   "source": "CoinDesk"
-  },
-  {
-   "no": "C9",
-   "score": 5,
-   "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-   "title_id": "Masa tunggu staking Ethereum selama 25 hari telah berubah dari masuk menjadi keluar",
-   "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-   "source": "CoinDesk"
-  },
-  {
    "no": "C10",
-   "score": 5,
-   "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-   "title_id": "Vitalik ‘tidak menjual’, pengembang Bitcoin OG mendukung fork mendesak dan P-521: Hodler's Digest",
-   "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 6,
+   "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+   "title_id": "Etherscan mengungkapkan adanya pembobolan server yang terkait dengan kerentanan Microsoft",
+   "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   }
  ]
