@@ -1,15 +1,15 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-17 08:10 WIB",
+ "sent": "2026-12-17 13:00 WIB",
  "trending_coins": [
-  "Bitcoin (BTC)",
-  "Lighter (LIT)",
-  "Pearl (PEARL)",
-  "NEAR Protocol (NEAR)",
-  "Venice Token (VVV)",
+  "Notcoin (NOT)",
   "Hyperliquid (HYPE)",
-  "Sui (SUI)"
+  "GenLayer (GEN)",
+  "Bitcoin (BTC)",
+  "Pons (PONS)",
+  "Lighter (LIT)",
+  "Solana (SOL)"
  ],
  "items": [
   {
@@ -42,21 +42,21 @@
    "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
    "title_id": "Turki melakukan penangkapan pertama yang diketahui terkait promosi pasar prediksi kripto",
    "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-   "source": "CoinDesk, CoinTelegraph"
+   "source": "CoinDesk, The Block"
   },
   {
    "no": "C5",
-   "score": 6,
+   "score": 7,
    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
    "title_id": "Peneliti Tiongkok Menggunakan OpenAI untuk Menyerang Kriptografi Bitcoin—Apakah Pemegang Bitcoin Perlu Khawatir?",
    "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-   "source": "Decrypt"
+   "source": "Decrypt, The Block"
   },
   {
    "no": "C6",
    "score": 6,
    "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-   "title_id": "Cathie Wood Kembali Membeli di Harga Turun: ARK Menambah $16 Juta untuk Coinbase dan Circle di Level Terendah Satu Tahun",
+   "title_id": "Cathie Wood Kembali Membeli di Harga Turun: ARK Menambahkan $16 Juta Coinbase dan Circle di Level Terendah Satu Tahun",
    "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
    "source": "Decrypt, The Block"
   },
@@ -86,11 +86,11 @@
   },
   {
    "no": "C10",
-   "score": 5,
-   "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
-   "title_id": "Kalshi setuju untuk membayar $150.000 untuk menyelesaikan gugatan penghinaan pengadilan di Michigan, sementara gugatan taruhan olahraga berlanjut",
-   "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
-   "source": "The Block"
+   "score": 4,
+   "title": "Major privacy coin debuts quantum defenses on its mainnet",
+   "title_id": "Koin privasi utama meluncurkan pertahanan kuantum di mainnet-nya",
+   "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+   "source": "CoinDesk"
   }
  ]
 }
