@@ -1,96 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-16 18:47 WIB",
+ "sent": "2026-12-17 08:10 WIB",
  "trending_coins": [
-  "Dogecoin (DOGE)",
   "Bitcoin (BTC)",
-  "Frax (prev. FXS) (FRAX)",
+  "Lighter (LIT)",
+  "Pearl (PEARL)",
+  "NEAR Protocol (NEAR)",
   "Venice Token (VVV)",
-  "Starknet (STRK)",
-  "Solana (SOL)",
-  "Hyperliquid (HYPE)"
+  "Hyperliquid (HYPE)",
+  "Sui (SUI)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
-   "title_id": "Bank of England mempertahankan batas £40 miliar dalam kerangka kerja stablecoin Inggris yang final",
-   "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
-   "source": "The Block, CoinTelegraph"
+   "score": 9,
+   "title": "Stablecoin Supply Lowest Level Since 2025",
+   "title_id": "Pasokan Stablecoin di Level Terendah Sejak 2025",
+   "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+   "source": "The Block"
   },
   {
    "no": "C2",
-   "score": 10,
-   "title": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion",
-   "title_id": "Strategy (MSTR) Mengakui Telah Terlalu Banyak Menerbitkan Saham Preferen STRC Saat Pembelian Kembali Saham Mencapai Lebih dari $2,6 Miliar",
-   "url": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
-   "source": "Bitcoin Magazine, CoinDesk, CoinTelegraph, Decrypt"
+   "score": 9,
+   "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+   "title_id": "Initia terkena eksploitasi senilai $3,5 juta dalam serangan ketiga dalam waktu kurang dari dua bulan",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+   "source": "The Block"
   },
   {
    "no": "C3",
-   "score": 9,
-   "title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
-   "title_id": "Harga Bitcoin Turun Menjadi $43.629 Semalam Saat ETF Bitcoin Spot Melepaskan $289 Juta pada Hari Senin",
-   "url": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
-   "source": "Bitcoin Magazine"
+   "score": 8,
+   "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
+   "title_id": "Coinbase Meluncurkan 11 Token yang Melacak IBIT BlackRock dan ETF iShares Lainnya di Base",
+   "url": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
+   "source": "Bitcoin Magazine, The Block, CoinDesk, Decrypt"
   },
   {
    "no": "C4",
-   "score": 8,
-   "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-   "title_id": "WisdomTree mendapat keringanan dari SEC yang berpotensi membuka pasar ETF senilai $16 triliun untuk tokenisasi",
-   "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-   "source": "CoinDesk, The Block, CoinTelegraph, Decrypt"
+   "score": 7,
+   "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+   "title_id": "Turki melakukan penangkapan pertama yang diketahui terkait promosi pasar prediksi kripto",
+   "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
+   "source": "CoinDesk, CoinTelegraph"
   },
   {
    "no": "C5",
-   "score": 7,
-   "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-   "title_id": "Saham Anthropic Melonjak setelah Pembuat Claude Mengamankan Kesepakatan Pusat Data Australia Senilai $1,9 Miliar",
-   "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+   "score": 6,
+   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "title_id": "Peneliti Tiongkok Menggunakan OpenAI untuk Menyerang Kriptografi Bitcoin—Apakah Pemegang Bitcoin Perlu Khawatir?",
+   "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
    "source": "Decrypt"
   },
   {
    "no": "C6",
-   "score": 7,
-   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-   "title_id": "Kerugian Akibat Peretasan Kripto Mencapai Rekor $9,6 Miliar pada Tahun 2026, Didominasi oleh Perampokan Binance: CertiK",
-   "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-   "source": "Decrypt"
+   "score": 6,
+   "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "title_id": "Cathie Wood Kembali Membeli di Harga Turun: ARK Menambah $16 Juta untuk Coinbase dan Circle di Level Terendah Satu Tahun",
+   "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+   "source": "Decrypt, The Block"
   },
   {
    "no": "C7",
    "score": 6,
-   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-   "title_id": "Ethereum menguji penarikan staking yang lebih cepat saat ETH senilai $2 miliar menunggu penarikan",
-   "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph, The Block"
+   "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+   "title_id": "Bitcoin terhenti di bawah $44.000 karena arus keluar ETF menimbulkan keraguan atas permintaan yang berkelanjutan",
+   "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+   "source": "The Block, Bitcoin Magazine"
   },
   {
    "no": "C8",
-   "score": 6,
-   "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-   "title_id": "DOJ mendakwa pelaku yang diduga menjadi fasilitator pusat penipuan kripto senilai jutaan dolar di Myanmar",
-   "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
-   "source": "The Block"
+   "score": 5,
+   "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+   "title_id": "Ukraina mengumpulkan $7,7 juta untuk upaya perang dengan penjualan kripto sitaan pertama kalinya",
+   "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+   "source": "CoinDesk"
   },
   {
    "no": "C9",
    "score": 5,
-   "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-   "title_id": "Gemini mengatakan bahwa mereka mungkin akan menjual bitcoin untuk memenuhi penarikan dana pada produk imbal hasil ritel senilai $50 juta yang diusulkan",
-   "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-   "source": "CoinDesk"
+   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "title_id": "Makalah AI mengklaim kemajuan kriptografi, tidak menimbulkan ancaman langsung terhadap Bitcoin",
+   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph, The Block, Bitcoin Magazine"
   },
   {
    "no": "C10",
    "score": 5,
-   "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
-   "title_id": "Kraken menarik dukungan dari SPAC senilai $345 juta yang mengandalkan koneksi industri kriptonya",
-   "url": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
-   "source": "CoinDesk"
+   "title": "Kalshi agrees to pay $150,000 to settle Michigan contempt motion as sports betting lawsuit continues",
+   "title_id": "Kalshi setuju untuk membayar $150.000 untuk menyelesaikan gugatan penghinaan pengadilan di Michigan, sementara gugatan taruhan olahraga berlanjut",
+   "url": "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+   "source": "The Block"
   }
  ]
 }
