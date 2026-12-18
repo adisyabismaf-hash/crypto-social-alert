@@ -1,22 +1,21 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-18 07:47 WIB",
+ "sent": "2026-12-18 12:31 WIB",
  "trending_coins": [
   "Bitcoin (BTC)",
-  "Starknet (STRK)",
+  "Hyperliquid (HYPE)",
+  "Ethereum (ETH)",
+  "Bittensor (TAO)",
   "Ethena (ENA)",
-  "Velo (VELO)",
-  "Zcash (ZEC)",
-  "Lighter (LIT)",
-  "Solana (SOL)"
+  "Venice Token (VVV)",
+  "Pi Network (PI)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 10,
    "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-   "title_id": "Block, pembuat Cash App, akan membayar $1 miliar untuk menyelesaikan pelanggaran Undang-Undang Kerahasiaan Perbankan",
    "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
    "source": "CoinDesk, Decrypt, CoinTelegraph"
   },
@@ -24,7 +23,6 @@
    "no": "C2",
    "score": 9,
    "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-   "title_id": "Perusahaan induk Kraken bertaruh pada tokenisasi untuk membantu perusahaan swasta menggalang modal tanpa IPO",
    "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
    "source": "CoinDesk, Decrypt, The Block"
   },
@@ -32,7 +30,6 @@
    "no": "C3",
    "score": 8,
    "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-   "title_id": "Bitcoin kembali naik di atas $45.000 seiring likuidasi 24 jam mencapai lebih dari $500 juta",
    "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
    "source": "The Block, Bitcoin Magazine"
   },
@@ -40,7 +37,6 @@
    "no": "C4",
    "score": 7,
    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-   "title_id": "Pencurian kripto mencapai rekor $10 miliar pada tahun 2026 seiring AI mengubah ancaman keamanan: Chainalysis",
    "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
@@ -48,7 +44,6 @@
    "no": "C5",
    "score": 7,
    "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-   "title_id": "Ethereum Foundation Menemukan 'Serangan yang Jauh Lebih Merusak' pada Kriptografi Bitcoin",
    "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
    "source": "Decrypt, The Block"
   },
@@ -56,7 +51,6 @@
    "no": "C6",
    "score": 6,
    "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-   "title_id": "Berita terkini: Bitcoin kembali ke level $46.000 saat Nasdaq melonjak 4% lebih tinggi",
    "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
    "source": "CoinDesk, Bitcoin Magazine"
   },
@@ -64,7 +58,6 @@
    "no": "C7",
    "score": 6,
    "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-   "title_id": "Tidak ada yang meninggalkan kontrak berjangka bitcoin bahkan di titik terendah pasar bearish. Inilah alasan mengapa hal itu penting",
    "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
    "source": "CoinDesk"
   },
@@ -72,7 +65,6 @@
    "no": "C8",
    "score": 6,
    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "title_id": "Bitcoin bertahan di atas $45 ribu seiring kenaikan saham teknologi dan kenaikan suku bunga oleh ECB",
    "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph, Bitcoin Magazine"
   },
@@ -80,7 +72,6 @@
    "no": "C9",
    "score": 6,
    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-   "title_id": "Data Pelanggan Ledger Terungkap Lagi, Kali Ini Melalui Vendor Ulasan Pembuat Dompet Bitcoin",
    "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
    "source": "Decrypt"
   },
@@ -88,7 +79,6 @@
    "no": "C10",
    "score": 6,
    "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "title_id": "Mercado Bitcoin Brasil Membuka Kembali Penarikan Kripto Enam Minggu Setelah Peretasan",
    "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
    "source": "Decrypt"
   }
