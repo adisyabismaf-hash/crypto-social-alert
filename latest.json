@@ -1,22 +1,22 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-19 07:53 WIB",
+ "sent": "2026-12-19 12:23 WIB",
  "trending_coins": [
-  "Extended (XTEN)",
-  "GALA (GALA)",
   "Bitcoin (BTC)",
-  "Ethereum (ETH)",
-  "Lighter (LIT)",
+  "GALA (GALA)",
   "Monad (MON)",
-  "Hyperliquid (HYPE)"
+  "XRP (XRP)",
+  "Sui (SUI)",
+  "Starknet (STRK)",
+  "River (RIVER)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 10,
    "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-   "title_id": "FBI mengatakan TraderTraitor menggunakan perusahaan palsu untuk menargetkan perusahaan kripto saat pencurian oleh Korea Utara mendekati $8 miliar",
+   "title_id": "FBI mengatakan TraderTraitor menggunakan perusahaan palsu untuk menargetkan perusahaan kripto karena pencurian oleh Korea Utara mendekati $8 miliar",
    "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
    "source": "The Block, Decrypt"
   },
@@ -32,15 +32,15 @@
    "no": "C3",
    "score": 7,
    "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "title_id": "Pengembang Bitcoin Menghilangkan 'Tripwire' dalam Rencana Peningkatan Era Kuantum yang Direvisi yang Disebut 'Waystone'",
+   "title_id": "Pengembang Bitcoin Menghilangkan 'Tripwire' dalam Rencana Peningkatan Era Kuantum yang Direvisi yang Dijuluki 'Waystone'",
    "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-   "source": "Decrypt, The Block, Bitcoin Magazine, CoinDesk, CoinTelegraph"
+   "source": "Decrypt, Bitcoin Magazine, CoinDesk, CoinTelegraph"
   },
   {
    "no": "C4",
    "score": 7,
    "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-   "title_id": "JPMorgan mengatakan kekhawatiran terkait komputasi kuantum membuat para trader bitcoin ‘sangat pesimis’, Justin Drake memperingatkan kemungkinan serangan kriptografi yang lebih serius, dan banyak lagi",
+   "title_id": "JPMorgan mengatakan kekhawatiran terkait komputasi kuantum membuat para trader bitcoin ‘sangat bearish’, Justin Drake memperingatkan tentang serangan kriptografi yang lebih serius, dan banyak lagi",
    "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
    "source": "The Block, Bitcoin Magazine"
   },
