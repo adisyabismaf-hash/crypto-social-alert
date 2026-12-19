@@ -2,7 +2,9 @@ name: Crypto Social Alert
 
 on:
   schedule:
-    - cron: '17 0 * * *'   # 00:17 UTC = 07:17 WIB (hindari menit :00 yang paling rame di GitHub)
+    # Cadangan saja: 00:17 UTC = 07:17 WIB, tapi jadwal GitHub sering telat berjam-jam atau skip.
+    - cron: '17 0 * * *'
+  # Pemicu utama: cron luar (mis. cron-job.org) panggil API workflow_dispatch jam 00:17 UTC.
   workflow_dispatch:
 
 # Boleh nulis ke repo: latest.json (daftar berita bernomor buat Caesar) di-commit tiap run
@@ -10,7 +12,35 @@ permissions:
   contents: write
 
 jobs:
+  # Cegah dobel kirim ke Telegram: kalau run cadangan (schedule) datang telat
+  # dan run workflow_dispatch (pemicu luar/manual) sudah sukses dalam 20 jam terakhir, run-alert dilewati.
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - name: Skip late scheduled run if one already succeeded
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          since=$(date -u -d '20 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/$REPO/actions/workflows/daily-alert.yml/runs?event=workflow_dispatch&status=success&created=>=${since}&per_page=1" --jq '.total_count' 2>/dev/null) || n=0
+          case "$n" in ''|*[!0-9]*) n=0 ;; esac   # API error -> jangan skip
+          echo "Successful runs since ${since}: ${n}"
+          if [ "$n" -gt 0 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
+
   run-alert:
+    needs: guard
+    if: ${{ !cancelled() && needs.guard.outputs.skip != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
