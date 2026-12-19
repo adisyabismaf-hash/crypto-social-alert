@@ -1,85 +1,95 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-18 12:31 WIB",
+ "sent": "2026-12-19 07:53 WIB",
  "trending_coins": [
+  "Extended (XTEN)",
+  "GALA (GALA)",
   "Bitcoin (BTC)",
-  "Hyperliquid (HYPE)",
   "Ethereum (ETH)",
-  "Bittensor (TAO)",
-  "Ethena (ENA)",
-  "Venice Token (VVV)",
-  "Pi Network (PI)"
+  "Lighter (LIT)",
+  "Monad (MON)",
+  "Hyperliquid (HYPE)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 10,
-   "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-   "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-   "source": "CoinDesk, Decrypt, CoinTelegraph"
+   "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+   "title_id": "FBI mengatakan TraderTraitor menggunakan perusahaan palsu untuk menargetkan perusahaan kripto saat pencurian oleh Korea Utara mendekati $8 miliar",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+   "source": "The Block, Decrypt"
   },
   {
    "no": "C2",
-   "score": 9,
-   "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-   "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-   "source": "CoinDesk, Decrypt, The Block"
+   "score": 7,
+   "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+   "title_id": "Sersan Angkatan Darat yang memenangkan $400.000 dalam perdagangan Polymarket Maduro dinyatakan bersalah atas penipuan elektronik",
+   "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+   "source": "CoinDesk"
   },
   {
    "no": "C3",
-   "score": 8,
-   "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-   "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-   "source": "The Block, Bitcoin Magazine"
+   "score": 7,
+   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+   "title_id": "Pengembang Bitcoin Menghilangkan 'Tripwire' dalam Rencana Peningkatan Era Kuantum yang Direvisi yang Disebut 'Waystone'",
+   "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+   "source": "Decrypt, The Block, Bitcoin Magazine, CoinDesk, CoinTelegraph"
   },
   {
    "no": "C4",
    "score": 7,
-   "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-   "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+   "title_id": "JPMorgan mengatakan kekhawatiran terkait komputasi kuantum membuat para trader bitcoin ‘sangat pesimis’, Justin Drake memperingatkan kemungkinan serangan kriptografi yang lebih serius, dan banyak lagi",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+   "source": "The Block, Bitcoin Magazine"
   },
   {
    "no": "C5",
-   "score": 7,
-   "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-   "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-   "source": "Decrypt, The Block"
+   "score": 6,
+   "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+   "title_id": "Bank Sentral Jepang menaikkan suku bunga ke level tertinggi dalam 31 tahun seiring dengan percepatan pengetatan kebijakan moneter global",
+   "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+   "source": "CoinDesk, CoinTelegraph, Bitcoin Magazine"
   },
   {
    "no": "C6",
    "score": 6,
-   "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-   "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-   "source": "CoinDesk, Bitcoin Magazine"
+   "title": "Binance restricts KuCoin transactions following EU sanctions",
+   "title_id": "Binance membatasi transaksi KuCoin menyusul sanksi Uni Eropa",
+   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C7",
    "score": 6,
-   "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-   "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-   "source": "CoinDesk"
+   "title": "OKX credits regulated derivatives for its European volume surge",
+   "title_id": "OKX mengaitkan lonjakan volume perdagangannya di Eropa dengan derivatif yang diatur",
+   "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C8",
    "score": 6,
-   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph, Bitcoin Magazine"
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "title_id": "Coinbase Menghentikan Kerja Sama dengan Penyedia Layanan Verifikasi Identitas Setelah Terjadi Pembobolan Data Pelanggan",
+   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "source": "Decrypt"
   },
   {
    "no": "C9",
    "score": 6,
-   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-   "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-   "source": "Decrypt"
+   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "title_id": "Paus Bitcoin Memindahkan BTC senilai $23 Juta Setelah 15 Tahun Tidak Aktif",
+   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "source": "Decrypt, The Block"
   },
   {
    "no": "C10",
    "score": 6,
-   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "title_id": "Lutnick Memperkirakan Dakwaan 'Sangat Segera' untuk Alice Huang, Wanita di Pusat Skandal Nvidia",
+   "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
    "source": "Decrypt"
   }
  ]
