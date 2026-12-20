@@ -1,96 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-19 12:23 WIB",
+ "sent": "2026-12-20 12:12 WIB",
  "trending_coins": [
+  "Venice Token (VVV)",
+  "Jelly-My-Jelly (JELLYJELLY)",
   "Bitcoin (BTC)",
-  "GALA (GALA)",
-  "Monad (MON)",
   "XRP (XRP)",
-  "Sui (SUI)",
-  "Starknet (STRK)",
-  "River (RIVER)"
+  "Pendle (PENDLE)",
+  "AntSeed (ANTS)",
+  "Initia (INIT)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-   "title_id": "FBI mengatakan TraderTraitor menggunakan perusahaan palsu untuk menargetkan perusahaan kripto karena pencurian oleh Korea Utara mendekati $8 miliar",
-   "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
-   "source": "The Block, Decrypt"
+   "score": 9,
+   "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+   "title_id": "Peretas Gala Games meraup $4,5 juta dari eksploitasi yang oleh peneliti dikaitkan dengan serangan Fusionist baru-baru ini",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "source": "The Block"
   },
   {
    "no": "C2",
-   "score": 7,
-   "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-   "title_id": "Sersan Angkatan Darat yang memenangkan $400.000 dalam perdagangan Polymarket Maduro dinyatakan bersalah atas penipuan elektronik",
-   "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+   "score": 6,
+   "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+   "title_id": "Tether mengatakan dapat menempatkan lebih banyak uang di belakang USDT setelah taruhan berisiko pada bitcoin dan emas kembali menjadi sorotan",
+   "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
    "source": "CoinDesk"
   },
   {
    "no": "C3",
-   "score": 7,
-   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "title_id": "Pengembang Bitcoin Menghilangkan 'Tripwire' dalam Rencana Peningkatan Era Kuantum yang Direvisi yang Dijuluki 'Waystone'",
-   "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-   "source": "Decrypt, Bitcoin Magazine, CoinDesk, CoinTelegraph"
+   "score": 5,
+   "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+   "title_id": "Auditor menurunkan tingkat kesalahan penetapan harga 5 bulan sebelum kerugian yang diderita oleh deposan Hylo mencapai $9,9 juta",
+   "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+   "source": "CoinDesk"
   },
   {
    "no": "C4",
-   "score": 7,
-   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-   "title_id": "JPMorgan mengatakan kekhawatiran terkait komputasi kuantum membuat para trader bitcoin ‘sangat bearish’, Justin Drake memperingatkan tentang serangan kriptografi yang lebih serius, dan banyak lagi",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-   "source": "The Block, Bitcoin Magazine"
+   "score": 5,
+   "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+   "title_id": "Protokol DeFi Panoptic dan EVAA yang telah diaudit kehilangan lebih dari $1,5 juta akibat eksploitasi terpisah",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+   "source": "The Block"
   },
   {
    "no": "C5",
-   "score": 6,
-   "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-   "title_id": "Bank Sentral Jepang menaikkan suku bunga ke level tertinggi dalam 31 tahun seiring dengan percepatan pengetatan kebijakan moneter global",
-   "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-   "source": "CoinDesk, CoinTelegraph, Bitcoin Magazine"
+   "score": 5,
+   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+   "title_id": "Rencana kuantum ‘Waystone’ Bitcoin memicu alarm, dompet BTC lama memindahkan $92 juta, dan banyak lagi",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+   "source": "The Block"
   },
   {
    "no": "C6",
-   "score": 6,
-   "title": "Binance restricts KuCoin transactions following EU sanctions",
-   "title_id": "Binance membatasi transaksi KuCoin menyusul sanksi Uni Eropa",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 3,
+   "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+   "title_id": "Bitcoin mencapai $47.000 setelah melonjak 6% karena reli kripto menghapus $313 juta dari posisi short BTC dan ETH",
+   "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+   "source": "CoinDesk"
   },
   {
    "no": "C7",
-   "score": 6,
-   "title": "OKX credits regulated derivatives for its European volume surge",
-   "title_id": "OKX mengaitkan lonjakan volume perdagangannya di Eropa dengan derivatif yang diatur",
-   "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 3,
+   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "title_id": "Base dan Arbitrum Berpacu untuk Membuat Dompet Kripto Anda Tahan Kuantum pada Tahun 2027",
+   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+   "source": "Decrypt"
   },
   {
    "no": "C8",
-   "score": 6,
-   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "title_id": "Coinbase Menghentikan Kerja Sama dengan Penyedia Layanan Verifikasi Identitas Setelah Terjadi Pembobolan Data Pelanggan",
-   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-   "source": "Decrypt"
+   "score": 3,
+   "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+   "title_id": "Canton Network mengaktifkan tanda tangan pascakuantum 11 hari setelah peluncuran percepatan",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+   "source": "The Block"
   },
   {
    "no": "C9",
-   "score": 6,
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "title_id": "Paus Bitcoin Memindahkan BTC senilai $23 Juta Setelah 15 Tahun Tidak Aktif",
-   "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-   "source": "Decrypt, The Block"
+   "score": 2,
+   "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+   "title_id": "Kekangan Energi Amerika Memaksa Terjadinya Persaingan untuk Memperebutkan Wilayah Arktik",
+   "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+   "source": "Bitcoin Magazine"
   },
   {
    "no": "C10",
-   "score": 6,
-   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-   "title_id": "Lutnick Memperkirakan Dakwaan 'Sangat Segera' untuk Alice Huang, Wanita di Pusat Skandal Nvidia",
-   "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-   "source": "Decrypt"
+   "score": 2,
+   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+   "title_id": "Memanfaatkan Perubahan Kebijakan The Fed: Bitcoin Akan MENGALAHKAN Properti | Leon Wankum",
+   "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+   "source": "Bitcoin Magazine"
   }
  ]
 }
