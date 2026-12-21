@@ -1,96 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-20 12:12 WIB",
+ "sent": "2026-12-21 07:48 WIB",
  "trending_coins": [
-  "Venice Token (VVV)",
-  "Jelly-My-Jelly (JELLYJELLY)",
+  "Ondo (ONDO)",
   "Bitcoin (BTC)",
-  "XRP (XRP)",
-  "Pendle (PENDLE)",
-  "AntSeed (ANTS)",
-  "Initia (INIT)"
+  "Venice Token (VVV)",
+  "Artificial Superintelligence Alliance (FET)",
+  "Pump.fun (PUMP)",
+  "Zcash (ZEC)",
+  "Solana (SOL)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 9,
-   "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-   "title_id": "Peretas Gala Games meraup $4,5 juta dari eksploitasi yang oleh peneliti dikaitkan dengan serangan Fusionist baru-baru ini",
-   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+   "title_id": "Penyerang mencetak dua septiliun DOGE palsu di jembatan doge.gay, lalu kabur dengan membawa $5 juta",
+   "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
    "source": "The Block"
   },
   {
    "no": "C2",
    "score": 6,
-   "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-   "title_id": "Tether mengatakan dapat menempatkan lebih banyak uang di belakang USDT setelah taruhan berisiko pada bitcoin dan emas kembali menjadi sorotan",
-   "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-   "source": "CoinDesk"
+   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "title_id": "Korea Utara Dapat Menguras Bursa Kripto dalam Hitungan Menit. Proses Pencairan Masih Memakan Waktu Berbulan-Bulan",
+   "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+   "source": "Decrypt"
   },
   {
    "no": "C3",
-   "score": 5,
-   "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-   "title_id": "Auditor menurunkan tingkat kesalahan penetapan harga 5 bulan sebelum kerugian yang diderita oleh deposan Hylo mencapai $9,9 juta",
-   "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-   "source": "CoinDesk"
+   "score": 4,
+   "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+   "title_id": "Para pengembang Bitcoin berselisih paham terkait peningkatan kuantum Hashstone, saat rekan penulis Waystone memperingatkan adanya ‘risiko sistemik’",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+   "source": "The Block"
   },
   {
    "no": "C4",
-   "score": 5,
-   "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-   "title_id": "Protokol DeFi Panoptic dan EVAA yang telah diaudit kehilangan lebih dari $1,5 juta akibat eksploitasi terpisah",
-   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-   "source": "The Block"
+   "score": 3,
+   "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+   "title_id": "Senat AS mengonfirmasi calon anggota SEC dan CFTC yang akan memiliki suara terkait aturan kripto",
+   "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+   "source": "CoinDesk, The Block"
   },
   {
    "no": "C5",
-   "score": 5,
-   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-   "title_id": "Rencana kuantum ‘Waystone’ Bitcoin memicu alarm, dompet BTC lama memindahkan $92 juta, dan banyak lagi",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-   "source": "The Block"
+   "score": 3,
+   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "title_id": "Hodler's Digest 2026: Kiamat AI, siklus Bitcoin terbukti, Trump mengalahkan segalanya",
+   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C6",
    "score": 3,
-   "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-   "title_id": "Bitcoin mencapai $47.000 setelah melonjak 6% karena reli kripto menghapus $313 juta dari posisi short BTC dan ETH",
-   "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-   "source": "CoinDesk"
+   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "title_id": "Dompet Ethereum harus aman dari serangan kuantum tanpa memindahkan dana pada tahun 2027",
+   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C7",
    "score": 3,
-   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-   "title_id": "Base dan Arbitrum Berpacu untuk Membuat Dompet Kripto Anda Tahan Kuantum pada Tahun 2027",
-   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-   "source": "Decrypt"
+   "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+   "title_id": "ONDO turun 14% setelah ibu dari pendiri yang telah meninggal memenangkan putusan Delaware dalam perebutan kendali perusahaan tokenisasi: WSJ",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+   "source": "The Block"
   },
   {
    "no": "C8",
-   "score": 3,
-   "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-   "title_id": "Canton Network mengaktifkan tanda tangan pascakuantum 11 hari setelah peluncuran percepatan",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-   "source": "The Block"
+   "score": 2,
+   "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+   "title_id": "Cuitan Adam Back tentang Satoshi yang memindahkan bitcoin-nya memicu spekulasi pada hari Minggu",
+   "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+   "source": "CoinDesk"
   },
   {
    "no": "C9",
    "score": 2,
-   "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-   "title_id": "Kekangan Energi Amerika Memaksa Terjadinya Persaingan untuk Memperebutkan Wilayah Arktik",
-   "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-   "source": "Bitcoin Magazine"
+   "title": "How the fight against financial crime is helping criminals",
+   "title_id": "Bagaimana pemberantasan kejahatan keuangan justru membantu para pelaku kejahatan",
+   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C10",
    "score": 2,
-   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-   "title_id": "Memanfaatkan Perubahan Kebijakan The Fed: Bitcoin Akan MENGALAHKAN Properti | Leon Wankum",
-   "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-   "source": "Bitcoin Magazine"
+   "title": "Here’s what happened in crypto today",
+   "title_id": "Inilah yang terjadi di dunia kripto hari ini",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   }
  ]
 }
