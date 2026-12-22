@@ -1,15 +1,15 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-22 08:23 WIB",
+ "sent": "2026-12-22 13:48 WIB",
  "trending_coins": [
   "Ondo (ONDO)",
   "Bitcoin (BTC)",
   "Solana (SOL)",
-  "Hyperliquid (HYPE)",
-  "Starknet (STRK)",
-  "GenLayer (GEN)",
-  "Venice Token (VVV)"
+  "NEAR Protocol (NEAR)",
+  "Bitway (BTW)",
+  "Sui (SUI)",
+  "Artificial Superintelligence Alliance (FET)"
  ],
  "items": [
   {
@@ -23,13 +23,21 @@
   {
    "no": "C2",
    "score": 8,
+   "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+   "title_id": "Pembeli Ethereum awal mengubah $31.600 menjadi $155 juta, memindahkan ETH setelah enam tahun",
+   "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+   "source": "CoinDesk, The Block"
+  },
+  {
+   "no": "C3",
+   "score": 8,
    "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
    "title_id": "Bitmine Milik Tom Lee Mencapai 5% dari Pasokan Ethereum dengan Pembelian ETH Terbaru",
    "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
    "source": "Decrypt, CoinDesk, The Block"
   },
   {
-   "no": "C3",
+   "no": "C4",
    "score": 8,
    "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
    "title_id": "'Titik Oranye untuk Natal': Strategi Melipatgandakan Pembelian Bitcoin Mingguan dengan Pembelian $68,3 Juta",
@@ -37,23 +45,23 @@
    "source": "Decrypt, CoinTelegraph, Bitcoin Magazine"
   },
   {
-   "no": "C4",
+   "no": "C5",
    "score": 8,
    "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-   "title_id": "Strategy membeli 1.500 BTC, meningkatkan kepemilikan kas bitcoin menjadi 855.000 BTC, sementara Strive menambah 40 BTC lagi",
+   "title_id": "Strategy membeli 1.500 BTC, meningkatkan kepemilikan kas Bitcoin menjadi 855.000 saat Strive menambahkan 40 BTC lagi",
    "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
    "source": "The Block, Bitcoin Magazine"
   },
   {
-   "no": "C5",
+   "no": "C6",
    "score": 7,
    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-   "title_id": "Jembatan TAC mengalami pelanggaran keamanan ketiga pada tahun 2026, tokennya anjlok 88%",
+   "title_id": "Jembatan TAC mengalami pelanggaran keamanan ketiga pada tahun 2026 saat tokennya anjlok 88%",
    "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
-   "no": "C6",
+   "no": "C7",
    "score": 7,
    "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
    "title_id": "DOJ menutup 48 situs web yang diduga terkait dengan skema kripto ala Ponzi",
@@ -61,26 +69,18 @@
    "source": "The Block"
   },
   {
-   "no": "C7",
-   "score": 6,
-   "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-   "title_id": "Ethereum berencana menangguhkan penalti keamanan terkait kekhawatiran serangan kuantum",
-   "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-   "source": "CoinDesk"
-  },
-  {
    "no": "C8",
    "score": 6,
-   "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-   "title_id": "Paparan Bitcoin terhadap serangan kuantum di masa depan turun sebesar 1,56 juta BTC dalam sebulan",
-   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+   "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+   "title_id": "Ethereum berencana menangguhkan penalti keamanan karena kekhawatiran serangan kuantum",
+   "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
    "source": "CoinDesk"
   },
   {
    "no": "C9",
    "score": 6,
    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "title_id": "Penyedia dompet Bitcoin, Casa, memperingatkan tentang phishing setelah terjadi kebocoran data pelanggan",
+   "title_id": "Penyedia dompet Bitcoin, Casa, memperingatkan tentang phishing setelah terjadi pembobolan data pelanggan",
    "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
