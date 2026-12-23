@@ -1,15 +1,15 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-23 07:50 WIB",
+ "sent": "2026-12-23 13:10 WIB",
  "trending_coins": [
   "Zcash (ZEC)",
   "Bitcoin (BTC)",
+  "Algorand (ALGO)",
   "Ondo (ONDO)",
-  "Hyperliquid (HYPE)",
-  "Starknet (STRK)",
-  "Ethereum (ETH)",
-  "Venice Token (VVV)"
+  "Lighter (LIT)",
+  "Venice Token (VVV)",
+  "Solana (SOL)"
  ],
  "items": [
   {
@@ -18,7 +18,7 @@
    "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
    "title_id": "BitGo memenangkan gugatan senilai $100 juta terhadap Galaxy Digital",
    "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
-   "source": "CoinDesk, The Block, CoinTelegraph, Decrypt"
+   "source": "CoinDesk, The Block, Decrypt"
   },
   {
    "no": "C2",
@@ -26,13 +26,13 @@
    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
    "title_id": "Bitcoin melonjak ke $48.000 karena Claude dari Anthropic memiliki kabar baik tentang peningkatan kriptografi",
    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-   "source": "CoinDesk, Bitcoin Magazine"
+   "source": "CoinDesk, The Block, Bitcoin Magazine"
   },
   {
    "no": "C3",
    "score": 8,
    "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-   "title_id": "Circle bertaruh pada perdagangan saham dan minyak bergaya kripto yang sedang booming dengan kesepakatan Variational senilai $300 juta",
+   "title_id": "Circle bertaruh pada perdagangan saham dan minyak gaya kripto yang sedang booming dengan kesepakatan Variational senilai $300 juta",
    "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
    "source": "CoinDesk, The Block, CoinTelegraph"
   },
@@ -46,14 +46,6 @@
   },
   {
    "no": "C5",
-   "score": 8,
-   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-   "title_id": "Saylor dari Strategy memperingatkan agar tidak terburu-buru melakukan peningkatan kuantum Bitcoin, Ethereum OG memindahkan $152 juta, dan banyak lagi",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-   "source": "The Block, CoinDesk, CoinTelegraph"
-  },
-  {
-   "no": "C6",
    "score": 7,
    "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
    "title_id": "Prospek Makro Bitcoin 2027 Matt Crosby: Rekor Tertinggi Sepanjang Masa Baru di Depan Mata",
@@ -61,7 +53,7 @@
    "source": "Bitcoin Magazine"
   },
   {
-   "no": "C7",
+   "no": "C6",
    "score": 6,
    "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
    "title_id": "Perusahaan induk Kraken menyebut Abra dan Virgo sebagai perusahaan pertama yang menggalang modal melalui platform tokenisasi",
@@ -69,28 +61,36 @@
    "source": "CoinDesk"
   },
   {
-   "no": "C8",
+   "no": "C7",
    "score": 6,
    "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-   "title_id": "Bitmax Korea ikut menikmati booming pembelian bitcoin. Kini sahamnya melonjak 30% karena berencana menjual semua BTC",
+   "title_id": "Bitmax Korea ikut serta dalam booming pembelian bitcoin. Kini sahamnya melonjak 30% karena berencana menjual semua BTC",
    "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
    "source": "CoinDesk, Bitcoin Magazine, CoinTelegraph"
   },
   {
-   "no": "C9",
-   "score": 6,
-   "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-   "title_id": "Bitcoin stagnan di kisaran $45.500 saat saham produsen chip Asia turun akibat pembatasan baru di Tiongkok",
-   "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-   "source": "CoinDesk, CoinTelegraph"
-  },
-  {
-   "no": "C10",
+   "no": "C8",
    "score": 6,
    "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
    "title_id": "Zcash melonjak 25%, bitcoin naik tipis setelah Anthropic memublikasikan catatan riset pasca-kuantum",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
    "source": "The Block, Bitcoin Magazine"
+  },
+  {
+   "no": "C9",
+   "score": 5,
+   "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+   "title_id": "Stacks memajukan target peningkatan pascakuantum ke Q1 2027",
+   "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C10",
+   "score": 5,
+   "title": "Eclipse announces wind-down 2 years after mainnet launch",
+   "title_id": "Eclipse mengumumkan penghentian operasi 2 tahun setelah peluncuran mainnet",
+   "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   }
  ]
 }
