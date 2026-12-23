@@ -1,96 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-22 13:48 WIB",
+ "sent": "2026-12-23 07:50 WIB",
  "trending_coins": [
-  "Ondo (ONDO)",
+  "Zcash (ZEC)",
   "Bitcoin (BTC)",
-  "Solana (SOL)",
-  "NEAR Protocol (NEAR)",
-  "Bitway (BTW)",
-  "Sui (SUI)",
-  "Artificial Superintelligence Alliance (FET)"
+  "Ondo (ONDO)",
+  "Hyperliquid (HYPE)",
+  "Starknet (STRK)",
+  "Ethereum (ETH)",
+  "Venice Token (VVV)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 9,
-   "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-   "title_id": "Pasar prediksi mendapatkan RUU kebijakan AS pertama dari Kongres, dan itu adalah larangan taruhan kematian",
-   "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-   "source": "CoinDesk, CoinTelegraph, The Block"
+   "score": 10,
+   "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+   "title_id": "BitGo memenangkan gugatan senilai $100 juta terhadap Galaxy Digital",
+   "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+   "source": "CoinDesk, The Block, CoinTelegraph, Decrypt"
   },
   {
    "no": "C2",
    "score": 8,
-   "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-   "title_id": "Pembeli Ethereum awal mengubah $31.600 menjadi $155 juta, memindahkan ETH setelah enam tahun",
-   "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-   "source": "CoinDesk, The Block"
+   "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+   "title_id": "Bitcoin melonjak ke $48.000 karena Claude dari Anthropic memiliki kabar baik tentang peningkatan kriptografi",
+   "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+   "source": "CoinDesk, Bitcoin Magazine"
   },
   {
    "no": "C3",
    "score": 8,
-   "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-   "title_id": "Bitmine Milik Tom Lee Mencapai 5% dari Pasokan Ethereum dengan Pembelian ETH Terbaru",
-   "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-   "source": "Decrypt, CoinDesk, The Block"
+   "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+   "title_id": "Circle bertaruh pada perdagangan saham dan minyak bergaya kripto yang sedang booming dengan kesepakatan Variational senilai $300 juta",
+   "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+   "source": "CoinDesk, The Block, CoinTelegraph"
   },
   {
    "no": "C4",
    "score": 8,
-   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-   "title_id": "'Titik Oranye untuk Natal': Strategi Melipatgandakan Pembelian Bitcoin Mingguan dengan Pembelian $68,3 Juta",
-   "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-   "source": "Decrypt, CoinTelegraph, Bitcoin Magazine"
+   "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+   "title_id": "AS menyita 48 domain yang terkait dengan skema Ponzi terkait kripto, PO Wealth Sharing, Vantapeak",
+   "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+   "source": "CoinDesk, Decrypt"
   },
   {
    "no": "C5",
    "score": 8,
-   "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-   "title_id": "Strategy membeli 1.500 BTC, meningkatkan kepemilikan kas Bitcoin menjadi 855.000 saat Strive menambahkan 40 BTC lagi",
-   "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-   "source": "The Block, Bitcoin Magazine"
+   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+   "title_id": "Saylor dari Strategy memperingatkan agar tidak terburu-buru melakukan peningkatan kuantum Bitcoin, Ethereum OG memindahkan $152 juta, dan banyak lagi",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+   "source": "The Block, CoinDesk, CoinTelegraph"
   },
   {
    "no": "C6",
    "score": 7,
-   "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-   "title_id": "Jembatan TAC mengalami pelanggaran keamanan ketiga pada tahun 2026 saat tokennya anjlok 88%",
-   "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+   "title_id": "Prospek Makro Bitcoin 2027 Matt Crosby: Rekor Tertinggi Sepanjang Masa Baru di Depan Mata",
+   "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+   "source": "Bitcoin Magazine"
   },
   {
    "no": "C7",
-   "score": 7,
-   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-   "title_id": "DOJ menutup 48 situs web yang diduga terkait dengan skema kripto ala Ponzi",
-   "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-   "source": "The Block"
+   "score": 6,
+   "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+   "title_id": "Perusahaan induk Kraken menyebut Abra dan Virgo sebagai perusahaan pertama yang menggalang modal melalui platform tokenisasi",
+   "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+   "source": "CoinDesk"
   },
   {
    "no": "C8",
    "score": 6,
-   "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-   "title_id": "Ethereum berencana menangguhkan penalti keamanan karena kekhawatiran serangan kuantum",
-   "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-   "source": "CoinDesk"
+   "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+   "title_id": "Bitmax Korea ikut menikmati booming pembelian bitcoin. Kini sahamnya melonjak 30% karena berencana menjual semua BTC",
+   "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+   "source": "CoinDesk, Bitcoin Magazine, CoinTelegraph"
   },
   {
    "no": "C9",
    "score": 6,
-   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "title_id": "Penyedia dompet Bitcoin, Casa, memperingatkan tentang phishing setelah terjadi pembobolan data pelanggan",
-   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+   "title_id": "Bitcoin stagnan di kisaran $45.500 saat saham produsen chip Asia turun akibat pembatasan baru di Tiongkok",
+   "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+   "source": "CoinDesk, CoinTelegraph"
   },
   {
    "no": "C10",
    "score": 6,
-   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-   "title_id": "Bitmine mencapai 5% dari pasokan Ether meskipun mengalami kerugian di atas kertas sebesar $11 miliar",
-   "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+   "title_id": "Zcash melonjak 25%, bitcoin naik tipis setelah Anthropic memublikasikan catatan riset pasca-kuantum",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+   "source": "The Block, Bitcoin Magazine"
   }
  ]
 }
