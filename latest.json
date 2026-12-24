@@ -1,95 +1,95 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-23 13:10 WIB",
+ "sent": "2026-12-24 13:16 WIB",
  "trending_coins": [
-  "Zcash (ZEC)",
-  "Bitcoin (BTC)",
-  "Algorand (ALGO)",
   "Ondo (ONDO)",
-  "Lighter (LIT)",
+  "Bitcoin (BTC)",
+  "Hyperliquid (HYPE)",
+  "Notcoin (NOT)",
+  "Toshi (TOSHI)",
   "Venice Token (VVV)",
-  "Solana (SOL)"
+  "Zcash (ZEC)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
-   "title_id": "BitGo memenangkan gugatan senilai $100 juta terhadap Galaxy Digital",
-   "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
-   "source": "CoinDesk, The Block, Decrypt"
+   "score": 9,
+   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+   "title_id": "Zcash, Bitcoin Melonjak Saat Anthropic Menyoroti Upaya Kriptografi Pasca-Kuantum",
+   "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+   "source": "Decrypt, CoinTelegraph, Bitcoin Magazine"
   },
   {
    "no": "C2",
-   "score": 8,
-   "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-   "title_id": "Bitcoin melonjak ke $48.000 karena Claude dari Anthropic memiliki kabar baik tentang peningkatan kriptografi",
-   "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-   "source": "CoinDesk, The Block, Bitcoin Magazine"
+   "score": 7,
+   "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+   "title_id": "Trader Bitcoin berpegang pada lindung nilai hingga $35.000 menjelang jatuh tempo $10,6 miliar",
+   "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+   "source": "CoinDesk"
   },
   {
    "no": "C3",
-   "score": 8,
-   "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-   "title_id": "Circle bertaruh pada perdagangan saham dan minyak gaya kripto yang sedang booming dengan kesepakatan Variational senilai $300 juta",
-   "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-   "source": "CoinDesk, The Block, CoinTelegraph"
+   "score": 7,
+   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+   "title_id": "Polisi Singapura, Tether berhasil memulihkan kripto senilai $3,8 juta yang dicuri dalam 6 jam",
+   "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C4",
-   "score": 8,
-   "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-   "title_id": "AS menyita 48 domain yang terkait dengan skema Ponzi terkait kripto, PO Wealth Sharing, Vantapeak",
-   "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-   "source": "CoinDesk, Decrypt"
+   "score": 7,
+   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+   "title_id": "Paribu memperkirakan pencurian dompet panas senilai $13,6 juta saat penarikan kembali dilanjutkan",
+   "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C5",
    "score": 7,
-   "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
-   "title_id": "Prospek Makro Bitcoin 2027 Matt Crosby: Rekor Tertinggi Sepanjang Masa Baru di Depan Mata",
-   "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
-   "source": "Bitcoin Magazine"
+   "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+   "title_id": "Tiongkok kembali menyerang penambangan Bitcoin, kali ini menargetkan produksi rig",
+   "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph, Bitcoin Magazine"
   },
   {
    "no": "C6",
-   "score": 6,
-   "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-   "title_id": "Perusahaan induk Kraken menyebut Abra dan Virgo sebagai perusahaan pertama yang menggalang modal melalui platform tokenisasi",
-   "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-   "source": "CoinDesk"
+   "score": 7,
+   "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+   "title_id": "Aliran masuk kripto ke entitas yang dikenai sanksi turun 32% menjadi hampir $60 miliar pada tahun 2026: TRM Labs",
+   "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+   "source": "The Block"
   },
   {
    "no": "C7",
    "score": 6,
-   "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-   "title_id": "Bitmax Korea ikut serta dalam booming pembelian bitcoin. Kini sahamnya melonjak 30% karena berencana menjual semua BTC",
-   "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
-   "source": "CoinDesk, Bitcoin Magazine, CoinTelegraph"
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "title_id": "Evernode akan menutup dan meluncurkan kembali setelah peretasan, memperingatkan agar tidak membeli EVR",
+   "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C8",
    "score": 6,
-   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-   "title_id": "Zcash melonjak 25%, bitcoin naik tipis setelah Anthropic memublikasikan catatan riset pasca-kuantum",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-   "source": "The Block, Bitcoin Magazine"
+   "title": "Bitcoin’s Attention Vacuum",
+   "title_id": "Kekosongan Perhatian Bitcoin",
+   "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+   "source": "The Block"
   },
   {
    "no": "C9",
    "score": 5,
-   "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-   "title_id": "Stacks memajukan target peningkatan pascakuantum ke Q1 2027",
-   "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+   "title_id": "SOL Strategies telah menjual 35% token Solana miliknya sejak September untuk memastikan pemberi pinjamannya dibayar",
+   "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+   "source": "CoinDesk"
   },
   {
    "no": "C10",
    "score": 5,
-   "title": "Eclipse announces wind-down 2 years after mainnet launch",
-   "title_id": "Eclipse mengumumkan penghentian operasi 2 tahun setelah peluncuran mainnet",
-   "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "title_id": "Lebih dari 70% bank dan pialang Korea yang disurvei mempertimbangkan transaksi stablecoin",
+   "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   }
  ]
