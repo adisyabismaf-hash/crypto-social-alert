@@ -1,85 +1,95 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-25 13:17 WIB",
+ "sent": "2026-12-26 13:05 WIB",
  "trending_coins": [
+  "Movement (MOVE)",
+  "Solana (SOL)",
   "Bitcoin (BTC)",
-  "Lighter (LIT)",
-  "GALA (GALA)",
-  "Venice Token (VVV)",
-  "XRP (XRP)",
+  "Pons (PONS)",
   "Ondo (ONDO)",
-  "Ethena (ENA)"
+  "Zcash (ZEC)",
+  "Lighter (LIT)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 9,
-   "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-   "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+   "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+   "title_id": "Mengenal Venice, perusahaan AI swasta senilai $1 miliar milik perintis bitcoin Erik Voorhees",
+   "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
    "source": "CoinDesk"
   },
   {
    "no": "C2",
-   "score": 9,
-   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 7,
+   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "title_id": "12 berita terpenting di dunia kripto tahun 2026: Dari pasar bearish bitcoin hingga penjualan BTC oleh Strategy, saham ter-tokenisasi, dan peretasan Binance senilai $6,3 miliar",
+   "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "source": "The Block"
   },
   {
    "no": "C3",
-   "score": 7,
-   "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-   "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+   "score": 6,
+   "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+   "title_id": "Tiongkok mengambil langkah untuk melarang pembangunan, penjualan, dan bahkan penyimpanan mesin penambangan bitcoin",
+   "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
    "source": "CoinDesk"
   },
   {
    "no": "C4",
-   "score": 7,
-   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-   "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-   "source": "Decrypt"
+   "score": 6,
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "title_id": "Operator Lido, Launchnodes, akan berhenti menjadi validator Ethereum setelah terjadi pelanggaran keamanan",
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C5",
-   "score": 5,
-   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 6,
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "title_id": "Coinbase mengonfirmasi adanya eksploitasi pada hari Natal, mengatakan dana pengguna aman",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
    "no": "C6",
    "score": 5,
-   "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-   "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-   "source": "Decrypt"
+   "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+   "title_id": "Coinbase dieksploitasi senilai lebih dari $80 juta melalui bug pemrosesan deposit",
+   "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+   "source": "CoinDesk"
   },
   {
    "no": "C7",
    "score": 5,
-   "title": "The year in data: 5 charts that show how crypto changed in 2026",
-   "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
-   "source": "The Block"
+   "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+   "title_id": "Ripple mempercepat peningkatan keamanan kuantum XRP dengan target pemungutan suara pada Maret 2027",
+   "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+   "source": "CoinDesk"
   },
   {
    "no": "C8",
-   "score": 5,
-   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-   "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-   "source": "The Block"
+   "score": 4,
+   "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+   "title_id": "Cardano meminta pemilih ADA untuk memperbarui konstitusinya sebelum pembaruan besar",
+   "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+   "source": "CoinDesk"
   },
   {
    "no": "C9",
-   "score": 5,
-   "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
-   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-   "source": "The Block"
+   "score": 3,
+   "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+   "title_id": "Bitcoin melonjak di atas $50.000 dalam perdagangan Natal seiring meredanya sikap menghindari risiko",
+   "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+   "source": "CoinDesk"
   },
   {
    "no": "C10",
-   "score": 4,
-   "title": "US Treasury finalizes rules for state oversight of stablecoins",
-   "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 3,
+   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "title_id": "Bitcoin mencapai $50 ribu, tetapi Glassnode memperingatkan bahwa pasar mungkin belum mencapai titik terendah",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   }
  ]
