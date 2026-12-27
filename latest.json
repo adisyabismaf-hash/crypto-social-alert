@@ -1,96 +1,88 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-26 13:05 WIB",
+ "sent": "2026-12-27 12:54 WIB",
  "trending_coins": [
-  "Movement (MOVE)",
-  "Solana (SOL)",
   "Bitcoin (BTC)",
-  "Pons (PONS)",
+  "Ethereum (ETH)",
+  "Injective (INJ)",
+  "Venice Token (VVV)",
   "Ondo (ONDO)",
-  "Zcash (ZEC)",
-  "Lighter (LIT)"
+  "Hyperliquid (HYPE)",
+  "Starknet (STRK)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 9,
-   "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-   "title_id": "Mengenal Venice, perusahaan AI swasta senilai $1 miliar milik perintis bitcoin Erik Voorhees",
-   "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-   "source": "CoinDesk"
+   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+   "title_id": "Coinbase kehilangan $86 juta, lebih besar dari pendapatan operasional kuartal lalu, akibat peretasan Hari Natal: data onchain",
+   "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+   "source": "The Block"
   },
   {
    "no": "C2",
    "score": 7,
-   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-   "title_id": "12 berita terpenting di dunia kripto tahun 2026: Dari pasar bearish bitcoin hingga penjualan BTC oleh Strategy, saham ter-tokenisasi, dan peretasan Binance senilai $6,3 miliar",
-   "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+   "title_id": "Peretas Korea Utara membobol komputer dua eksekutif Binance sebelum kelompok terpisah mencuri $6,3 miliar: WSJ",
+   "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
    "source": "The Block"
   },
   {
    "no": "C3",
-   "score": 6,
-   "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-   "title_id": "Tiongkok mengambil langkah untuk melarang pembangunan, penjualan, dan bahkan penyimpanan mesin penambangan bitcoin",
-   "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-   "source": "CoinDesk"
-  },
-  {
-   "no": "C4",
-   "score": 6,
-   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "title_id": "Operator Lido, Launchnodes, akan berhenti menjadi validator Ethereum setelah terjadi pelanggaran keamanan",
-   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 5,
+   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "title_id": "Regulasi kripto AS: Tinjauan tahun ini dan apa yang dipertaruhkan pada tahun 2027",
+   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
+   "no": "C4",
+   "score": 3,
+   "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+   "title_id": "Reputasi 'Rally Santa' Bitcoin sebagian besar adalah mitos, menurut temuan tinjauan 11 tahun",
+   "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+   "source": "CoinDesk"
+  },
+  {
    "no": "C5",
-   "score": 6,
-   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-   "title_id": "Coinbase mengonfirmasi adanya eksploitasi pada hari Natal, mengatakan dana pengguna aman",
-   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 3,
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "title_id": "Daftar kripto MiCA UE menunjukkan kelemahan 2 tahun setelah peluncuran",
+   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
    "no": "C6",
-   "score": 5,
-   "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-   "title_id": "Coinbase dieksploitasi senilai lebih dari $80 juta melalui bug pemrosesan deposit",
-   "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-   "source": "CoinDesk"
+   "score": 3,
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "title_id": "Tahun 2026 dalam Sejarah XRP: Ripple Menjadi Bank Saat XRP Turun di Bawah $1",
+   "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+   "source": "Decrypt"
   },
   {
    "no": "C7",
-   "score": 5,
-   "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-   "title_id": "Ripple mempercepat peningkatan keamanan kuantum XRP dengan target pemungutan suara pada Maret 2027",
-   "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
-   "source": "CoinDesk"
+   "score": 3,
+   "title": "Every AI Tool You Need in 2027",
+   "title_id": "Setiap Alat AI yang Anda Butuhkan di Tahun 2027",
+   "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+   "source": "Decrypt"
   },
   {
    "no": "C8",
-   "score": 4,
-   "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-   "title_id": "Cardano meminta pemilih ADA untuk memperbarui konstitusinya sebelum pembaruan besar",
-   "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-   "source": "CoinDesk"
+   "score": 3,
+   "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+   "title_id": "‘Syekh mata-mata’ UEA melepas saham 49% di World Liberty Financial yang didukung Trump dan bank yang diusulkannya: laporan",
+   "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+   "source": "The Block"
   },
   {
    "no": "C9",
-   "score": 3,
-   "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-   "title_id": "Bitcoin melonjak di atas $50.000 dalam perdagangan Natal seiring meredanya sikap menghindari risiko",
-   "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+   "score": 2,
+   "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+   "title_id": "Model AI yang dibuat untuk menangkap penjahat bitcoin terlihat jauh lebih baik di atas kertas daripada kenyataannya",
+   "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
    "source": "CoinDesk"
-  },
-  {
-   "no": "C10",
-   "score": 3,
-   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "title_id": "Bitcoin mencapai $50 ribu, tetapi Glassnode memperingatkan bahwa pasar mungkin belum mencapai titik terendah",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
   }
  ]
 }
