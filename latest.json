@@ -1,88 +1,86 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-27 12:54 WIB",
+ "sent": "2026-12-28 13:50 WIB",
  "trending_coins": [
-  "Bitcoin (BTC)",
-  "Ethereum (ETH)",
-  "Injective (INJ)",
   "Venice Token (VVV)",
+  "Bitcoin (BTC)",
+  "XRP (XRP)",
+  "Aero (AERO)",
   "Ondo (ONDO)",
-  "Hyperliquid (HYPE)",
-  "Starknet (STRK)"
+  "POL (ex-MATIC) (POL)",
+  "Sui (SUI)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 9,
-   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-   "title_id": "Coinbase kehilangan $86 juta, lebih besar dari pendapatan operasional kuartal lalu, akibat peretasan Hari Natal: data onchain",
-   "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-   "source": "The Block"
+   "score": 10,
+   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+   "source": "CoinDesk, The Block"
   },
   {
    "no": "C2",
    "score": 7,
-   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-   "title_id": "Peretas Korea Utara membobol komputer dua eksekutif Binance sebelum kelompok terpisah mencuri $6,3 miliar: WSJ",
-   "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+   "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+   "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
    "source": "The Block"
   },
   {
    "no": "C3",
-   "score": 5,
-   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "title_id": "Regulasi kripto AS: Tinjauan tahun ini dan apa yang dipertaruhkan pada tahun 2027",
-   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 6,
+   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
    "no": "C4",
-   "score": 3,
-   "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-   "title_id": "Reputasi 'Rally Santa' Bitcoin sebagian besar adalah mitos, menurut temuan tinjauan 11 tahun",
-   "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-   "source": "CoinDesk"
-  },
-  {
-   "no": "C5",
-   "score": 3,
-   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-   "title_id": "Daftar kripto MiCA UE menunjukkan kelemahan 2 tahun setelah peluncuran",
-   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 6,
+   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
+   "no": "C5",
+   "score": 5,
+   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "source": "The Block"
+  },
+  {
    "no": "C6",
-   "score": 3,
-   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-   "title_id": "Tahun 2026 dalam Sejarah XRP: Ripple Menjadi Bank Saat XRP Turun di Bawah $1",
-   "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-   "source": "Decrypt"
+   "score": 4,
+   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+   "source": "CoinDesk"
   },
   {
    "no": "C7",
    "score": 3,
-   "title": "Every AI Tool You Need in 2027",
-   "title_id": "Setiap Alat AI yang Anda Butuhkan di Tahun 2027",
-   "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-   "source": "Decrypt"
+   "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+   "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+   "source": "CoinDesk"
   },
   {
    "no": "C8",
    "score": 3,
-   "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-   "title_id": "‘Syekh mata-mata’ UEA melepas saham 49% di World Liberty Financial yang didukung Trump dan bank yang diusulkannya: laporan",
-   "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-   "source": "The Block"
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C9",
-   "score": 2,
-   "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-   "title_id": "Model AI yang dibuat untuk menangkap penjahat bitcoin terlihat jauh lebih baik di atas kertas daripada kenyataannya",
-   "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-   "source": "CoinDesk"
+   "score": 3,
+   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C10",
+   "score": 3,
+   "title": "The Year in Gaming 2026: AI Changes the Game",
+   "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+   "source": "Decrypt"
   }
  ]
 }
