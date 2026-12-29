@@ -1,86 +1,96 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-28 13:50 WIB",
+ "sent": "2026-12-29 07:47 WIB",
  "trending_coins": [
   "Venice Token (VVV)",
   "Bitcoin (BTC)",
-  "XRP (XRP)",
-  "Aero (AERO)",
-  "Ondo (ONDO)",
-  "POL (ex-MATIC) (POL)",
-  "Sui (SUI)"
+  "Zcash (ZEC)",
+  "Bittensor (TAO)",
+  "Magma Finance (MAGMA)",
+  "Monero (XMR)",
+  "Pearl (PEARL)"
  ],
  "items": [
   {
    "no": "C1",
    "score": 10,
-   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-   "source": "CoinDesk, The Block"
+   "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+   "title_id": "Bursa yang sudah tidak beroperasi, Mt. Gox, memindahkan bitcoin senilai $1,6 miliar, mengakhiri enam bulan tanpa aktivitas",
+   "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+   "source": "CoinDesk, Decrypt, The Block"
   },
   {
    "no": "C2",
+   "score": 10,
+   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+   "title_id": "Tingkat kesulitan penambangan Bitcoin menuju penurunan tahunan pertamanya sejak diluncurkan pada tahun 2009",
+   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+   "source": "CoinDesk, CoinTelegraph, Bitcoin Magazine"
+  },
+  {
+   "no": "C3",
+   "score": 10,
+   "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+   "title_id": "Coinbase (COIN) Mengonfirmasi Eksploitasi Uang Perusahaan pada Hari Natal Melalui Bug Deposit, Sementara Pelacak Menghitung Penarikan Sebesar $86 Juta",
+   "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+   "source": "Bitcoin Magazine, CoinTelegraph"
+  },
+  {
+   "no": "C4",
+   "score": 9,
+   "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+   "title_id": "Lido memindahkan $400 juta dalam bentuk ether setelah pelanggaran kontraktor memangkas imbal hasil staking",
+   "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C5",
+   "score": 8,
+   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+   "title_id": "Trump Menjatuhkan Bom di Kuba, Bitcoin Turun di Bawah $48.000",
+   "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+   "source": "Decrypt, CoinDesk, Bitcoin Magazine, CoinTelegraph"
+  },
+  {
+   "no": "C6",
+   "score": 8,
+   "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+   "title_id": "Strategi Michael Saylor Menghasilkan $300 Juta, Tidak Membeli Bitcoin Sama Sekali",
+   "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+   "source": "Decrypt, The Block, Bitcoin Magazine, CoinTelegraph"
+  },
+  {
+   "no": "C7",
+   "score": 7,
+   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "title_id": "Aave menyetujui hingga $63 juta untuk melunasi utang eksploitasi Kelp di Ethereum",
+   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C8",
    "score": 7,
    "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+   "title_id": "Perwira Israel didakwa atas serangan Iran Taruhan Polymarket juga dipasang untuk serangan Yaman 23 menit sebelum peringatan publik",
    "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
    "source": "The Block"
   },
   {
-   "no": "C3",
-   "score": 6,
-   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
-   "no": "C4",
-   "score": 6,
-   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
-   "no": "C5",
-   "score": 5,
-   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-   "source": "The Block"
-  },
-  {
-   "no": "C6",
-   "score": 4,
-   "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-   "source": "CoinDesk"
-  },
-  {
-   "no": "C7",
-   "score": 3,
-   "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-   "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-   "source": "CoinDesk"
-  },
-  {
-   "no": "C8",
-   "score": 3,
-   "title": "The $10B question: Where is crypto safe after 2026?",
-   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
    "no": "C9",
-   "score": 3,
-   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "score": 6,
+   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+   "title_id": "Bitget Wallet membantah adanya pelanggaran setelah ditemukannya alat agen AI palsu",
+   "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
    "no": "C10",
-   "score": 3,
-   "title": "The Year in Gaming 2026: AI Changes the Game",
-   "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-   "source": "Decrypt"
+   "score": 6,
+   "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+   "title_id": "eCash memperingatkan bahwa pelanggaran Cashtab mungkin telah membocorkan frasa benih pengguna",
+   "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   }
  ]
 }
