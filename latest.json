@@ -1,15 +1,15 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-29 07:47 WIB",
+ "sent": "2026-12-29 14:17 WIB",
  "trending_coins": [
   "Venice Token (VVV)",
-  "Bitcoin (BTC)",
-  "Zcash (ZEC)",
-  "Bittensor (TAO)",
   "Magma Finance (MAGMA)",
-  "Monero (XMR)",
-  "Pearl (PEARL)"
+  "Impossible Cloud Network Token (ICNT)",
+  "Ondo (ONDO)",
+  "Pump.fun (PUMP)",
+  "Zcash (ZEC)",
+  "SPX6900 (SPX)"
  ],
  "items": [
   {
@@ -18,47 +18,47 @@
    "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
    "title_id": "Bursa yang sudah tidak beroperasi, Mt. Gox, memindahkan bitcoin senilai $1,6 miliar, mengakhiri enam bulan tanpa aktivitas",
    "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-   "source": "CoinDesk, Decrypt, The Block"
+   "source": "CoinDesk, Decrypt"
   },
   {
    "no": "C2",
-   "score": 10,
-   "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-   "title_id": "Tingkat kesulitan penambangan Bitcoin menuju penurunan tahunan pertamanya sejak diluncurkan pada tahun 2009",
-   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-   "source": "CoinDesk, CoinTelegraph, Bitcoin Magazine"
-  },
-  {
-   "no": "C3",
-   "score": 10,
-   "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
-   "title_id": "Coinbase (COIN) Mengonfirmasi Eksploitasi Uang Perusahaan pada Hari Natal Melalui Bug Deposit, Sementara Pelacak Menghitung Penarikan Sebesar $86 Juta",
-   "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
-   "source": "Bitcoin Magazine, CoinTelegraph"
-  },
-  {
-   "no": "C4",
    "score": 9,
    "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-   "title_id": "Lido memindahkan $400 juta dalam bentuk ether setelah pelanggaran kontraktor memangkas imbal hasil staking",
+   "title_id": "Lido memindahkan $400 juta dalam bentuk ether setelah pelanggaran kontraktor mengurangi imbal hasil staking",
    "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
    "source": "CoinDesk"
   },
   {
-   "no": "C5",
+   "no": "C3",
+   "score": 9,
+   "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+   "title_id": "Coinbase (COIN) Mengonfirmasi Eksploitasi Uang Perusahaan pada Hari Natal Melalui Bug Deposit, Sementara Pelacak Menghitung Penarikan Sebesar $86 Juta",
+   "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+   "source": "Bitcoin Magazine"
+  },
+  {
+   "no": "C4",
    "score": 8,
    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
    "title_id": "Trump Menjatuhkan Bom di Kuba, Bitcoin Turun di Bawah $48.000",
    "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-   "source": "Decrypt, CoinDesk, Bitcoin Magazine, CoinTelegraph"
+   "source": "Decrypt, Bitcoin Magazine, CoinTelegraph"
   },
   {
-   "no": "C6",
+   "no": "C5",
    "score": 8,
    "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
    "title_id": "Strategi Michael Saylor Menghasilkan $300 Juta, Tidak Membeli Bitcoin Sama Sekali",
    "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
    "source": "Decrypt, The Block, Bitcoin Magazine, CoinTelegraph"
+  },
+  {
+   "no": "C6",
+   "score": 7,
+   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+   "title_id": "Peretas Coinbase mulai mempersiapkan serangan 19 bulan sebelumnya: BitOK",
+   "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C7",
@@ -70,14 +70,6 @@
   },
   {
    "no": "C8",
-   "score": 7,
-   "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
-   "title_id": "Perwira Israel didakwa atas serangan Iran Taruhan Polymarket juga dipasang untuk serangan Yaman 23 menit sebelum peringatan publik",
-   "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-   "source": "The Block"
-  },
-  {
-   "no": "C9",
    "score": 6,
    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
    "title_id": "Bitget Wallet membantah adanya pelanggaran setelah ditemukannya alat agen AI palsu",
@@ -85,12 +77,20 @@
    "source": "CoinTelegraph"
   },
   {
-   "no": "C10",
+   "no": "C9",
    "score": 6,
    "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-   "title_id": "eCash memperingatkan bahwa pelanggaran Cashtab mungkin telah membocorkan frasa benih pengguna",
+   "title_id": "eCash memperingatkan bahwa pelanggaran Cashtab mungkin telah mengekspos frasa seed pengguna",
    "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
+  },
+  {
+   "no": "C10",
+   "score": 6,
+   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+   "title_id": "Mogok kerja di Kuba membayangi prospek harga BTC $50K: Tiga hal yang perlu diketahui tentang Bitcoin minggu ini",
+   "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph, CoinDesk"
   }
  ]
 }
