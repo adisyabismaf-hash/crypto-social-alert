@@ -1,27 +1,35 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-30 10:28 WIB",
+ "sent": "2026-12-30 13:42 WIB",
  "trending_coins": [
+  "Bittensor (TAO)",
   "Magma Finance (MAGMA)",
-  "Sui (SUI)",
+  "Zcash (ZEC)",
   "Starknet (STRK)",
-  "SkyAI (SKYAI)",
-  "Venice Token (VVV)",
-  "Pepe (PEPE)",
-  "Hyperliquid (HYPE)"
+  "GenLayer (GEN)",
+  "Banana Gun (BANANA)",
+  "Sui (SUI)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 10,
-   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "title_id": "Peretas Coinbase Bersiap Selama 19 Bulan, Mencuri $87 Juta, Kata Para Analis",
-   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "source": "Decrypt, CoinTelegraph"
+   "score": 9,
+   "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+   "title_id": "India menyebut nama CoinSwitch dalam penyelidikan perdagangan valuta asing kripto senilai $5 miliar",
+   "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+   "source": "CoinDesk"
   },
   {
    "no": "C2",
+   "score": 9,
+   "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+   "title_id": "21Shares menutup ETF dogecoin, ether, dan SOL seiring dengan pemangkasan sebagian besar lini produknya di AS",
+   "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+   "source": "CoinDesk"
+  },
+  {
+   "no": "C3",
    "score": 9,
    "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
    "title_id": "Hakim memblokir persetujuan AS untuk taruhan saham tunggal di Kalshi, Coinbase, dan Bitnomial",
@@ -29,7 +37,15 @@
    "source": "CoinDesk, Decrypt, The Block, Bitcoin Magazine"
   },
   {
-   "no": "C3",
+   "no": "C4",
+   "score": 9,
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "title_id": "Peretas Coinbase Persiapkan Aksi Selama 19 Bulan, Mencuri $87 Juta, Kata Para Analis",
+   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "source": "Decrypt"
+  },
+  {
+   "no": "C5",
    "score": 8,
    "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
    "title_id": "Kazakhstan Meluncurkan Proyek Penambangan Bitcoin Strategis Pertama untuk Memenuhi Cadangan Kripto Negara Senilai $700 Juta",
@@ -37,23 +53,31 @@
    "source": "Bitcoin Magazine, CoinDesk, CoinTelegraph, Decrypt"
   },
   {
-   "no": "C4",
+   "no": "C6",
    "score": 8,
    "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
-   "title_id": "Dinas Intelijen Korea Selatan Memperingatkan Bahwa Korea Utara Mencuri Kripto Senilai $6,96 Miliar pada Tahun 2026, Angka Terbesar Sepanjang Masa",
+   "title_id": "Intelijen Korea Selatan Memperingatkan Bahwa Korea Utara Mencuri Kripto Senilai $6,96 Miliar pada Tahun 2026, Angka Terbesar Sepanjang Masa",
    "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
    "source": "Bitcoin Magazine, CoinTelegraph"
   },
   {
-   "no": "C5",
+   "no": "C7",
+   "score": 7,
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "title_id": "Coinbase mengonfirmasi kerugian sebesar $87,5 juta akibat eksploitasi pada Hari Natal",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C8",
    "score": 7,
    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "title_id": "Bursa kripto Brasil Bitcoin menghentikan operasi setelah diduga mengalami peretasan senilai $6,7 juta",
+   "title_id": "Bursa kripto Brasil Bitcoin menghentikan operasi setelah diduga diretas senilai $6,7 juta",
    "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
-   "no": "C6",
+   "no": "C9",
    "score": 6,
    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
    "title_id": "CEO Microsoft AI menyerukan ‘larangan total’ terhadap agen AI mandiri",
@@ -61,35 +85,11 @@
    "source": "CoinTelegraph"
   },
   {
-   "no": "C7",
+   "no": "C10",
    "score": 6,
    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
    "title_id": "Pemberi pinjaman Solana, Save, akan ditutup setelah terjadi eksploitasi, dengan alasan risiko keamanan AI",
    "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
-   "no": "C8",
-   "score": 6,
-   "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-   "title_id": "FBI Selidiki Peretasan yang Mencuri Kode dari Model AI Terkuat Google",
-   "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-   "source": "Decrypt"
-  },
-  {
-   "no": "C9",
-   "score": 5,
-   "title": "21Shares to shutter 9 US crypto ETFs in January",
-   "title_id": "21Shares akan menutup 9 ETF kripto AS pada bulan Januari",
-   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
-   "no": "C10",
-   "score": 5,
-   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-   "title_id": "Tahun stablecoin senilai $1 T Polygon mengikuti pergeseran menuju pembayaran",
-   "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   }
  ]
