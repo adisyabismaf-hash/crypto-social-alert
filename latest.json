@@ -1,95 +1,95 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-30 13:42 WIB",
+ "sent": "2026-12-31 07:47 WIB",
  "trending_coins": [
+  "Bitcoin (BTC)",
   "Bittensor (TAO)",
-  "Magma Finance (MAGMA)",
+  "Venice Token (VVV)",
+  "Enjin Coin (ENJ)",
   "Zcash (ZEC)",
-  "Starknet (STRK)",
-  "GenLayer (GEN)",
-  "Banana Gun (BANANA)",
-  "Sui (SUI)"
+  "Ondo (ONDO)",
+  "Magma Finance (MAGMA)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 9,
-   "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
-   "title_id": "India menyebut nama CoinSwitch dalam penyelidikan perdagangan valuta asing kripto senilai $5 miliar",
-   "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
-   "source": "CoinDesk"
+   "score": 10,
+   "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+   "title_id": "Coinbase mengatakan bug setoran Solana menjadi penyebab peretasan dana perusahaan senilai $87,5 juta",
+   "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+   "source": "CoinDesk, Decrypt, Bitcoin Magazine"
   },
   {
    "no": "C2",
-   "score": 9,
-   "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-   "title_id": "21Shares menutup ETF dogecoin, ether, dan SOL seiring dengan pemangkasan sebagian besar lini produknya di AS",
-   "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-   "source": "CoinDesk"
+   "score": 10,
+   "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+   "title_id": "Pendiri Bittensor berjanji untuk mengganti kerugian pengguna setelah dilaporkan adanya peretasan TAO senilai $36 juta",
+   "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+   "source": "CoinDesk, CoinTelegraph"
   },
   {
    "no": "C3",
-   "score": 9,
-   "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-   "title_id": "Hakim memblokir persetujuan AS untuk taruhan saham tunggal di Kalshi, Coinbase, dan Bitnomial",
-   "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
-   "source": "CoinDesk, Decrypt, The Block, Bitcoin Magazine"
+   "score": 10,
+   "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+   "title_id": "Korea Selatan memblokir akuisisi perusahaan induk bursa kripto Upbit oleh Naver senilai $11,3 miliar",
+   "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+   "source": "CoinDesk, Bitcoin Magazine, CoinTelegraph"
   },
   {
    "no": "C4",
-   "score": 9,
-   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "title_id": "Peretas Coinbase Persiapkan Aksi Selama 19 Bulan, Mencuri $87 Juta, Kata Para Analis",
-   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-   "source": "Decrypt"
+   "score": 10,
+   "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+   "title_id": "21Shares menutup ETF dogecoin, ether, dan SOL seiring dengan pemangkasan sebagian besar lini produknya di AS",
+   "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+   "source": "CoinDesk, Decrypt"
   },
   {
    "no": "C5",
-   "score": 8,
-   "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-   "title_id": "Kazakhstan Meluncurkan Proyek Penambangan Bitcoin Strategis Pertama untuk Memenuhi Cadangan Kripto Negara Senilai $700 Juta",
-   "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-   "source": "Bitcoin Magazine, CoinDesk, CoinTelegraph, Decrypt"
-  },
-  {
-   "no": "C6",
-   "score": 8,
-   "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
-   "title_id": "Intelijen Korea Selatan Memperingatkan Bahwa Korea Utara Mencuri Kripto Senilai $6,96 Miliar pada Tahun 2026, Angka Terbesar Sepanjang Masa",
-   "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
-   "source": "Bitcoin Magazine, CoinTelegraph"
-  },
-  {
-   "no": "C7",
-   "score": 7,
+   "score": 10,
    "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
    "title_id": "Coinbase mengonfirmasi kerugian sebesar $87,5 juta akibat eksploitasi pada Hari Natal",
    "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
+   "no": "C6",
+   "score": 9,
+   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "title_id": "Prospek kripto tahun 2027: Pemulihan Bitcoin, keamanan kuantum, dan pasar stablecoin senilai $600 miliar",
+   "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "source": "The Block"
+  },
+  {
+   "no": "C7",
+   "score": 8,
+   "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+   "title_id": "Direktur Coinbase mengatakan perkiraan kekayaan Bitcoin Satoshi melebihi pelacak publik sebesar $1 miliar",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+   "source": "The Block, CoinTelegraph"
+  },
+  {
    "no": "C8",
    "score": 7,
-   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "title_id": "Bursa kripto Brasil Bitcoin menghentikan operasi setelah diduga diretas senilai $6,7 juta",
-   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "title": "New York says new stablecoin regime meets GENIUS Act standards",
+   "title_id": "New York menyatakan bahwa aturan baru terkait stablecoin memenuhi standar GENIUS Act",
+   "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+   "source": "CoinDesk, CoinTelegraph, The Block"
   },
   {
    "no": "C9",
-   "score": 6,
-   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-   "title_id": "CEO Microsoft AI menyerukan ‘larangan total’ terhadap agen AI mandiri",
-   "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 7,
+   "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+   "title_id": "Kerugian akibat peretasan kripto mencapai rekor $9 miliar pada tahun 2026, lebih dari tiga kali lipat dibandingkan tahun 2025: DefiLlama",
+   "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+   "source": "The Block"
   },
   {
    "no": "C10",
    "score": 6,
-   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-   "title_id": "Pemberi pinjaman Solana, Save, akan ditutup setelah terjadi eksploitasi, dengan alasan risiko keamanan AI",
-   "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+   "title_id": "Bittensor berhenti memproduksi blok di tengah dugaan eksploitasi kripto",
+   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   }
  ]
