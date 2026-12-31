@@ -1,15 +1,15 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2026-12-31 07:47 WIB",
+ "sent": "2026-12-31 13:38 WIB",
  "trending_coins": [
+  "Zcash (ZEC)",
+  "Magma Finance (MAGMA)",
+  "Starknet (STRK)",
   "Bitcoin (BTC)",
   "Bittensor (TAO)",
-  "Venice Token (VVV)",
-  "Enjin Coin (ENJ)",
-  "Zcash (ZEC)",
-  "Ondo (ONDO)",
-  "Magma Finance (MAGMA)"
+  "Popcat (POPCAT)",
+  "Solana (SOL)"
  ],
  "items": [
   {
@@ -24,7 +24,7 @@
    "no": "C2",
    "score": 10,
    "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-   "title_id": "Pendiri Bittensor berjanji untuk mengganti kerugian pengguna setelah dilaporkan adanya peretasan TAO senilai $36 juta",
+   "title_id": "Pendiri Bittensor berjanji akan mengganti kerugian pengguna setelah dilaporkan adanya peretasan TAO senilai $36 juta",
    "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
    "source": "CoinDesk, CoinTelegraph"
   },
@@ -38,22 +38,6 @@
   },
   {
    "no": "C4",
-   "score": 10,
-   "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-   "title_id": "21Shares menutup ETF dogecoin, ether, dan SOL seiring dengan pemangkasan sebagian besar lini produknya di AS",
-   "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-   "source": "CoinDesk, Decrypt"
-  },
-  {
-   "no": "C5",
-   "score": 10,
-   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-   "title_id": "Coinbase mengonfirmasi kerugian sebesar $87,5 juta akibat eksploitasi pada Hari Natal",
-   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
-   "no": "C6",
    "score": 9,
    "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
    "title_id": "Prospek kripto tahun 2027: Pemulihan Bitcoin, keamanan kuantum, dan pasar stablecoin senilai $600 miliar",
@@ -61,7 +45,7 @@
    "source": "The Block"
   },
   {
-   "no": "C7",
+   "no": "C5",
    "score": 8,
    "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
    "title_id": "Direktur Coinbase mengatakan perkiraan kekayaan Bitcoin Satoshi melebihi pelacak publik sebesar $1 miliar",
@@ -69,7 +53,7 @@
    "source": "The Block, CoinTelegraph"
   },
   {
-   "no": "C8",
+   "no": "C6",
    "score": 7,
    "title": "New York says new stablecoin regime meets GENIUS Act standards",
    "title_id": "New York menyatakan bahwa aturan baru terkait stablecoin memenuhi standar GENIUS Act",
@@ -77,20 +61,36 @@
    "source": "CoinDesk, CoinTelegraph, The Block"
   },
   {
-   "no": "C9",
+   "no": "C7",
    "score": 7,
    "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-   "title_id": "Kerugian akibat peretasan kripto mencapai rekor $9 miliar pada tahun 2026, lebih dari tiga kali lipat dibandingkan tahun 2025: DefiLlama",
+   "title_id": "Kerugian akibat peretasan kripto mencapai rekor $9 miliar pada tahun 2026, lebih dari tiga kali lipat tingkat tahun 2025: DefiLlama",
    "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
    "source": "The Block"
   },
   {
-   "no": "C10",
+   "no": "C8",
+   "score": 7,
+   "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+   "title_id": "Kompromi Waystone Membawa Para Pengembang Bitcoin Lebih Dekat dengan Peningkatan Pasca-Kuantum",
+   "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+   "source": "Bitcoin Magazine, CoinDesk, CoinTelegraph"
+  },
+  {
+   "no": "C9",
    "score": 6,
    "title": "Bittensor stops producing blocks amid suspected crypto exploit",
    "title_id": "Bittensor berhenti memproduksi blok di tengah dugaan eksploitasi kripto",
    "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
+  },
+  {
+   "no": "C10",
+   "score": 6,
+   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "title_id": "Kepala AI Meta Minta Maaf Setelah Rekaman Audio yang Bocor Mengungkapkan Pendapatnya tentang Pekerja Manusia",
+   "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+   "source": "Decrypt"
   }
  ]
 }
