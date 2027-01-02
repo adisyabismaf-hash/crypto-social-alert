@@ -1,96 +1,86 @@
 {
  "bot": "Andre",
  "track": "crypto",
- "sent": "2027-01-02 07:45 WIB",
+ "sent": "2027-01-02 13:37 WIB",
  "trending_coins": [
-  "Official Trump (TRUMP)",
-  "Bitcoin (BTC)",
-  "Internet Computer (ICP)",
-  "Venice Token (VVV)",
+  "Magma Finance (MAGMA)",
   "Pi Network (PI)",
-  "Sui (SUI)",
-  "Kaspa (KAS)"
+  "Bitcoin (BTC)",
+  "Bittensor (TAO)",
+  "Starknet (STRK)",
+  "Veranta (AVNT)",
+  "SkyAI (SKYAI)"
  ],
  "items": [
   {
    "no": "C1",
-   "score": 7,
-   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-   "title_id": "Relay menghentikan layanan saat tahun 2027 dimulai dengan dugaan eksploitasi senilai $11 juta",
-   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
+   "score": 8,
+   "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+   "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+   "source": "CoinDesk, Bitcoin Magazine"
   },
   {
    "no": "C2",
    "score": 7,
+   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
+  },
+  {
+   "no": "C3",
+   "score": 7,
    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-   "title_id": "Dompet Era Satoshi Terus Bangun. Inilah Orang-Orang yang Memindahkan Bitcoin Mereka pada Tahun 2026",
    "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
    "source": "Decrypt"
   },
   {
-   "no": "C3",
+   "no": "C4",
    "score": 6,
    "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
-   "title_id": "Tahun baru, Kongres baru siap menggagalkan pesta kripto saat Warren, Waters, dan Brown mengambil alih kendali",
    "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
    "source": "The Block"
   },
   {
-   "no": "C4",
+   "no": "C5",
    "score": 5,
    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-   "title_id": "ETF Bitcoin AS mencatat arus keluar bersih tahunan pertama karena investor menarik $7,3 miliar",
    "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
-   "no": "C5",
+   "no": "C6",
    "score": 3,
    "title": "10 outrageous forecasts for 2027",
-   "title_id": "10 prediksi mengejutkan untuk tahun 2027",
    "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
    "source": "CoinDesk"
   },
   {
-   "no": "C6",
-   "score": 3,
-   "title": "Where crypto’s biggest predictions went wrong in 2026",
-   "title_id": "Di mana prediksi terbesar kripto meleset pada tahun 2026",
-   "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "CoinTelegraph"
-  },
-  {
    "no": "C7",
    "score": 3,
-   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-   "title_id": "Bitcoin memulai tahun 2027 di bawah $50 ribu, ekonom memperingatkan risiko yang sudah dikenal",
-   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Where crypto’s biggest predictions went wrong in 2026",
+   "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "CoinTelegraph"
   },
   {
    "no": "C8",
    "score": 3,
-   "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
-   "title_id": "Prediksi Dunia Kripto 2027: Mungkinkah Kripto Bangkit Kembali?",
-   "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
-   "source": "Decrypt"
+   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "CoinTelegraph"
   },
   {
    "no": "C9",
    "score": 3,
-   "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
-   "title_id": "Bagaimana modal ventura kripto berubah pada tahun 2026 dan bagaimana dana likuid diperdagangkan di pasar bearish",
-   "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
-   "source": "The Block"
+   "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+   "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+   "source": "Decrypt"
   },
   {
    "no": "C10",
-   "score": 2,
-   "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
-   "title_id": "Jika Komite Perbankan Senat kembali menjadi penjaga gerbang kripto, inilah yang dihadapi industri ini",
-   "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
-   "source": "CoinDesk"
+   "score": 3,
+   "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+   "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+   "source": "The Block"
   }
  ]
 }
